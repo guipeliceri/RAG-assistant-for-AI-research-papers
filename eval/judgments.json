@@ -570,5 +570,9 @@
   "acf8a49d322d:2611.31931": {
     "relevant": true,
     "reason": "Introduces a method to efficiently evaluate and compare language model checkpoints, aligning with benchmark and efficiency interests."
+  },
+  "acf8a49d322d:2611.33307": {
+    "relevant": true,
+    "reason": "Introduces a multilingual benchmark and analysis of decision model performance, fitting the profile's interest in benchmarks and multilingual model evaluation."
   }
 }

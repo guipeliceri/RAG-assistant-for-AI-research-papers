@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-11-25",
-  "generated_at": "2026-11-28T03:01:51+00:00",
+  "generated_at": "2026-11-29T01:45:58+00:00",
   "candidates": 107,
   "classified": 107,
-  "errors": 7,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2611.33031",
@@ -242,6 +242,23 @@
       "reason": "Introduces a multimodal LLM benchmark and a post‑training RL objective, directly matching the profile's focus on multimodal models and evaluation."
     },
     {
+      "arxiv_id": "2611.32147",
+      "title": "ARS-VLM: Visually Aligned Augmented Random Search for Vision-Language Models",
+      "authors": [
+        "Xiangwei Wang",
+        "Jianyuan Lin",
+        "Peng Wang",
+        "Saman Halgamuge"
+      ],
+      "url": "https://arxiv.org/abs/2611.32147",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a new forward‑only reinforcement learning method for post‑training multimodal reasoning models, fitting the profile’s focus on post‑training and multimodal advances."
+    },
+    {
       "arxiv_id": "2611.33048",
       "title": "Latent Merger: Latent-Space Composition of Hypernetwork-Generated LoRAs",
       "authors": [
@@ -257,6 +274,21 @@
         "cs.CL"
       ],
       "reason": "Introduces a novel, efficient method for composing hypernetwork-generated LoRA adapters, advancing parameter-efficient fine-tuning of large language models."
+    },
+    {
+      "arxiv_id": "2611.32630",
+      "title": "MargEmbed-Akan: Bridging Twi Questions and English Knowledge through Cross-Lingual Score Distillation",
+      "authors": [
+        "Prince N. Y. Annan",
+        "Ali A. A. Aziz",
+        "Stephen E. Moore"
+      ],
+      "url": "https://arxiv.org/abs/2611.32630",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new cross-lingual embedding model using distillation and evaluates it on retrieval benchmarks, fitting the profile's focus on model advances and capability measurement."
     },
     {
       "arxiv_id": "2611.32161",
@@ -378,6 +410,24 @@
         "cs.CL"
       ],
       "reason": "Analyzes parameter-space geometry of adapters for cross-lingual transfer, a post‑training fine‑tuning technique relevant to frontier model adaptation."
+    },
+    {
+      "arxiv_id": "2611.33093",
+      "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+      "authors": [
+        "Guangyuan Wang",
+        "Chengran Li",
+        "Minchen Luo",
+        "Jichen Feng",
+        "Mengdi Wang",
+        "Yifan Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2611.33093",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a benchmark evaluating LLM agents' capabilities, fitting the profile's interest in model capability benchmarks."
     },
     {
       "arxiv_id": "2611.32710",
@@ -701,6 +751,22 @@
         "cs.CL"
       ],
       "reason": "Introduces a failure-driven fine-tuning method and benchmark analysis for vision-language models, fitting the multimodal and post‑training focus."
+    },
+    {
+      "arxiv_id": "2611.33242",
+      "title": "CypherMAS: Benchmarking Routing Reliability in LLM-Based Multi-Agent Systems",
+      "authors": [
+        "Danil Kostromin",
+        "Andrey Sakhovskiy",
+        "Semen Budennyy"
+      ],
+      "url": "https://arxiv.org/abs/2611.33242",
+      "categories": [
+        "cs.MA",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark that measures LLM capabilities and scaling limits in multi-agent communication, fitting the profile's interest in capability benchmarks."
     },
     {
       "arxiv_id": "2611.31397",
@@ -1072,6 +1138,21 @@
         "cs.NE"
       ],
       "reason": "Addresses LLM efficiency by learning compact state abstractions to reduce context length, aligning with long-context and efficiency interests."
+    },
+    {
+      "arxiv_id": "2611.32610",
+      "title": "Privacy Disclosure Control Benchmark (PDC-Bench): How Faithfully Do LLMs Keep Privacy Constraints on In-Context Disclosure Granularity?",
+      "authors": [
+        "Kosuke Fujita",
+        "Daiki Nishiyama",
+        "Jun Sakuma"
+      ],
+      "url": "https://arxiv.org/abs/2611.32610",
+      "categories": [
+        "cs.CR",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLM privacy leakage, measuring model limits."
     },
     {
       "arxiv_id": "2611.33153",

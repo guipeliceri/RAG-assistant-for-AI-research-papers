@@ -3035,6 +3035,10 @@
   "reason": "The paper focuses on a runtime system for LLM agents, not on model architectures, training, scaling, or capability benchmarks.",
   "relevant": false
  },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.31735": {
+  "reason": "Focuses on audio-visual speaker detection, not on advancing or analyzing frontier language models or related benchmarks.",
+  "relevant": false
+ },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.31756": {
   "reason": "Introduces a new benchmark evaluating safety and policy enforcement of tool-use language agents, fitting the profile's interest in capability-measuring benchmarks.",
   "relevant": true
@@ -3109,6 +3113,10 @@
  },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32143": {
   "reason": "Introduces a new transformer-based probe to evaluate and calibrate latent reasoning, a capability benchmark for frontier models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32147": {
+  "reason": "Introduces a new forward‑only reinforcement learning method for post‑training multimodal reasoning models, fitting the profile’s focus on post‑training and multimodal advances.",
   "relevant": true
  },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32161": {
@@ -3199,6 +3207,10 @@
   "reason": "Introduces a new adapter architecture for transformers, fitting the profile's interest in model architectures.",
   "relevant": true
  },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32610": {
+  "reason": "Introduces a new benchmark evaluating LLM privacy leakage, measuring model limits.",
+  "relevant": true
+ },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32614": {
   "reason": "Introduces a new evaluation audit for model judgments, fitting the profile's interest in benchmarks measuring model capabilities.",
   "relevant": true
@@ -3206,6 +3218,10 @@
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32623": {
   "reason": "The paper studies machine translation evaluation metrics, not advances or benchmarks of large language models.",
   "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32630": {
+  "reason": "Introduces a new cross-lingual embedding model using distillation and evaluates it on retrieval benchmarks, fitting the profile's focus on model advances and capability measurement.",
+  "relevant": true
  },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32631": {
   "reason": "Focuses on synthetic data generation for dialogue extraction, not on model architectures, training methods, or capability benchmarks.",
@@ -3246,6 +3262,10 @@
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32807": {
   "reason": "Introduces an efficient incremental constrained decoding method for LLMs, aligning with the profile's focus on fast inference and decoding techniques.",
   "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32864": {
+  "reason": "The work studies privacy leakage attacks on LLM prompts, not model architectures, training methods, scaling, efficiency, or capability benchmarks.",
+  "relevant": false
  },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.32889": {
   "reason": "The paper focuses on applying existing multilingual LLMs to hate speech detection, not on advancing model architectures, training methods, or benchmarks.",
@@ -3315,6 +3335,10 @@
   "reason": "Introduces a new benchmark and evaluation method for LLM reasoning/translation fidelity, fitting the profile's interest in capability benchmarks.",
   "relevant": true
  },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.33093": {
+  "reason": "Introduces a benchmark evaluating LLM agents' capabilities, fitting the profile's interest in model capability benchmarks.",
+  "relevant": true
+ },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.33124": {
   "reason": "Focuses on a retrieval-based conversational memory system, not on LLM architectures, training, scaling, or model-centric benchmarks.",
   "relevant": false
@@ -3333,6 +3357,10 @@
  },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.33153": {
   "reason": "Introduces a multimodal LLM with reinforcement learning fine‑tuning for audiovisual dialogue captioning, fitting the profile's focus on frontier multimodal models and post‑training techniques.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.33242": {
+  "reason": "Introduces a benchmark that measures LLM capabilities and scaling limits in multi-agent communication, fitting the profile's interest in capability benchmarks.",
   "relevant": true
  },
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.33250": {
@@ -3758,5 +3786,9 @@
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.34935": {
   "reason": "Evaluates multimodal model capabilities on visual reasoning benchmarks, aligning with the profile's focus on multimodal models and capability measurement.",
   "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2611.34938": {
+  "reason": "Focuses on theoretical complexity of tokenisation, not on model architectures, training, or evaluation.",
+  "relevant": false
  }
 }

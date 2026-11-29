@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-11-26",
-  "generated_at": "2026-11-28T03:01:16+00:00",
+  "generated_at": "2026-11-29T01:45:34+00:00",
   "candidates": 104,
   "classified": 104,
-  "errors": 1,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2611.33307",
