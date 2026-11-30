@@ -574,5 +574,21 @@
   "acf8a49d322d:2611.33307": {
     "relevant": true,
     "reason": "Introduces a multilingual benchmark and analysis of decision model performance, fitting the profile's interest in benchmarks and multilingual model evaluation."
+  },
+  "acf8a49d322d:2611.33789": {
+    "relevant": true,
+    "reason": "Introduces a multimodal benchmark for VLM safety, aligning with the profile's focus on multimodal models and evaluation benchmarks."
+  },
+  "acf8a49d322d:2611.33302": {
+    "relevant": true,
+    "reason": "Analyzes fine‑tuning dynamics of language models, directly addressing post‑training behavior."
+  },
+  "acf8a49d322d:2611.33625": {
+    "relevant": true,
+    "reason": "Introduces a new attention architecture for efficient long-context modeling, directly matching the profile's focus on long context and model efficiency."
+  },
+  "acf8a49d322d:2611.33394": {
+    "relevant": false,
+    "reason": "The paper focuses on confidence scoring for LLM outputs, which is not a core topic in the profile."
   }
 }
