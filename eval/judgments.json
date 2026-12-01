@@ -590,5 +590,9 @@
   "acf8a49d322d:2611.33394": {
     "relevant": false,
     "reason": "The paper focuses on confidence scoring for LLM outputs, which is not a core topic in the profile."
+  },
+  "acf8a49d322d:2611.35712": {
+    "relevant": true,
+    "reason": "Introduces and analyzes a new transformer architecture variant, directly aligning with the profile's focus on transformer advances."
   }
 }

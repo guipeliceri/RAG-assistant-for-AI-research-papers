@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-12-01T09:40:36+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 2,
+  "papers": [
+    {
+      "arxiv_id": "2611.35712",
+      "title": "Looped Transformers: Architecture, Training, and Inference",
+      "authors": [
+        "Minh Le",
+        "Truong Giang Doan",
+        "Bao-Ngoc Dao",
+        "Minh Chu Xuan",
+        "Binh Anh Nguyen",
+        "Pham Chau Long",
+        "Huy Huu Nguyen",
+        "Quyen Tran",
+        "Quan Dao",
+        "Yong Liu",
+        "Dimitris N. Metaxas",
+        "Jieyang Chen",
+        "Yingyan Celine Lin",
+        "Linh Ngo Van"
+      ],
+      "url": "https://arxiv.org/abs/2611.35712",
+      "similarity": 0.6714,
+      "summary": "This paper offers a unified analysis of looped Transformers, examining how shared layers or blocks can deepen computation without proportionally increasing model size and how flexible inference depths can be achieved. By synthesizing theoretical and empirical evidence across architecture, training, and inference, the authors identify common patterns, trade‑offs, and the conditions under which recurrent computation actually improves model quality or efficiency. They find that the benefits of parameter sharing depend on resource constraints and evaluation metrics, while reducing recurrent steps does not always yield practical speed gains, and they propose a framework for selecting and evaluating looped Transformers in specific applications, illustrated with two deployment scenarios."
+    },
+    {
+      "arxiv_id": "2611.36424",
+      "title": "cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs",
+      "authors": [
+        "Joshua Park",
+        "Jingze Cui",
+        "Sherry Jiang",
+        "Mengyu Guo",
+        "Anerudhan Gopal",
+        "Vedaanta Agarwalla",
+        "Timmy Liu",
+        "Yu-Jung Chen",
+        "Yang Xu"
+      ],
+      "url": "https://arxiv.org/abs/2611.36424",
+      "similarity": 0.6545,
+      "summary": "The paper presents cuDNN fused kernels for five linear‑attention variants (Mamba‑2, GDN, GDP, KDA, GDN‑2) that replace softmax attention with a fixed‑size recurrent state, giving linear prefill time and constant‑time decode steps. The kernels start from a single persistent kernel per pass and add intra‑card context parallelism or split‑d_v in low B·H settings, while fusing L2 normalization, gate, and write‑strength transforms in both forward and backward passes. On GB200 GPUs the fused kernels run up to 7.1× faster forward and 8.1× faster backward than Triton, up to 3.2× faster than FlashQLA, 6.1× faster than FlashKDA, and for Mamba‑2 up to 15.9× faster forward and 6.9×/5.5× faster backward than the respective baselines; all kernels are open source in cuDNN."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "profile": "frontier-models",
+  "profile_name": "Advances in current frontier models",
+  "profile_fingerprint": "f0f03a6fcb04",
+  "model": "openai/gpt-oss-120b",
+  "borderline": "include",
+  "threshold": null,
+  "date": "2026-11-27",
+  "generated_at": "2026-12-01T09:49:53+00:00",
+  "candidates": 2,
+  "classified": 2,
+  "errors": 0,
+  "papers": [
+    {
+      "arxiv_id": "2611.35712",
+      "title": "Looped Transformers: Architecture, Training, and Inference",
+      "authors": [
+        "Minh Le",
+        "Truong Giang Doan",
+        "Bao-Ngoc Dao",
+        "Minh Chu Xuan",
+        "Binh Anh Nguyen",
+        "Pham Chau Long",
+        "Huy Huu Nguyen",
+        "Quyen Tran",
+        "Quan Dao",
+        "Yong Liu",
+        "Dimitris N. Metaxas",
+        "Jieyang Chen",
+        "Yingyan Celine Lin",
+        "Linh Ngo Van"
+      ],
+      "url": "https://arxiv.org/abs/2611.35712",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "Introduces and analyzes a new transformer architecture variant relevant to frontier model design and efficiency."
+    },
+    {
+      "arxiv_id": "2611.36424",
+      "title": "cuDNN Linear Attention: Optimized Mamba-2, GDN, GDP, KDA, and GDN-2 Kernels for NVIDIA GPUs",
+      "authors": [
+        "Joshua Park",
+        "Jingze Cui",
+        "Sherry Jiang",
+        "Mengyu Guo",
+        "Anerudhan Gopal",
+        "Vedaanta Agarwalla",
+        "Timmy Liu",
+        "Yu-Jung Chen",
+        "Yang Xu"
+      ],
+      "url": "https://arxiv.org/abs/2611.36424",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "It presents fast GPU kernels for linear attention variants, directly addressing efficiency and new attention architectures."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T09:40:34+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 173,
+  "papers": [
+    {
+      "arxiv_id": "2611.41565",
+      "title": "Ignorance Is Shared, Knowledge Is Private: Efficiently Mapping Knowledge Boundaries",
+      "authors": [
+        "Owais Aijaz",
+        "Nikhil Ranjan",
+        "Maaz Maqsood",
+        "Ahmer Tabassum",
+        "Haonan Li",
+        "Hector Xuguang Ren",
+        "Zhengzhong Liu",
+        "Preslav Nakov",
+        "Eric P. Xing"
+      ],
+      "url": "https://arxiv.org/abs/2611.41565",
+      "similarity": 0.748,
+      "summary": "The paper investigates why large language models hallucinate on weakly represented facts and shows that most long‑tail facts remain unknown to all models. By probing 791,060 Arabic/English facts across five open LLMs (8B–120B) and analyzing overlap of unknown sets, the authors find that one model’s unknown map can flag another’s unknowns with 0.76–0.99 precision, a single sampled answer identifies unknown facts with 0.91–0.97 precision, and a hidden‑state probe separates known from unknown with AUC 0.89–0.95, enabling a tiered budget that cuts labeling cost 2–3×. The study also shows that reasoning tokens are largely wasted on unknown facts, with ≥98.8% of them preceding a wrong answer, suggesting that systems should first estimate knowledge boundaries before generating reasoning."
+    },
+    {
+      "arxiv_id": "2611.39712",
+      "title": "Rules of Thumb for Decision Models: What Makes Performance Better (or Worse)",
+      "authors": [
+        "Benjamin Jacob Bodner"
+      ],
+      "url": "https://arxiv.org/abs/2611.39712",
+      "similarity": 0.7247,
+      "summary": "The study evaluates how different request modifications affect the accuracy of text‑focused typed decision models. By screening 60 techniques on TypeSafe's Jev and re‑testing the key ones on 12 datasets with 8 decision models and 4 local models, the authors find that adding nearest‑neighbour labelled examples similar to the input boosts Jev by 6 to 11 points, while wording changes have negligible effects. They also show that a one‑line description per option improves Jev by 10.7 to 25.0 points when option names are vague, but adds little when names are clear, and that 30 % incorrectly labelled examples reduce Jev by 7.0 points and other models by 12.6 on average; the paper concludes with six do’s and six don’ts for boosting performance."
+    },
+    {
+      "arxiv_id": "2611.38951",
+      "title": "Decision Models for Financial NLP: A Benchmark of Jev and OpenAI's Decisions API",
+      "authors": [
+        "Xingyuan Liu",
+        "Allen H. Huang",
+        "Yi Yang"
+      ],
+      "url": "https://arxiv.org/abs/2611.38951",
+      "similarity": 0.7227,
+      "summary": "The paper benchmarks two decision models—Jev and GPT‑6 Luna—on 21 financial tasks that include text classification, text‑pair classification, earnings‑surprise prediction, and stock‑movement prediction. It compares them to embedding‑based classifiers and task‑specific fine‑tuned encoders, finding that decision models outperform embedding classifiers on 12 of 13 single‑text classification tasks but still trail fine‑tuned encoders on specialized tasks and show only modest gains on outcome‑prediction tasks. With low inference costs, the authors suggest that decision models are a promising zero‑shot approach for financial text classification, though they do not yet match the performance of task‑specific fine‑tuned models."
+    },
+    {
+      "arxiv_id": "2611.41685",
+      "title": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+      "authors": [
+        "Zheng Jiang",
+        "Fang Niu",
+        "Yong Yan",
+        "Fangzhou Xiong",
+        "Xinjie Lin",
+        "Yuzhao Peng",
+        "Deyao Hong",
+        "Houde Qian",
+        "Huan-ang Gao",
+        "Lifeng Sun"
+      ],
+      "url": "https://arxiv.org/abs/2611.41685",
+      "similarity": 0.7207,
+      "summary": "The paper introduces FrontierCowork, a benchmark that tests large‑language‑model agents on real‑world professional tasks that require continuing work, long‑horizon planning, dynamic adaptation, requirement discovery, cross‑resource coordination, and multimodal grounding. It contains 120 tasks drawn from office documents, communication, research, engineering, business operations, and media design, each built from expert requirements and authentic materials and judged by reproducible environments, hidden verifiers, and model‑based review. In tests of ten frontier systems, the best system scores only 58.2 out of 100 and falls below 60 in four of the six domains."
+    },
+    {
+      "arxiv_id": "2611.40090",
+      "title": "How Much Do Language Models Already Know About AI Systems on a Benchmark?",
+      "authors": [
+        "Siwei Shan",
+        "Sunny Yang",
+        "Weiyan Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2611.40090",
+      "similarity": 0.7206,
+      "summary": "The paper shows that a language model can predict how well an AI system will answer each question of a benchmark before any graded answers are seen. Using Claude, the model reads the system name, public facts, and a few sample questions to estimate accuracy, and on seven public benchmarks with at least 25 systems the estimates explain 50–89 % of the true accuracy differences. On eight newer benchmarks the estimates are only slightly better than ordering by release date, and before the first graded answer the estimate is as accurate as having four to eight graded answers; in simulation and competition trials the method reduces the Brier score by about a fifth compared to a 50 % guess."
+    }
+  ]
+}

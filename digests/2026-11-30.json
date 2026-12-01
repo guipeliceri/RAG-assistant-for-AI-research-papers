@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-12-01T09:40:35+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 1,
+  "papers": [
+    {
+      "arxiv_id": "2611.37385",
+      "title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "authors": [
+        "Zhouyang Yu",
+        "Shiqi Liu",
+        "Zeyu He",
+        "Feihong Zhang",
+        "Jing Su",
+        "Kai Yu",
+        "Yang Guan",
+        "Shengbo Eben Li"
+      ],
+      "url": "https://arxiv.org/abs/2611.37385",
+      "similarity": 0.6798,
+      "summary": "The paper introduces MOPA, a framework that fuses three complementary signals—response‑level verifier outcomes, token‑level teacher‑student discrepancies, and teacher‑adaptation signals—to guide post‑training of large language models. MOPA converts each signal into a probability that the true advantage is positive, then applies joint Bayesian inference to produce a posterior mean direction that serves as a surrogate advantage, blending majority voting with weighted linear aggregation. Experiments on mathematical and code reasoning tasks show that MOPA improves teacher‑normalized aggregate performance over strong on‑policy distillation baselines in same‑size, size‑mismatched, and multi‑teacher settings."
+    }
+  ]
+}

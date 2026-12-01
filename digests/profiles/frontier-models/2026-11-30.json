@@ -1,0 +1,35 @@
+{
+  "profile": "frontier-models",
+  "profile_name": "Advances in current frontier models",
+  "profile_fingerprint": "f0f03a6fcb04",
+  "model": "openai/gpt-oss-120b",
+  "borderline": "include",
+  "threshold": null,
+  "date": "2026-11-30",
+  "generated_at": "2026-12-01T09:49:47+00:00",
+  "candidates": 1,
+  "classified": 1,
+  "errors": 0,
+  "papers": [
+    {
+      "arxiv_id": "2611.37385",
+      "title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "authors": [
+        "Zhouyang Yu",
+        "Shiqi Liu",
+        "Zeyu He",
+        "Feihong Zhang",
+        "Jing Su",
+        "Kai Yu",
+        "Yang Guan",
+        "Shengbo Eben Li"
+      ],
+      "url": "https://arxiv.org/abs/2611.37385",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new method for fusing multiple post‑training signals to improve LLM performance, directly relevant to post‑training and preference optimization."
+    }
+  ]
+}
