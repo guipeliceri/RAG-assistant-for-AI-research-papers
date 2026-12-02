@@ -594,5 +594,13 @@
   "acf8a49d322d:2611.35712": {
     "relevant": true,
     "reason": "Introduces and analyzes a new transformer architecture variant, directly aligning with the profile's focus on transformer advances."
+  },
+  "acf8a49d322d:2611.36424": {
+    "relevant": true,
+    "reason": "The paper presents optimized GPU kernels for linear attention variants, directly addressing efficiency and architectural advances in transformer-like models."
+  },
+  "acf8a49d322d:2611.37385": {
+    "relevant": true,
+    "reason": "Introduces a new post-training signal fusion method for LLMs, directly addressing post-training techniques in the interest profile."
   }
 }

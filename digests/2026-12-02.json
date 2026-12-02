@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T16:30:56+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 136,
+  "papers": [
+    {
+      "arxiv_id": "2612.02061",
+      "title": "Generative Curation Yields Bigger and Better Data for Pretraining LLMs",
+      "authors": [
+        "Michael J. Ryan",
+        "William Held",
+        "Suhas Kotha",
+        "Yejin Choi",
+        "Diyi Yang",
+        "Percy Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.02061",
+      "similarity": 0.7062,
+      "summary": "The paper introduces Generative Curation with LLMs (GC‑LLM), an approach that replaces heuristic HTML extraction and filtering with a large language model guided by a natural‑language specification. On a fixed Common Crawl pool, GC‑LLM produces 13.5× as many training tokens as DCLM and 1.3× as many as Nemotron‑CC, and models pretrained on these tokens achieve up to 12.9 % lower bits‑per‑byte compared to baselines. To scale the method, the authors distill GC‑LLM into a fast cascade (GC‑Cascade) that agrees with the LLM curator on 94.6 % of decisions and further reduces bits‑per‑byte by 5.3–9.1 % on 1B and 2.9B models, enabling the creation of a 17.1 T‑token dataset called Atlantic‑CC, which they release with code and models."
+    },
+    {
+      "arxiv_id": "2612.02437",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "authors": [
+        "Caroline Choi",
+        "Neil Band",
+        "Nick Rui",
+        "Sandra Yang",
+        "Zeyneb Kaya",
+        "Ludwig Schmidt",
+        "Tengyu Ma"
+      ],
+      "url": "https://arxiv.org/abs/2612.02437",
+      "similarity": 0.7019,
+      "summary": "The paper introduces an LLM‑as‑Environment framework that lets large language models act as “umpires” to predict how open‑ended, long‑term decisions unfold, and builds a benchmark called FuzzyDecisionBench with three domains (Career Planning, Startup Founding, and NFL Head Coach). Using development data to calibrate each environment, the authors validate the simulations against held‑out human and LLM ratings and historical data, showing that LLM umpires can realistically model fuzzy decisions. The strongest models close only 37.1–69.1 % of the utility gap to an approximate oracle upper bound, and they tend to converge on conventional strategies even when higher‑scoring options exist."
+    },
+    {
+      "arxiv_id": "2612.00190",
+      "title": "Large Language and Vision-Language Models as World Models: A Survey",
+      "authors": [
+        "Azmine Toushik Wasi",
+        "Sadia Tasnim Meem",
+        "Riashat Islam",
+        "Md Rizwan Parvez"
+      ],
+      "url": "https://arxiv.org/abs/2612.00190",
+      "similarity": 0.7015,
+      "summary": "This paper reviews how large language and vision‑language models can be viewed as world models—internal simulators that predict how environments change. It organizes the literature with a dual taxonomy, covering both theoretical aspects (pixel‑space simulators, latent‑space predictors, neuro‑symbolic and code‑coupled models, autoregressive foundations, and hybrid mixtures) and application areas (autonomous driving, robotics, simulation, gaming, and social/agentic scenarios). The main takeaway is that while autoregressive transformers show emergent causal reasoning, truly robust physical world modeling will require hybrid architectures that combine generative diffusion models with symbolic grounding."
+    },
+    {
+      "arxiv_id": "2612.00738",
+      "title": "Cognitive Chunking in Digital Brains? Function-Specific Expert Sets in Mixture of Experts Language Models (Preliminary Report)",
+      "authors": [
+        "Jei Blanchard"
+      ],
+      "url": "https://arxiv.org/abs/2612.00738",
+      "similarity": 0.7006,
+      "summary": "The study investigates how Mixture of Experts language models route tokens by testing four functions—reading, reasoning, writing, and tool use—across mathematics and programming tasks. Using Qwen3‑30B‑A3B on 400 problems per function (1,600 traces total), the authors measured each expert’s contribution to layer outputs and found that function accounted for 48 % of the variation in expert use, while domain accounted for 37 %. These findings suggest that expert use is organized by function and remains stable even for identical tokens, pointing to the possibility of expert‑caching mechanisms to reduce memory requirements."
+    },
+    {
+      "arxiv_id": "2612.01443",
+      "title": "Depth-Wise Reasoning Trajectory Alignment for Extending Large Language Models to Speech",
+      "authors": [
+        "Weidong Chen",
+        "Jiankun Zhao",
+        "Yuanyuan Wang",
+        "Dongrui Han",
+        "Rongjie Huang",
+        "Helen Meng",
+        "Xixin Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.01443",
+      "similarity": 0.6981,
+      "summary": "The paper introduces a way to transfer the strengths of large language models (LLMs) to speech models by looking at how each layer of a model transforms its input. It defines a “depth‑wise reasoning trajectory” for hidden representations and then aligns the trajectories of an LLM with those of a speech model, using matched text and speech inputs so that the speech model learns to process audio in a similar way to how the LLM processes text. Experiments on several benchmarks show that this alignment lets the speech model inherit the LLM’s abilities while keeping its text performance from degrading."
+    }
+  ]
+}
