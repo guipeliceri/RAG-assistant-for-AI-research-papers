@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T20:48:27+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 75,
+  "papers": [
+    {
+      "arxiv_id": "2612.03587",
+      "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+      "authors": [
+        "Kaihua Tang",
+        "Ziqing Xia",
+        "Ruijie Rao",
+        "Jinggang Zhuo",
+        "Xindong Ding",
+        "Ling Fan",
+        "Xian-Sheng Hua"
+      ],
+      "url": "https://arxiv.org/abs/2612.03587",
+      "similarity": 0.71,
+      "summary": "Exploratory Decoding is a new framework that boosts the diversity of open‑ended language model outputs by navigating a continuous behavioral concept space instead of relying on random token sampling or discrete prompts. It does this by distilling the model’s concept‑conditioned behaviors into soft‑prompt prototypes and then synthesizing new behavioral directions through vector‑space extrapolation, with an in‑context variant that transfers these soft prompts via textual surrogates for models that lack direct soft‑prompt access. Experiments on multilingual benchmarks for product design, persona‑based responses, and advertising creation show that Exploratory Decoding consistently improves output diversity and utility, indicating that behavioral space exploration is a complementary approach to parameter scaling for open‑ended intelligence."
+    },
+    {
+      "arxiv_id": "2612.03091",
+      "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "authors": [
+        "Wenshui Luo",
+        "Jialiang Tang",
+        "Jie Yang",
+        "Chen Gong"
+      ],
+      "url": "https://arxiv.org/abs/2612.03091",
+      "similarity": 0.7069,
+      "summary": "The paper introduces a new knowledge‑distillation technique called Reasoning Circuit Distillation (RCD) that focuses on the internal reasoning structure of large language models instead of just matching output distributions. RCD first identifies “reasoning circuits” – critical sets of Transformer edges – using Edge Attribution Patching with Integrated Gradients, then aligns the student’s and teacher’s predictive effects by matching how the logits change when each circuit is attenuated. Experiments on mathematical reasoning and code generation tasks show that RCD consistently outperforms existing state‑of‑the‑art distillation methods."
+    },
+    {
+      "arxiv_id": "2612.02821",
+      "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+      "authors": [
+        "Zijian Chen",
+        "Gonçalo Faria",
+        "Jingming Zhuo",
+        "Rulin Shao",
+        "Shashank Gupta",
+        "Dongfu Jiang",
+        "Luke Zettlemoyer",
+        "Pang Wei Koh",
+        "Noah A. Smith",
+        "Faeze Brahman",
+        "Pradeep Dasigi",
+        "Akari Asai"
+      ],
+      "url": "https://arxiv.org/abs/2612.02821",
+      "similarity": 0.7047,
+      "summary": "The paper introduces DR‑Anything, a framework that automatically builds simulated search environments for long‑horizon reinforcement learning by having a Deep Research agent generate questions, verifiers, and a local search corpus from a document collection. Using this framework, the authors create training environments for web search, finance, and science, cutting search wait time per rollout 233‑fold and eliminating per‑query API costs while showing no sim‑to‑real performance gap. The resulting model, DR‑Tulu2‑4B, achieves state‑of‑the‑art results on 9 of 10 benchmarks, outperforming specialized agents nearly 10 times its size and matching general models that are nearly 100 times larger."
+    },
+    {
+      "arxiv_id": "2612.02628",
+      "title": "Auditing VideoQA Benchmarks",
+      "authors": [
+        "Hao-Tang Tsui",
+        "Zhiqiu Lin",
+        "Isaac Li",
+        "Jean de Dieu Nyandwi",
+        "Siyuan Cen",
+        "Abrar Anwar",
+        "Rodolfo Corona",
+        "Kewen Wu",
+        "Chancharik Mitra",
+        "Deva Ramanan"
+      ],
+      "url": "https://arxiv.org/abs/2612.02628",
+      "similarity": 0.7047,
+      "summary": "The paper introduces guidelines based on Grice’s four maxims to audit video‑question‑answer tuples in VideoQA benchmarks, and applies them using an annotation platform on widely‑used datasets. The audit shows that 20 % to over 50 % of samples fail at least one validity check, and re‑evaluating models on the cleaned subsets can change leaderboard rankings. A post‑trained model, VidCheck, achieves AUROC scores of 0.77–0.91 for detecting problematic samples, and the authors release the annotations, clean subsets, audit protocol, and the model for future use."
+    },
+    {
+      "arxiv_id": "2612.04034",
+      "title": "Sequential Stopping Rules for LLM Reasoning",
+      "authors": [
+        "Terence D. Agbeyegbe",
+        "Toneukarin G. Agbeyegbe"
+      ],
+      "url": "https://arxiv.org/abs/2612.04034",
+      "similarity": 0.6954,
+      "summary": "The paper introduces a formal sequential‑stopping framework for long‑context reasoning in large language models, using classical sequential analysis to decide when to stop accumulating evidence. It proposes two test supermartingales—a Beta‑mixture e‑process with an \\(O(\\sqrt{n\\log n})\\) boundary and a Robbins‑stitched betting e‑process achieving the law‑of‑the‑iterated‑logarithm rate \\(O(\\sqrt{n\\log\\log n})\\)—both providing exact finite‑sample Type I error control. Experiments on self‑consistency certification and a cross‑context PaTH attention certificate show the method controls Type I error with power 0.994 and certifies 59 out of 60 GSM8K problems, with a small efficiency gap favoring the simpler Beta‑mixture."
+    }
+  ]
+}

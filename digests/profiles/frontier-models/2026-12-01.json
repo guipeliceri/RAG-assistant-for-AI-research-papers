@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-01",
-  "generated_at": "2026-12-02T16:41:41+00:00",
-  "candidates": 177,
-  "classified": 177,
-  "errors": 26,
+  "generated_at": "2026-12-03T20:56:06+00:00",
+  "candidates": 178,
+  "classified": 178,
+  "errors": 13,
   "papers": [
     {
       "arxiv_id": "2611.41565",
@@ -37,6 +37,7 @@
       "title": "InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence",
       "authors": [
         "Botao Yang",
+        "Cheng Li",
         "Chenghao Zhang",
         "Congkai Xie",
         "Dongkuan Wu",
@@ -75,6 +76,7 @@
         "Yifan Yang",
         "Yijin Zhou",
         "Yiming Zhang",
+        "Youhui Bai",
         "Yuanyi Wang",
         "Yueyang Xing",
         "Yuhang Liu",
@@ -349,6 +351,20 @@
       "reason": "Introduces a method for efficient long-context conversational memory and evaluates on relevant benchmarks"
     },
     {
+      "arxiv_id": "2611.40377",
+      "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Latent Reasoning in Language Models",
+      "authors": [
+        "Ahmed Elshabrawy",
+        "Masao Utiyama",
+        "Alham Fikri Aji"
+      ],
+      "url": "https://arxiv.org/abs/2611.40377",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new latent-reasoning architecture for language models, directly addressing reasoning and chain-of-thought improvements."
+    },
+    {
       "arxiv_id": "2611.39870",
       "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
       "authors": [
@@ -545,6 +561,20 @@
       "reason": "Introduces a new 177B LLM with million-token context and efficient streaming techniques for on-device inference, aligning with long-context and efficiency advances."
     },
     {
+      "arxiv_id": "2612.02295",
+      "title": "SkillVec: Extracting Composable Skills via Weight-Space Editing",
+      "authors": [
+        "Rituraj Sharma",
+        "Noah Provenzano",
+        "Tu Vu"
+      ],
+      "url": "https://arxiv.org/abs/2612.02295",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel weight-space editing technique for composing LoRA-adapted skills, advancing efficient post‑training adaptation of LLMs."
+    },
+    {
       "arxiv_id": "2611.41807",
       "title": "Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?",
       "authors": [
@@ -561,20 +591,19 @@
       "reason": "Investigates fine-tuning small LLMs for spatial reasoning and introduces a benchmark, aligning with reasoning and capability measurement topics."
     },
     {
-      "arxiv_id": "2611.40372",
-      "title": "Suppressed or Absent? A Statistical Test for Language Model Unlearning",
+      "arxiv_id": "2611.41870",
+      "title": "Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer",
       "authors": [
-        "Xin Zhang",
-        "Linpeng Sun",
-        "Victor S. Sheng"
+        "Engin Deniz Alpman",
+        "Hüseyin Oktay Altun"
       ],
-      "url": "https://arxiv.org/abs/2611.40372",
+      "url": "https://arxiv.org/abs/2611.41870",
       "categories": [
-        "cs.CL",
         "cs.LG",
-        "stat.ML"
+        "cs.CL",
+        "cs.CR"
       ],
-      "reason": "Introduces a new statistical test to audit and benchmark language model unlearning, fitting the profile's interest in post‑training analyses and capability measurements."
+      "reason": "Presents a new technique for probing and transferring safety/ability measurements across frontier LLMs, directly relevant to benchmarking model capabilities."
     },
     {
       "arxiv_id": "2611.40111",
@@ -700,6 +729,35 @@
       "reason": "Introduces an efficient inference architecture using a routed small decoder to speed up LLM generation."
     },
     {
+      "arxiv_id": "2611.39463",
+      "title": "Sampler Drift and Learning Error in Self-Distilled Masked Diffusion Language Models",
+      "authors": [
+        "Zhong Han"
+      ],
+      "url": "https://arxiv.org/abs/2611.39463",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces and analyzes a novel diffusion-based language model architecture and its self-distillation training dynamics."
+    },
+    {
+      "arxiv_id": "2611.40372",
+      "title": "Suppressed or Absent? A Statistical Test for Language Model Unlearning",
+      "authors": [
+        "Xin Zhang",
+        "Linpeng Sun",
+        "Victor S. Sheng"
+      ],
+      "url": "https://arxiv.org/abs/2611.40372",
+      "categories": [
+        "cs.CL",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "reason": "Introduces a new statistical test to audit and benchmark language model unlearning, fitting the profile's interest in post‑training analyses and capability measurements."
+    },
+    {
       "arxiv_id": "2611.41884",
       "title": "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
       "authors": [
@@ -728,6 +786,20 @@
         "cs.CL"
       ],
       "reason": "Introduces a 4-bit quantization method that improves long-context inference efficiency, fitting the profile's focus on quantization and long-context models."
+    },
+    {
+      "arxiv_id": "2611.40458",
+      "title": "Enhancing sLLM Translation for the Construction Domain via Fine-tuning and Retrieval-Augmented Generation",
+      "authors": [
+        "Min-Young Yu",
+        "Hanul Kim"
+      ],
+      "url": "https://arxiv.org/abs/2611.40458",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Focus on fine-tuning a small LLM and retrieval-augmented generation aligns with post‑training techniques of interest"
     },
     {
       "arxiv_id": "2611.39142",
@@ -911,18 +983,6 @@
       "reason": "Introduces a reinforcement learning method for improving reasoning in large multimodal vision-language models."
     },
     {
-      "arxiv_id": "2611.40686",
-      "title": "Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents",
-      "authors": [
-        "Jungin Kim"
-      ],
-      "url": "https://arxiv.org/abs/2611.40686",
-      "categories": [
-        "cs.CL"
-      ],
-      "reason": "Introduces a benchmark evaluating safety and task performance of LLM agents across varied request forms."
-    },
-    {
       "arxiv_id": "2611.39022",
       "title": "Equal Difficulty, Unequal Confidence: LLM Calibration and Abstention in African Languages",
       "authors": [
@@ -933,6 +993,18 @@
         "cs.CL"
       ],
       "reason": "Introduces a benchmark analysis of LLM confidence and calibration across languages, measuring model capabilities."
+    },
+    {
+      "arxiv_id": "2611.40686",
+      "title": "Same Intent, Different Actions: Request Framing as a Safety Variable in LLM Agents",
+      "authors": [
+        "Jungin Kim"
+      ],
+      "url": "https://arxiv.org/abs/2611.40686",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark evaluating safety and task performance of LLM agents across varied request forms."
     },
     {
       "arxiv_id": "2611.39588",
@@ -986,6 +1058,22 @@
         "cs.CL"
       ],
       "reason": "Introduces a new post‑training risk‑aware method and benchmark for LLM agents, fitting the profile's focus on post‑training advances and evaluation."
+    },
+    {
+      "arxiv_id": "2611.38285",
+      "title": "Sparse Attention with Entropy-Triggered KV Refresh",
+      "authors": [
+        "Yilin Guan",
+        "Sungwon Kim",
+        "Tianjian Li",
+        "Daniel Khashabi"
+      ],
+      "url": "https://arxiv.org/abs/2611.38285",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a sparse attention technique that improves efficiency and accuracy of large language model generation, aligning with frontier model efficiency and reasoning benchmarks."
     },
     {
       "arxiv_id": "2611.39099",
@@ -2110,6 +2198,21 @@
       "reason": "Introduces new evaluation tests for instruction-tuned LLM safety, a benchmark measuring model capabilities and limits."
     },
     {
+      "arxiv_id": "2611.41367",
+      "title": "Conflict-Aware Retrieval-Augmented Generation: Knowledge Conflict Detection, Reranking, and Adaptive Context Selection",
+      "authors": [
+        "Alaa Zahweh",
+        "Hadi Hasan",
+        "Ali Chehab"
+      ],
+      "url": "https://arxiv.org/abs/2611.41367",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Presents conflict detection and adaptive context selection for retrieval‑augmented generation, touching long‑context handling and evaluation of LLM‑based systems."
+    },
+    {
       "arxiv_id": "2611.40896",
       "title": "Rotation Is Not Enough: Precedence Cycles and the Design of Order Averaging for LLM Readers and Judges",
       "authors": [
@@ -2171,6 +2274,24 @@
         "cs.CL"
       ],
       "reason": "Introduces new non-generative decision models, efficiency techniques, and a benchmark for evaluating frontier model capabilities."
+    },
+    {
+      "arxiv_id": "2611.38590",
+      "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+      "authors": [
+        "Eason Lai",
+        "Xiandong Zou",
+        "Yujia Hu",
+        "Michael Sejr Schlichtkrull",
+        "Wei Gao",
+        "Rui Cao"
+      ],
+      "url": "https://arxiv.org/abs/2611.38590",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a benchmark evaluating RAG-based QA systems, fitting the profile's interest in benchmarks measuring capabilities of frontier models."
     },
     {
       "arxiv_id": "2611.38957",
@@ -2371,6 +2492,24 @@
         "cs.CL"
       ],
       "reason": "Analyzes and critiques a benchmark for LLM judges, directly relating to measuring model capabilities."
+    },
+    {
+      "arxiv_id": "2611.39889",
+      "title": "DynaDrive-Bench: Evaluating LLM Driving Agents on User Experience in a Dynamic City",
+      "authors": [
+        "Jingjie Hu",
+        "Lei Li",
+        "Jiayi Su",
+        "Runmin Cong",
+        "Cong Zhang",
+        "Wencheng Han"
+      ],
+      "url": "https://arxiv.org/abs/2611.39889",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLM agents' capabilities in dynamic driving scenarios, aligning with the profile's interest in capability benchmarks."
     },
     {
       "arxiv_id": "2611.39516",

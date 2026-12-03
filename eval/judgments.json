@@ -602,5 +602,21 @@
   "acf8a49d322d:2611.37385": {
     "relevant": true,
     "reason": "Introduces a new post-training signal fusion method for LLMs, directly addressing post-training techniques in the interest profile."
+  },
+  "acf8a49d322d:2611.41565": {
+    "relevant": true,
+    "reason": "Introduces a benchmark/analysis for probing LLM knowledge boundaries and hallucination, fitting the profile's focus on capability limits and evaluation methods."
+  },
+  "acf8a49d322d:2611.39712": {
+    "relevant": false,
+    "reason": "The paper studies input tweaks for decision models, not frontier LLM architectures, scaling, or benchmark of state-of-the-art models."
+  },
+  "acf8a49d322d:2611.38951": {
+    "relevant": true,
+    "reason": "Benchmarks new decision models, a frontier model type, aligning with interest in benchmarks and new model releases."
+  },
+  "acf8a49d322d:2611.41685": {
+    "relevant": true,
+    "reason": "Introduces a benchmark evaluating LLM agents' capabilities, matching the profile's interest in capability benchmarks."
   }
 }
