@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T10:29:12+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 108,
+  "papers": [
+    {
+      "arxiv_id": "2612.04691",
+      "title": "DataSmith: Synthesizing Multilingual Instruction-Tuning Data with the Help of External Tools",
+      "authors": [
+        "Lester James V. Miranda",
+        "Anna Korhonen"
+      ],
+      "url": "https://arxiv.org/abs/2612.04691",
+      "similarity": 0.7247,
+      "summary": "DataSmith is a framework that generates multilingual instruction‑tuning data by having a teacher language model research with external tools—such as web access, linguistic knowledge bases, and expert systems—before producing supervised finetuning examples. Across 11 languages, models trained on DataSmith’s output beat a classic synthetic‑data pipeline on cultural knowledge, commonsense reasoning, and knowledge‑based tasks, with the biggest improvements in low‑ to mid‑resource languages (+5.5 pp over the base model and +4.0 pp over the baseline pipeline). Native speakers also rate DataSmith‑generated data higher for instruction following and coherence, and analysis shows the system makes more tool calls and relies more on linguistic resources for less‑resourced languages."
+    },
+    {
+      "arxiv_id": "2612.05100",
+      "title": "From Intervention to Skill: Evolving Small--large Language Model Collaboration",
+      "authors": [
+        "Zhenning Shi",
+        "Ran Wei",
+        "Ning Song",
+        "Yongqi Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.05100",
+      "similarity": 0.7193,
+      "summary": "The paper introduces Intervention‑to‑Skill (I2S), a method that turns large‑model interventions into reusable skills for small‑large language‑model collaboration. I2S localizes when stronger assistance is needed, grounds the effect in environment feedback, and uses trajectory context to identify a reusable procedural residual, letting the small‑model policy improve while the models themselves stay fixed. Across ALFWorld, WebShop, and ScienceWorld, I2S consistently outperforms strong routing and skill‑based baselines, achieving 27.1 score‑point gains and up to 63.2 % reduction in weighted token usage, while reducing large‑model involvement over time."
+    },
+    {
+      "arxiv_id": "2612.05253",
+      "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+      "authors": [
+        "Jack Hsieh",
+        "Neil Band",
+        "Tengyu Ma",
+        "Tatsunori Hashimoto"
+      ],
+      "url": "https://arxiv.org/abs/2612.05253",
+      "similarity": 0.7147,
+      "summary": "The paper introduces TRIP (Thoughtful ReInforcement Pretraining), a method that first warm‑starts a text‑prediction reward model with standard continued pretraining (CPT) so it can robustly use “thoughts,” then alternates between reasoning‑based reinforcement learning and CPT. In data‑constrained experiments on a corpus of machine‑learning papers, TRIP matches standard CPT while using 1.94× more tokens, and at 8 B parameters it matches CPT with 3× more unique tokens, showing favorable scaling with token count, parameter count, and optimization steps."
+    },
+    {
+      "arxiv_id": "2612.05680",
+      "title": "Guará 0.8B: A Small Language Model for Brazilian Contexts",
+      "authors": [
+        "Wandemberg Gibaut",
+        "Pedro Augusto Luiz"
+      ],
+      "url": "https://arxiv.org/abs/2612.05680",
+      "similarity": 0.7143,
+      "summary": "Guará 0.8B is a small language model for Brazilian contexts created by continuing pretraining and instruction tuning of Qwen3.5 0.8B Base, using a 50‑million‑token Aurora‑PT adaptation stage and one billion serialized instruction tokens, which yields a 752‑million‑parameter model. The authors evaluate it against five other compact instruction models on nine Portuguese‑harness tasks and 44 tasks from a modified PoETa V2 execution, auditing 318 model‑task artifacts, and find that Guará attains the highest ENEM, OAB, and HateBR macro‑F1 scores among the comparators, though examination‑source overlap limits claims of generalization. The paper also documents task coverage, dataset substitutions, output‑scoring sensitivity, and corrected similarity scoring, presenting a reproducible compact‑model recipe and a task‑dependent evaluation profile while noting that examination overlap, absent ablations, and protocol differences constrain causal and generalization conclusions."
+    },
+    {
+      "arxiv_id": "2612.06258",
+      "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+      "authors": [
+        "Sara Rosenthal",
+        "Siva Sankalp Patel",
+        "Kshitij Fadnis",
+        "Sadhana Kumaravel",
+        "Danish Contractor"
+      ],
+      "url": "https://arxiv.org/abs/2612.06258",
+      "similarity": 0.7142,
+      "summary": "The paper identifies gaps in existing instruction‑following benchmarks by analyzing 11 datasets and compiling a shared set of 78 constraint types. It then introduces PLAIDEval, a new benchmark of 1,450 items split into Base, Reason, ICL, Agentic, and Unsolvable, generated via a synthetic pipeline and filtered by verifiers. On the 1,300 solvable items, the best frontier model scores .37 and the best local model scores .25 (STRICT), far below the .70–.95 scores seen on current benchmarks, showing that models struggle most on the newly added gap splits."
+    }
+  ]
+}

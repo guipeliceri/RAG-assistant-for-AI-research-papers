@@ -618,5 +618,21 @@
   "acf8a49d322d:2611.41685": {
     "relevant": true,
     "reason": "Introduces a benchmark evaluating LLM agents' capabilities, matching the profile's interest in capability benchmarks."
+  },
+  "acf8a49d322d:2611.40090": {
+    "relevant": true,
+    "reason": "Introduces a benchmark-based analysis of LLMs' ability to predict other AI systems' performance, aligning with interest in capability benchmarks."
+  },
+  "acf8a49d322d:2612.02061": {
+    "relevant": true,
+    "reason": "Introduces a new LLM-based data curation method and efficient cascade for pretraining, directly addressing pretraining data recipes and efficiency."
+  },
+  "acf8a49d322d:2612.02437": {
+    "relevant": true,
+    "reason": "Introduces a new benchmark and evaluation framework for LLM decision-making, fitting the profile's interest in capability benchmarks."
+  },
+  "acf8a49d322d:2612.00190": {
+    "relevant": true,
+    "reason": "The survey analyzes LLM/VLM architectures and multimodal world modeling, directly covering topics in the profile."
   }
 }

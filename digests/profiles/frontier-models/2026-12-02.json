@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T20:54:45+00:00",
-  "candidates": 137,
-  "classified": 137,
-  "errors": 21,
+  "generated_at": "2026-12-04T10:41:22+00:00",
+  "candidates": 138,
+  "classified": 138,
+  "errors": 10,
   "papers": [
     {
       "arxiv_id": "2612.00190",
@@ -161,6 +161,21 @@
       "reason": "Introduces a multilingual jailbreak benchmark that evaluates safety alignment limits of frontier LLMs."
     },
     {
+      "arxiv_id": "2612.02380",
+      "title": "Taught Alike, Graded Alike: Why Better Models Make the Same Mistakes",
+      "authors": [
+        "Liang Yue",
+        "Eric A. Vance"
+      ],
+      "url": "https://arxiv.org/abs/2612.02380",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Analyzes benchmark errors and reward model evaluation for frontier LLMs, directly relevant to measuring capabilities of state-of-the-art models."
+    },
+    {
       "arxiv_id": "2612.01514",
       "title": "Mighty Models, Terrible Teammates",
       "authors": [
@@ -233,22 +248,18 @@
       "reason": "Introduces a benchmark evaluating LLMs on decision-focused tasks, fitting the profile's interest in capability benchmarks."
     },
     {
-      "arxiv_id": "2612.01625",
-      "title": "Learning to Reason More Implicitly Improves Explicit Reasoning on Harder Problems",
+      "arxiv_id": "2612.02065",
+      "title": "Not All Evidence Is Equal: Source-Sensitive Calibration in Large Language Models",
       "authors": [
-        "Yupei Du",
-        "Yuekun Yao",
-        "Michael Sullivan",
-        "Philipp Mondorf",
-        "Alexander Koller"
+        "Sercan Karakaş",
+        "Yusuf Şimşek"
       ],
-      "url": "https://arxiv.org/abs/2612.01625",
+      "url": "https://arxiv.org/abs/2612.02065",
       "categories": [
-        "cs.LG",
-        "cs.AI",
-        "cs.CL"
+        "cs.CL",
+        "cs.AI"
       ],
-      "reason": "Introduces a new training method to improve chain-of-thought reasoning in LLMs, directly relevant to reasoning advances."
+      "reason": "Introduces a benchmark evaluating LLMs' source-sensitive calibration, measuring model capabilities."
     },
     {
       "arxiv_id": "2612.00199",
@@ -380,6 +391,24 @@
       "reason": "Introduces a novel inference-serving technique (quality checking and rewind) that impacts fast inference and generation efficiency."
     },
     {
+      "arxiv_id": "2612.01625",
+      "title": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
+      "authors": [
+        "Yupei Du",
+        "Yuekun Yao",
+        "Michael Sullivan",
+        "Philipp Mondorf",
+        "Alexander Koller"
+      ],
+      "url": "https://arxiv.org/abs/2612.01625",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new training method to improve chain-of-thought reasoning in LLMs, directly relevant to reasoning advances."
+    },
+    {
       "arxiv_id": "2612.01699",
       "title": "Delivered Sooner: Learned Brevity Travels With a Reasoning Model's Feed-Forward Weights",
       "authors": [
@@ -494,6 +523,23 @@
         "cs.CL"
       ],
       "reason": "Analyzes multimodal LLM capabilities and benchmark design, fitting the multimodal and benchmark focus of the profile"
+    },
+    {
+      "arxiv_id": "2612.01198",
+      "title": "NeuroBlu Medication Insights Model: Expert-Reviewed LLM Pre-Annotation and Quantization for Efficient Medication Extraction from Clinical Notes",
+      "authors": [
+        "Deepali Kulkarni",
+        "Amey Girdhari",
+        "Padmagirisan Sai Subramanian",
+        "Mayowa Oyesanya",
+        "Leslie Way",
+        "Sarah Davison"
+      ],
+      "url": "https://arxiv.org/abs/2612.01198",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Focuses on quantization of a 27B LLM for efficient inference, aligning with the profile's interest in model efficiency."
     },
     {
       "arxiv_id": "2612.02240",
@@ -666,6 +712,21 @@
         "cs.CL"
       ],
       "reason": "Introduces a novel speculative execution framework that speeds up reasoning agents, aligning with efficiency and reasoning advances in frontier models."
+    },
+    {
+      "arxiv_id": "2612.00739",
+      "title": "Parity Replay: Recovering Unfiltered Rollouts from Filtered LLM Self-Training Logs",
+      "authors": [
+        "Bo Li",
+        "Jiyu Wei",
+        "Zhanjie Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.00739",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Addresses RL-based reasoning improvement and bias correction in LLM self‑training, fitting post‑training reinforcement learning topics."
     },
     {
       "arxiv_id": "2612.01303",
@@ -873,6 +934,48 @@
       "reason": "Introduces a fast inference technique (speculative decoding) for LLMs, aligning with efficiency advances."
     },
     {
+      "arxiv_id": "2612.01807",
+      "title": "UzBLiMP: A Benchmark of Linguistic Minimal Pairs for Uzbek in Three Alphabets",
+      "authors": [
+        "Kattabek Norbaev",
+        "Javohir Matniyozov"
+      ],
+      "url": "https://arxiv.org/abs/2612.01807",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLMs' grammatical capabilities, fitting the profile's interest in capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.01246",
+      "title": "Plurality, Framing, and Evidence Boundaries in AI-Generated Museum Interpretation: A Qwen3-VL Diagnostic Study",
+      "authors": [
+        "Amalia Foka"
+      ],
+      "url": "https://arxiv.org/abs/2612.01246",
+      "categories": [
+        "cs.CV",
+        "cs.CL",
+        "cs.CY",
+        "cs.DL"
+      ],
+      "reason": "Introduces a diagnostic benchmark evaluating a frontier multimodal model's capabilities and limits"
+    },
+    {
+      "arxiv_id": "2612.00909",
+      "title": "Evaluating KV-Cache Eviction Policies for LLM Agents: The Effect on the Shared System Prompt",
+      "authors": [
+        "Hriday Ampavatina",
+        "Magdalini Eirinaki"
+      ],
+      "url": "https://arxiv.org/abs/2612.00909",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Addresses KV-cache eviction and inference efficiency for LLM agents, fitting the profile's focus on fast inference and benchmarking."
+    },
+    {
       "arxiv_id": "2612.01740",
       "title": "Query-Oriented and Reasoning-Aware Perception for Versatile Speech Understanding",
       "authors": [
@@ -968,6 +1071,20 @@
         "cs.AI"
       ],
       "reason": "Analyzes LLM memorization and familiarity, a capability benchmark of frontier models"
+    },
+    {
+      "arxiv_id": "2612.01008",
+      "title": "From Hosted Models to Open-Weight Judges: GauntletScore Sovereign Reaches 79.55 on LLM-AggreFact",
+      "authors": [
+        "Ernie Hobbs",
+        "Jim Hinson"
+      ],
+      "url": "https://arxiv.org/abs/2612.01008",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Presents a new open-weight judge system and reports benchmark performance, fitting the profile's interest in capability benchmarks for frontier models."
     },
     {
       "arxiv_id": "2612.01085",
@@ -1125,6 +1242,41 @@
         "cs.CL"
       ],
       "reason": "Introduces a new evaluation framework/benchmark for fact-checking, aligning with the profile's interest in benchmarks measuring model capabilities."
+    },
+    {
+      "arxiv_id": "2612.02313",
+      "title": "When Does Feedback Help? Evaluating Feedback for Iterative Refinement in Coding Agents",
+      "authors": [
+        "Amin Banayeeanzade",
+        "Mengxuan Hu",
+        "Qingchuan Yang",
+        "Faisal Hamman",
+        "Zhiqi Huang",
+        "Sai Praneeth Karimireddy",
+        "Alfy Samuel"
+      ],
+      "url": "https://arxiv.org/abs/2612.02313",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Evaluates feedback-driven iterative refinement, a post‑training technique, and provides a benchmark for model capabilities on coding tasks."
+    },
+    {
+      "arxiv_id": "2612.01703",
+      "title": "From Words to Hues: How LLM Representations Align with Human Colour-Naming Geometry",
+      "authors": [
+        "Rafique Ahmed",
+        "Dimitris Mylonas",
+        "Giovanni Luca Masala",
+        "Alexandros Koliousis"
+      ],
+      "url": "https://arxiv.org/abs/2612.01703",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a probing benchmark that evaluates LLM hidden-state geometry against human colour-naming, measuring model capabilities."
     },
     {
       "arxiv_id": "2612.00398",
