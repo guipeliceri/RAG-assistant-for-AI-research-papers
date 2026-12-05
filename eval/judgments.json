@@ -634,5 +634,13 @@
   "acf8a49d322d:2612.00190": {
     "relevant": true,
     "reason": "The survey analyzes LLM/VLM architectures and multimodal world modeling, directly covering topics in the profile."
+  },
+  "acf8a49d322d:2612.00738": {
+    "relevant": true,
+    "reason": "Analyzes Mixture of Experts routing and expert specialization, directly addressing MoE architecture and efficiency."
+  },
+  "acf8a49d322d:2612.01443": {
+    "relevant": true,
+    "reason": "Introduces a method to extend LLMs to speech, a multimodal model advancement within the profile"
   }
 }
