@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-03",
-  "generated_at": "2026-12-05T02:45:22+00:00",
+  "generated_at": "2026-12-06T01:58:42+00:00",
   "candidates": 78,
   "classified": 78,
-  "errors": 1,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2612.04461",
@@ -906,6 +906,32 @@
         "cs.CL"
       ],
       "reason": "Introduces a new method for agent tool restriction and evaluates it on a benchmark measuring model capabilities."
+    },
+    {
+      "arxiv_id": "2612.04464",
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "authors": [
+        "Yingpeng Ma",
+        "Yifei Leng",
+        "Yixin Huang",
+        "Yurun Chen",
+        "Chiyu Song",
+        "Shudong Liu",
+        "Jianing Zhao",
+        "Pu Shi",
+        "Xinyi Yang",
+        "Yafu Li",
+        "Jianhao Yan",
+        "Yun Luo",
+        "Dehan Kong",
+        "Derek F. Wong"
+      ],
+      "url": "https://arxiv.org/abs/2612.04464",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating frontier model capabilities in realistic organizational tasks"
     },
     {
       "arxiv_id": "2612.02679",

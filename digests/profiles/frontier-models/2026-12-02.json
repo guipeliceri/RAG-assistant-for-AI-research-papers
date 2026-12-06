@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-02",
-  "generated_at": "2026-12-05T02:45:53+00:00",
+  "generated_at": "2026-12-06T01:58:59+00:00",
   "candidates": 138,
   "classified": 138,
-  "errors": 5,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2612.00190",
@@ -67,6 +67,20 @@
       "reason": "Introduces a multimodal method to align LLM reasoning trajectories for speech, fitting the multimodal and reasoning focus."
     },
     {
+      "arxiv_id": "2612.01210",
+      "title": "Multilingual Bulls & Cows: Large Language Models Play Worse Than a Simple Algorithmic Policy",
+      "authors": [
+        "Dmitrii Khizbullin",
+        "David R. Pugh"
+      ],
+      "url": "https://arxiv.org/abs/2612.01210",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLM decision quality, fitting the profile's interest in capability measurement."
+    },
+    {
       "arxiv_id": "2612.02437",
       "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
       "authors": [
@@ -85,6 +99,23 @@
         "cs.LG"
       ],
       "reason": "Introduces a new benchmark and evaluation framework for assessing LLM decision-making capabilities, fitting the profile's focus on capability measurement."
+    },
+    {
+      "arxiv_id": "2612.00790",
+      "title": "Latent Tools and Latent Context: Grounding Generation in Deterministic Sources",
+      "authors": [
+        "Liwei Zhang",
+        "ZhiMing Tong",
+        "Mochen Guan",
+        "Linzhe Li",
+        "Xinguang Xiao"
+      ],
+      "url": "https://arxiv.org/abs/2612.00790",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a novel inference-time augmentation (latent tools/context) for LLMs that improves grounding, efficiency, and reduces context usage, aligning with frontier model advances."
     },
     {
       "arxiv_id": "2612.00738",
@@ -243,6 +274,19 @@
         "cs.CL"
       ],
       "reason": "Introduces new benchmarks and evaluation methods for LLM capabilities, fitting the profile's interest in capability measurement."
+    },
+    {
+      "arxiv_id": "2612.02436",
+      "title": "When Budget Forcing Fails: Forced \"Wait\" Extensions Add Little Beyond the Token Cap and Run-to-Run Noise",
+      "authors": [
+        "Luis Leal"
+      ],
+      "url": "https://arxiv.org/abs/2612.02436",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Evaluates a post‑training reasoning control technique (budget forcing) and its impact on model performance, fitting the profile's focus on reasoning methods and benchmarks."
     },
     {
       "arxiv_id": "2612.02419",
@@ -828,6 +872,24 @@
         "cs.CL"
       ],
       "reason": "Introduces a novel post‑training technique to evaluate and weight model-generated answers, advancing reasoning and capability assessment of LLMs."
+    },
+    {
+      "arxiv_id": "2612.01508",
+      "title": "SemanticStress: A Dose-Controlled Benchmark for Visual-Semantic Grounding",
+      "authors": [
+        "Haoran Zhao",
+        "Biao Xiang",
+        "Sehyuk Park",
+        "Eduard Hovy",
+        "Caren Han"
+      ],
+      "url": "https://arxiv.org/abs/2612.01508",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new multimodal benchmark to evaluate vision-language model capabilities, fitting the profile's interest in benchmarks for state-of-the-art models."
     },
     {
       "arxiv_id": "2612.00550",

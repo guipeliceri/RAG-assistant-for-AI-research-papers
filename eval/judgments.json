@@ -642,5 +642,25 @@
   "acf8a49d322d:2612.01443": {
     "relevant": true,
     "reason": "Introduces a method to extend LLMs to speech, a multimodal model advancement within the profile"
+  },
+  "acf8a49d322d:2612.03587": {
+    "relevant": true,
+    "reason": "Introduces a new decoding method and benchmarks to assess and improve LLM capability, aligning with the profile's focus on capability measurement and inference advances."
+  },
+  "acf8a49d322d:2612.03091": {
+    "relevant": true,
+    "reason": "Introduces a novel distillation method for LLMs that targets internal reasoning circuits, aligning with efficiency and reasoning topics in the profile."
+  },
+  "acf8a49d322d:2612.02821": {
+    "relevant": false,
+    "reason": "Focuses on simulated RL environments for research agents, not on LLM architectures, training, or benchmarks."
+  },
+  "acf8a49d322d:2612.02628": {
+    "relevant": true,
+    "reason": "Focuses on auditing and improving VideoQA benchmarks, aligning with interest in benchmarks that assess model capabilities."
+  },
+  "acf8a49d322d:2612.04034": {
+    "relevant": true,
+    "reason": "Introduces statistical stopping methods for long-context LLM reasoning, directly addressing reasoning and efficiency topics in the profile."
   }
 }

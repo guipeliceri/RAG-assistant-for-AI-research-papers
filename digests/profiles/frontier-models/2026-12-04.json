@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T02:45:19+00:00",
+  "generated_at": "2026-12-06T01:58:39+00:00",
   "candidates": 108,
   "classified": 108,
-  "errors": 5,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2612.05507",
@@ -348,6 +348,32 @@
         "cs.CL"
       ],
       "reason": "Introduces a new scalable language model architecture and training recipe with benchmarking and efficiency improvements."
+    },
+    {
+      "arxiv_id": "2612.05720",
+      "title": "ARISE: Understanding Failure Modes and Improving the Performance of RLT in Practice",
+      "authors": [
+        "Junyu Lu",
+        "Jinwei Liu",
+        "Shichao Weng",
+        "Yuhua Zhou",
+        "Cheng Qian",
+        "Haojie Luo",
+        "Wantong Zhang",
+        "Zhiqiang Wang",
+        "Zixuan Feng",
+        "Rongfeng Wang",
+        "Chuan Xiao",
+        "Shuyuan Zheng",
+        "Jinwei Du",
+        "Tiancheng Feng",
+        "Guanwu Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.05720",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new RL training recipe for multimodal vision-language-action models, aligning with post‑training and multimodal model advances."
     },
     {
       "arxiv_id": "2612.04941",
@@ -845,6 +871,20 @@
       "reason": "Introduces a long-context benchmark evaluating memory and implicit associations, fitting the profile's interest in benchmarks and long-context capabilities."
     },
     {
+      "arxiv_id": "2612.05414",
+      "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+      "authors": [
+        "Qunhui Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.05414",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new retrieval architecture that significantly improves multi-hop reasoning performance of LLMs on key benchmarks."
+    },
+    {
       "arxiv_id": "2612.05645",
       "title": "E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries",
       "authors": [
@@ -1136,6 +1176,21 @@
         "cs.LG"
       ],
       "reason": "Focuses on RL-based post-training for reasoning in language/vision agents, matching reinforcement learning for reasoning."
+    },
+    {
+      "arxiv_id": "2612.05670",
+      "title": "Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training",
+      "authors": [
+        "Hsiao-Ying Huang",
+        "Abdelrahman Mohamed",
+        "Hung-yi Lee"
+      ],
+      "url": "https://arxiv.org/abs/2612.05670",
+      "categories": [
+        "cs.CL",
+        "eess.AS"
+      ],
+      "reason": "Introduces a preference optimization method for spoken language models, aligning with post‑training and multimodal model advances."
     },
     {
       "arxiv_id": "2612.05675",
