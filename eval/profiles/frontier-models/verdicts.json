@@ -5758,5 +5758,37 @@
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06321": {
   "reason": "The paper focuses on representation analysis rather than model architectures, scaling, training methods, or benchmarks relevant to frontier LLM advances.",
   "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06719": {
+  "reason": "Introduces a new adaptive routing technique for Mixture-of-Experts LLMs, advancing model efficiency.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06721": {
+  "reason": "Analyzes pretraining strategies for multimodal (text-audio) language models, a core topic of frontier model advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06745": {
+  "reason": "Introduces a new benchmark and memory architecture for long-context, persona-conditioned reasoning with RL fine-tuning, aligning with frontier model advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06759": {
+  "reason": "Focuses on fairness steering and prompt-based control, not on model architecture, training, scaling, or benchmark advances.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06874": {
+  "reason": "Introduces new large models, fine‑tuning and policy optimization methods, and a benchmark for cultural translation performance.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06883": {
+  "reason": "It studies LLM reasoning strategies and efficiency in multi-agent assistants, directly addressing reasoning and cost/latency trade‑offs.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06892": {
+  "reason": "Focuses on RAG reranking for multi-hop QA, not on frontier model architectures, scaling, or core LLM advancements.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06917": {
+  "reason": "Introduces a post‑training knowledge editing technique to improve factual updates in large language models, aligning with frontier model post‑training advances.",
+  "relevant": true
  }
 }

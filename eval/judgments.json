@@ -662,5 +662,9 @@
   "acf8a49d322d:2612.04034": {
     "relevant": true,
     "reason": "Introduces statistical stopping methods for long-context LLM reasoning, directly addressing reasoning and efficiency topics in the profile."
+  },
+  "acf8a49d322d:2612.04691": {
+    "relevant": true,
+    "reason": "Introduces a tool-augmented method for generating instruction-tuning data, directly relating to instruction tuning in large language models."
   }
 }

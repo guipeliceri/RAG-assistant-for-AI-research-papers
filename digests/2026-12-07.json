@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T02:10:07+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 8,
+  "papers": [
+    {
+      "arxiv_id": "2612.06917",
+      "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+      "authors": [
+        "Keli He",
+        "Xiaopeng Li",
+        "Shasha Li",
+        "Jintao Tang",
+        "Puzhen Su",
+        "Chunxi Guo",
+        "Chen Xu",
+        "Ting Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.06917",
+      "similarity": 0.71,
+      "summary": "The paper investigates why edited language models can revert to old facts when prompts contain contextual cues, showing that this rollback involves three distinct stages in the network. It proposes RSR‑Edit, a stage‑specific refinement that targets each stage with tailored objectives while only updating the editor’s parameters. Experiments on five editing methods, three model backbones, two datasets, and three prefixes demonstrate that RSR‑Edit generally suppresses contextual knowledge rollback."
+    },
+    {
+      "arxiv_id": "2612.06874",
+      "title": "RednoteMT:Technical Report",
+      "authors": [
+        "Linjuan Wu",
+        "Yiwen Qiu",
+        "Ye Guo",
+        "Xinze Lyu",
+        "Dingming Li",
+        "Zhongyi Sang",
+        "Hui Yao",
+        "Xing Yue",
+        "Zhe Xue",
+        "Fei Zhao",
+        "Mu Chuan",
+        "Yao Hu",
+        "Xiaobo Wang",
+        "Weiming Lu",
+        "Jun Xiao",
+        "Yongliang Shen"
+      ],
+      "url": "https://arxiv.org/abs/2612.06874",
+      "similarity": 0.7036,
+      "summary": "The paper introduces RednoteMT, a framework and model family that treats cultural effectiveness as a shared objective for translating and evaluating social‑media text. It combines an Agent Judger evaluator with adaptive cultural knowledge retrieval and an Agent Translation workflow that lets models decide whether to retrieve external evidence before producing a translation, and trains RednoteMT‑pro from GLM‑5 (744B‑A40B) with supervised fine‑tuning and group relative policy optimization, and RednoteMT from Qwen3.6‑27B with agentic supervised fine‑tuning on refined trajectories covering retrieval decisions, tool use, and evidence‑informed translation. On the CUE‑MT human‑evaluated set of 980 examples, RednoteMT‑pro achieves a culturally ineffective translation rate of 4.49%, tying for state‑of‑the‑art among large models, while the 27B RednoteMT model has a 5.82% rate in non‑thinking mode, showing a balance between cultural effectiveness and inference efficiency across model scales."
+    },
+    {
+      "arxiv_id": "2612.06759",
+      "title": "Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering",
+      "authors": [
+        "Yifan Liu",
+        "Yaokun Liu",
+        "Ching-Yu Lin",
+        "Daniel Yue Zhang",
+        "Ruichen Yao",
+        "Zelin Li",
+        "Gyuseok Lee",
+        "Mano Paul",
+        "Rahul Gupta",
+        "Dong Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.06759",
+      "similarity": 0.6799,
+      "summary": "The paper introduces PRISM, a lightweight framework that combines prompt‑based and representation‑based steering to reduce the fairness steering tax that can hurt model utility. PRISM first detects risky representations with a structured linear detector trained via orthogonal subspace factorization and sparse component aggregation, then corrects them using a learned low‑rank residual mapping that keeps beneficial fairness effects. Across three large language models, PRISM raises demographic factuality by up to 13.6 points and BBQ accuracy by up to 9.3 points compared with prompting alone."
+    },
+    {
+      "arxiv_id": "2612.06721",
+      "title": "Rethinking Text-First Pretraining for Audio Language Models",
+      "authors": [
+        "Joosung Lee",
+        "Shukjae Choi",
+        "Cheonbok Park",
+        "Shinyoung Joo",
+        "Hwiyeol Jo",
+        "Soyoon Kim",
+        "Joonsuk Park",
+        "Jeonghoon Kim"
+      ],
+      "url": "https://arxiv.org/abs/2612.06721",
+      "similarity": 0.6725,
+      "summary": "This paper investigates how to allocate a fixed pretraining budget when extending a language model from text to audio. The authors compare a text‑first continued pretraining strategy (CPT) with joint text‑audio pretraining from scratch (SPT) across matched budgets, mixture ratios, and model scales, keeping architecture and data constant. They find that SPT consistently yields a better balance between text and audio performance, indicating that introducing both objectives simultaneously during training is more effective than a sequential approach, a trend that holds for Mixture‑of‑Experts models and speech‑generation tasks and persists after fine‑tuning on speech question answering."
+    },
+    {
+      "arxiv_id": "2612.06883",
+      "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+      "authors": [
+        "Rohit Kumar",
+        "Eeshan Dhawan",
+        "Prateek Kulkarni"
+      ],
+      "url": "https://arxiv.org/abs/2612.06883",
+      "similarity": 0.6506,
+      "summary": "The paper evaluates how a multi‑agent assistant can decide which agent acts next in a programmatic advertising system. It compares three approaches—continuous reasoning with an LLM at every step, upfront planning once, and a hybrid “Reasoning on Demand” (RoD) that plans ahead but calls the LLM only when a runtime anomaly is flagged or before a key hand‑off. On 400 live queries scored by experts, RoD achieves the same quality as continuous reasoning while matching the cost of upfront planning, cutting cost by about 40 % and halving the median latency of ReAct, though it still can fail on semantically flawed plans."
+    }
+  ]
+}

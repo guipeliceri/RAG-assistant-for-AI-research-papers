@@ -1077,7 +1077,94 @@
    "openness": 5,
    "reach": 5,
    "result": 3
+  },
+  "openai/gpt-oss-120b:2612.06719": {
+   "appeal": 3,
+   "novelty": 4,
+   "openness": 2,
+   "reach": 4,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.06721": {
+   "appeal": 3,
+   "novelty": 3,
+   "openness": 2,
+   "reach": 3,
+   "result": 3
+  },
+  "openai/gpt-oss-120b:2612.06745": {
+   "appeal": 3,
+   "novelty": 4,
+   "openness": 5,
+   "reach": 4,
+   "result": 3
+  },
+  "openai/gpt-oss-120b:2612.06759": {
+   "appeal": 3,
+   "novelty": 4,
+   "openness": 5,
+   "reach": 5,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.06874": {
+   "appeal": 2,
+   "novelty": 4,
+   "openness": 2,
+   "reach": 4,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.06883": {
+   "appeal": 3,
+   "novelty": 3,
+   "openness": 2,
+   "reach": 4,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.06892": {
+   "appeal": 4,
+   "novelty": 4,
+   "openness": 2,
+   "reach": 5,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.06917": {
+   "appeal": 3,
+   "novelty": 4,
+   "openness": 2,
+   "reach": 4,
+   "result": 3
   }
  },
- "stage_b": {}
+ "stage_b": {
+  "openai/gpt-oss-120b:2026-12-07:2612.06719": {
+   "affiliations": "Affiliation: Center for Embedded & Cyber-Physical Systems, University of California, Irvine ; Irvine ; California ; USA ; Affiliation: Center for Embedded & Cyber-Physical Systems, University of California, Irvine ; Irvine ; California ; USA",
+   "probability": 0.021,
+   "reason": "The paper aligns strongly with current hot topics (trend ≈ 0.82) and offers a novel, practical energy‑saving method for MoE models, but lacks prior top‑3 author reputation and a code link, keeping its hit chance modestly above the baseline.",
+   "source": "arXiv HTML v1"
+  },
+  "openai/gpt-oss-120b:2026-12-07:2612.06745": {
+   "affiliations": "Affiliation: Junnan Ren, Tangjie Lv, Tao Jin, and Zhou Zhao",
+   "probability": 0.04,
+   "reason": "The paper aligns closely with recent hot topics (trend = 0.826) and provides open code and a new dataset, boosting its appeal, but lacks prior top‑3 author influence, so its chance is modestly above the 0.7% baseline.",
+   "source": "arXiv HTML v1"
+  },
+  "openai/gpt-oss-120b:2026-12-07:2612.06759": {
+   "affiliations": "Affiliation: University of Illinois Urbana-Champaign ; Affiliation: University of Illinois Urbana-Champaign ; Affiliation: University of Illinois Urbana-Champaign ; Affiliation: Scale AI ; Affiliation: University of Illinois Urbana-Champaign ; Affiliation: University of Illinois Urbana-Champaign ; Affiliation: University of Illinois Urbana-Champaign ; Affiliation: Amazon ; Affiliation: Amazon ; Af",
+   "probability": 0.035,
+   "reason": "The paper aligns strongly with current hot topics (trend ≈ 0.82), offers code, and tackles a timely fairness‑steering issue, but lacks prior top‑3 author pedigree, so its hit chance is modestly above the 0.7% baseline.",
+   "source": "arXiv HTML v1"
+  },
+  "openai/gpt-oss-120b:2026-12-07:2612.06883": {
+   "affiliations": "Affiliation: MiQ Digital, Bengaluru, India ; Affiliation: Corresponding email: prateek.kulkarni@miqdigital.com",
+   "probability": 0.04,
+   "reason": "The paper aligns strongly with current hot topics (trend ≈ 0.83) and presents a real‑world deployment with clear cost/latency benefits, but lacks prior top‑3 author credit and a public code link, keeping its hit chance modestly above the baseline (~0.7%).",
+   "source": "arXiv HTML v1"
+  },
+  "openai/gpt-oss-120b:2026-12-07:2612.06892": {
+   "affiliations": "",
+   "probability": 0.022,
+   "reason": "The paper tackles a hot RAG multi‑hop problem with a novel, training‑free reranker and strong empirical gains, and its topic aligns closely (trend 0.76) with recent winners, but the lack of a code link and no prior top‑3 authors keep its odds modestly above the base 0.7%.",
+   "source": "arXiv HTML v1"
+  }
+ }
 }

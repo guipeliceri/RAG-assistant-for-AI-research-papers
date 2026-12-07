@@ -1,0 +1,135 @@
+{
+  "profile": "frontier-models",
+  "profile_name": "Advances in current frontier models",
+  "profile_fingerprint": "f0f03a6fcb04",
+  "model": "openai/gpt-oss-120b",
+  "borderline": "include",
+  "threshold": null,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T02:10:36+00:00",
+  "candidates": 8,
+  "classified": 8,
+  "errors": 0,
+  "papers": [
+    {
+      "arxiv_id": "2612.06917",
+      "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+      "authors": [
+        "Keli He",
+        "Xiaopeng Li",
+        "Shasha Li",
+        "Jintao Tang",
+        "Puzhen Su",
+        "Chunxi Guo",
+        "Chen Xu",
+        "Ting Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.06917",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "Introduces a post‑training knowledge editing technique to improve factual updates in large language models, aligning with frontier model post‑training advances."
+    },
+    {
+      "arxiv_id": "2612.06874",
+      "title": "RednoteMT:Technical Report",
+      "authors": [
+        "Linjuan Wu",
+        "Yiwen Qiu",
+        "Ye Guo",
+        "Xinze Lyu",
+        "Dingming Li",
+        "Zhongyi Sang",
+        "Hui Yao",
+        "Xing Yue",
+        "Zhe Xue",
+        "Fei Zhao",
+        "Mu Chuan",
+        "Yao Hu",
+        "Xiaobo Wang",
+        "Weiming Lu",
+        "Jun Xiao",
+        "Yongliang Shen"
+      ],
+      "url": "https://arxiv.org/abs/2612.06874",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces new large models, fine‑tuning and policy optimization methods, and a benchmark for cultural translation performance."
+    },
+    {
+      "arxiv_id": "2612.06721",
+      "title": "Rethinking Text-First Pretraining for Audio Language Models",
+      "authors": [
+        "Joosung Lee",
+        "Shukjae Choi",
+        "Cheonbok Park",
+        "Shinyoung Joo",
+        "Hwiyeol Jo",
+        "Soyoon Kim",
+        "Joonsuk Park",
+        "Jeonghoon Kim"
+      ],
+      "url": "https://arxiv.org/abs/2612.06721",
+      "categories": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Analyzes pretraining strategies for multimodal (text-audio) language models, a core topic of frontier model advances."
+    },
+    {
+      "arxiv_id": "2612.06719",
+      "title": "KANRoute: Learned Adaptive Expert Routing for Energy-Efficient Mixture-of-Experts Language Models",
+      "authors": [
+        "Walaa Amer",
+        "Fadi Kurdahi"
+      ],
+      "url": "https://arxiv.org/abs/2612.06719",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new adaptive routing technique for Mixture-of-Experts LLMs, advancing model efficiency."
+    },
+    {
+      "arxiv_id": "2612.06883",
+      "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+      "authors": [
+        "Rohit Kumar",
+        "Eeshan Dhawan",
+        "Prateek Kulkarni"
+      ],
+      "url": "https://arxiv.org/abs/2612.06883",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "reason": "It studies LLM reasoning strategies and efficiency in multi-agent assistants, directly addressing reasoning and cost/latency trade‑offs."
+    },
+    {
+      "arxiv_id": "2612.06745",
+      "title": "Persona-Conditioned Memory Construction for Long-Term Role-Playing Agents",
+      "authors": [
+        "Rongsheng Zhang",
+        "Ruofan Hu",
+        "Weijie Chen",
+        "Jiji Tang",
+        "Shengyang Xu",
+        "Junnan Ren",
+        "Tangjie Lv",
+        "Tao Jin",
+        "Zhou Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.06745",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "reason": "Introduces a new benchmark and memory architecture for long-context, persona-conditioned reasoning with RL fine-tuning, aligning with frontier model advances."
+    }
+  ]
+}
