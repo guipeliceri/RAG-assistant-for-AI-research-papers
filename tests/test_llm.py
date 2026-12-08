@@ -5,10 +5,11 @@ from rag_papers import llm
 
 
 class FakeResponse:
-    def __init__(self, status, payload=None):
+    def __init__(self, status, payload=None, headers=None):
         self.status_code = status
         self.ok = status < 400
         self._payload = payload
+        self.headers = headers or {}
 
     def json(self):
         return self._payload
@@ -66,3 +67,39 @@ def test_pasted_key_whitespace_is_stripped(monkeypatch):
     monkeypatch.setattr(requests, "post", post)
     llm.GroqLLM("  gsk_abc\n").complete("s", "u")
     assert seen["Authorization"] == "Bearer gsk_abc"
+
+
+def _limited(message, headers=None):
+    return FakeResponse(429, {"error": {"message": message}}, headers)
+
+
+def test_job_waits_out_a_per_minute_limit(monkeypatch):
+    replies = iter(
+        [
+            _limited("Rate limit on tokens per minute (TPM). Please try again in 7.5s."),
+            FakeResponse(200, {"choices": [{"message": {"content": "ok"}}]}),
+        ]
+    )
+    waits = []
+    monkeypatch.setattr(requests, "post", lambda *a, **k: next(replies))
+    monkeypatch.setattr(llm.time, "sleep", waits.append)
+    assert llm.GroqLLM("k", max_wait=90).complete("s", "u") == "ok"
+    assert waits == [8.5]
+
+
+def test_per_day_limit_is_not_waited_and_is_named(monkeypatch):
+    monkeypatch.setattr(
+        requests,
+        "post",
+        lambda *a, **k: _limited("Rate limit on tokens per day (TPD). Please try again in 41m3.2s."),
+    )
+    monkeypatch.setattr(llm.time, "sleep", lambda s: pytest.fail("should not wait"))
+    with pytest.raises(llm.LLMError, match="TPD"):
+        llm.GroqLLM("k", max_wait=90).complete("s", "u")
+
+
+def test_app_never_waits(monkeypatch):
+    monkeypatch.setattr(requests, "post", lambda *a, **k: _limited("x", {"retry-after": "3"}))
+    monkeypatch.setattr(llm.time, "sleep", lambda s: pytest.fail("should not wait"))
+    with pytest.raises(llm.LLMError):
+        llm.GroqLLM("k").complete("s", "u")
