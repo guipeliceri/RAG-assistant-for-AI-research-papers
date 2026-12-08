@@ -5790,5 +5790,377 @@
  "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.06917": {
   "reason": "Introduces a post‑training knowledge editing technique to improve factual updates in large language models, aligning with frontier model post‑training advances.",
   "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08710": {
+  "reason": "Introduces a formally verified linguistic benchmark framework for evaluating language model outputs, aligning with the profile's interest in capability measurement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08718": {
+  "reason": "Analyzes and quantifies the effect of a post‑training DPO stage, directly relevant to post‑training methods.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08720": {
+  "reason": "Introduces a new evaluation protocol/benchmark for probing and influencing refusal behavior in frontier LLMs.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08728": {
+  "reason": "Introduces a more efficient linear attention mechanism and fast kernel for long-context models, aligning with the profile's focus on efficiency and advanced model architectures.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08747": {
+  "reason": "Introduces a new domain-adapted LLM with continual pretraining and RL, a technical model release relevant to frontier model advances",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08754": {
+  "reason": "Introduces a new post‑training alignment framework for measuring and instilling societal values in LLMs.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08794": {
+  "reason": "Introduces a new training recipe for multimodal diffusion VLMs addressing generation length, fitting the multimodal model advances focus.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08864": {
+  "reason": "Analyzes instruction-tuned LLM performance and long-context effects, fitting the profile's focus on context scaling and capability benchmarks.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08965": {
+  "reason": "Introduces a benchmark evaluating LLMs' source selection and citation capabilities, fitting the profile's interest in capability measurements.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08974": {
+  "reason": "Introduces a new multimodal vision-language architecture with long-context handling and benchmark evaluation, fitting the profile's focus on frontier model advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.08999": {
+  "reason": "Introduces a benchmark measuring LLM agent capabilities and limits, fitting the profile's interest in capability benchmarks.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09009": {
+  "reason": "Analyzes LLM generation and ranking on a benchmark, measuring capabilities and limits of frontier models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09011": {
+  "reason": "Introduces a distillation method and fine‑tuning recipe for a smaller LLM, fitting the profile's focus on efficiency and post‑training advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09022": {
+  "reason": "Evaluates small LLMs and multimodal models on PDF extraction, providing a benchmark of their capabilities and limits.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09047": {
+  "reason": "Analyzes chain-of-thought reasoning dynamics and RL effects, directly relevant to reasoning models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09054": {
+  "reason": "It presents fine‑tuning recipes and benchmark evaluations for a large multilingual embedder, fitting the profile's interest in model scaling, post‑training methods, and capability benchmarks.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09082": {
+  "reason": "Introduces a benchmark and detection framework evaluating LLM behavior and RL-based evasion, aligning with measuring capabilities and limits of frontier models",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09093": {
+  "reason": "Introduces new long-form KG-to-text benchmarks that assess LLM capabilities and factual consistency.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09105": {
+  "reason": "The paper applies existing vision models to a historical script dating task, not advancing frontier language model techniques.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09200": {
+  "reason": "Introduces a new context-gating method for LLMs and evaluates its impact on QA benchmarks, aligning with frontier model techniques and capability measurement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09233": {
+  "reason": "The paper introduces a domain-specific dataset and multi-task framework, not a new frontier model, architecture, scaling law, or benchmark of state-of-the-art capabilities.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09238": {
+  "reason": "Evaluates how frozen models handle reworded prompts, probing reasoning and capability limits, which aligns with the profile's focus on benchmarks and reasoning in frontier models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09258": {
+  "reason": "The paper focuses on using LLMs as tools for neuroscience experiments, not on advancing model architectures, training, or evaluation.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09298": {
+  "reason": "Introduces inference efficiency techniques (selective recomputation, speculative decoding) to speed up LLM calls, aligning with the profile's focus on fast inference.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09323": {
+  "reason": "Focuses on domain-specific NER using existing pretrained models, not on frontier model advances or benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09352": {
+  "reason": "Introduces a new RL-based post-training method for LLM agents, fitting the profile's focus on advanced fine-tuning and capability improvement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09395": {
+  "reason": "Introduces a new benchmark for evaluating LLM agents, aligning with the profile's interest in capability measurement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09404": {
+  "reason": "The paper focuses on document extraction and verification loops, not on frontier model architectures, training, scaling, or benchmarking.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09547": {
+  "reason": "The paper proposes an adversarial attack method, not a model, training, or benchmark advance relevant to frontier models.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09581": {
+  "reason": "Introduces a new benchmark to evaluate coding agents' discovery capabilities, measuring model performance.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09634": {
+  "reason": "Introduces a new attention architecture improving efficiency and long-context handling, fitting the profile's focus on model architectures and efficiency.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09642": {
+  "reason": "Analyzes how LLMs retain persona information, comparing architectures and quantization, which measures capabilities and limits of frontier models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09667": {
+  "reason": "Focuses on a dialogue author ranking system, not on LLM architectures, training, scaling, or benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09699": {
+  "reason": "Introduces a new efficient inference and training method for code‑editing language agents, aligning with fast inference and post‑training advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09708": {
+  "reason": "Introduces a new open LLM, studies benchmark-driven post‑training, and reports efficiency and performance findings.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09747": {
+  "reason": "Introduces a new omni-modal embedding framework with training recipes, scaling analysis, and distillation, directly advancing omni-modal models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09775": {
+  "reason": "The paper focuses on knowledge editing, which is not among the listed frontier model topics despite touching reasoning.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09781": {
+  "reason": "Introduces a preference‑model based prompt optimization method, fitting the profile's interest in post‑training preference optimization.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09800": {
+  "reason": "Introduces a preference‑based prompt alignment method and analysis, fitting the profile's interest in post‑training and preference optimization.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09835": {
+  "reason": "The paper focuses on interpretability methods for hidden states, not on model architectures, training, scaling, efficiency, or capability benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09853": {
+  "reason": "Introduces a novel post‑training knowledge‑editing technique for LLMs, aligning with frontier model advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09857": {
+  "reason": "Introduces a reinforcement learning alignment framework and a new benchmark for evaluating large language model therapeutic dialogues.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09880": {
+  "reason": "Introduces a new evaluation protocol for multi-hop QA, a benchmark measuring model capabilities.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09903": {
+  "reason": "Introduces a new benchmark for evaluating LLM agent capabilities, fitting the profile's interest in capability measurement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09949": {
+  "reason": "Introduces a multimodal LLM-TSFM integration and benchmarks, aligning with frontier model advances and evaluation.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09950": {
+  "reason": "Evaluates instruction tuning and chain-of-thought effectiveness across tasks, directly addressing post‑training techniques.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09959": {
+  "reason": "The paper focuses on applying LLMs to survey imputation and auditing their outputs, not on model architecture, training, scaling, or capability benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.09976": {
+  "reason": "Introduces a novel architectural depth knob in LoopLMs that impacts reasoning performance and safety, directly relevant to frontier model advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10024": {
+  "reason": "The paper centers on model unlearning and tokenizer issues, not on frontier model advances or benchmark development.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10031": {
+  "reason": "Focuses on interpretability methodology, not on model advances, scaling, or capability benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10040": {
+  "reason": "Introduces a new multimodal vision-language model with grounding and report generation tasks, aligning with frontier multimodal model advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10041": {
+  "reason": "Introduces a new multilingual LLM with continual pre‑training and post‑training, covering instruction tuning, reasoning, and benchmark evaluation.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10056": {
+  "reason": "It analyzes and measures multilingual model behavior (code-switching), providing insight into capabilities of frontier LLMs.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10086": {
+  "reason": "Focuses on sample-efficient self-training/self-play and RL methods for improving large language models, fitting post‑training and efficiency topics.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10089": {
+  "reason": "Introduces a novel test-time reasoning algorithm that advances LLM reasoning capabilities",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10092": {
+  "reason": "Introduces a new sparse attention method to improve long-context inference efficiency, aligning with the profile's focus on long-context models and fast inference.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10105": {
+  "reason": "Introduces a new KV cache compression method improving long-context inference efficiency for large MoE models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10107": {
+  "reason": "Introduces a new inference-time search method to improve language model reasoning, aligning with the profile's focus on reasoning advances and benchmark evaluation.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10157": {
+  "reason": "The paper focuses on safety certification for speech recognition models, not on frontier model architectures, scaling, training methods, or benchmarks of large language models.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10178": {
+  "reason": "Proposes a fast inference technique by reducing FFN capacity during prefill, directly addressing efficiency of large language models.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10184": {
+  "reason": "Introduces a new benchmark evaluating LLM tool-use and graph comprehension capabilities, aligning with the profile's interest in capability benchmarks.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10204": {
+  "reason": "Introduces a scaling law linking knowledge injection frequency, model size, and token budget, fitting the profile's focus on scaling laws and pretraining data analysis.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10210": {
+  "reason": "The paper focuses on a summarization evaluation metric, not on model architectures, scaling, training methods, or benchmarks of model capabilities.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10286": {
+  "reason": "Introduces a new benchmark methodology for evaluating LLM safety judgments, fitting the profile's interest in capability/limit measurements.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10296": {
+  "reason": "Investigates pretraining data composition and post‑training instruction/reasoning tuning, directly relevant to frontier model scaling and training recipes.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10298": {
+  "reason": "The paper applies existing multimodal LLMs to a domain-specific task rather than advancing models, architectures, training methods, or benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10320": {
+  "reason": "Introduces a novel memory routing technique for LLM agents that advances long-context handling and evaluation of model capabilities",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10386": {
+  "reason": "Focuses on detecting AI‑generated text rather than advancing model architectures, training methods, or benchmarking frontier models.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10449": {
+  "reason": "The paper proposes new on-policy distillation methods for training student models, directly addressing efficiency and post‑training techniques relevant to frontier LLM research.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10463": {
+  "reason": "Introduces a fast inference serving framework for diffusion Mixture-of-Experts LLMs, addressing efficiency of frontier model deployment.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10494": {
+  "reason": "The paper benchmarks speech emotion recognition models, not advances or analyses of frontier language models or their capabilities.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10513": {
+  "reason": "Introduces a new efficient speculative decoding method for Looped Mixture-of-Experts models, advancing MoE architecture and fast inference.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10569": {
+  "reason": "The paper focuses on spoken code-switching analysis, not on large language model architectures, training, or evaluation.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10578": {
+  "reason": "Focuses on low-resource ASR with a structured prefix, not on advancing LLM architectures, scaling, or core chain-of-thought reasoning techniques.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10600": {
+  "reason": "Focuses on an application pipeline and workflow engineering, not on model architectures, training, or evaluation advances.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10620": {
+  "reason": "Introduces a novel reasoning method for LLMs that improves inference efficiency and correctness, aligning with the profile's focus on reasoning advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10638": {
+  "reason": "Introduces a new distillation method for LLMs that jointly fine‑tunes retriever and generator, advancing efficient model deployment.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10640": {
+  "reason": "Focuses on audio turn‑taking with causal stereo Transformers, not on frontier language model advances or related benchmarks",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10683": {
+  "reason": "The paper focuses on watermarking LLM decision models, not on model architectures, training, scaling, or capability benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10690": {
+  "reason": "Introduces a new method to improve LLM reasoning via verifier-guided repair, directly relevant to reasoning and efficiency topics.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10697": {
+  "reason": "Focuses on bias measurement and fairness diagnostics, not on model architecture, scaling, training, or capability benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10749": {
+  "reason": "Introduces a new benchmark and metrics to evaluate LLM behavior, fitting the profile's interest in capability measurement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10782": {
+  "reason": "Introduces a method to efficiently verify long reasoning traces with LLMs, addressing reasoning, long context, and capability measurement.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10817": {
+  "reason": "Introduces a new method for verifying and repairing LLM reasoning, directly advancing reasoning and chain-of-thought capabilities.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10848": {
+  "reason": "Introduces a new test-time reasoning/search technique for LLMs, aligning with the profile's focus on reasoning advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10857": {
+  "reason": "Introduces a new RL method (PAC) to improve credit assignment and sample efficiency in LLM reinforcement learning, fitting post‑training advances.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10880": {
+  "reason": "Introduces a new benchmark evaluating emotional narration in LLM-generated long-form news, measuring model capabilities.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10891": {
+  "reason": "The paper focuses on speech turn-taking prediction, not on large language model architectures, training, or evaluation.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10909": {
+  "reason": "The paper focuses on executable ontologies and a declarative language, not on LLM model advances or related benchmarks.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10911": {
+  "reason": "Focuses on language moderation benchmark and adaptation, not on frontier model architectures, scaling, or capability evaluation.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10920": {
+  "reason": "Focuses on a task-specific memory system for emotional support, not on core model architecture or training advances.",
+  "relevant": false
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10965": {
+  "reason": "Introduces a novel token-efficient reasoning control method for LLMs/MLLMs, touching reasoning, RL for reasoning, and multimodal efficiency.",
+  "relevant": true
+ },
+ "f0f03a6fcb04:include:openai/gpt-oss-120b:2612.10968": {
+  "reason": "Focuses on scientometrics and citation intent measurement, not on frontier model advances",
+  "relevant": false
  }
 }

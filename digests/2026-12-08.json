@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:57:24+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 141,
+  "papers": [
+    {
+      "arxiv_id": "2612.09347",
+      "title": "Fine-Tuned or Just Prompted? Pitfalls in Evaluating Reasoning Compression for Small Language Models",
+      "authors": [
+        "Jiayi Chen",
+        "Guiling Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.09347",
+      "similarity": 0.7236,
+      "summary": "The paper asks whether fine‑tuning small language models on compressed reasoning beats simply prompting the released models to be concise. It fine‑tuned Phi‑4‑mini‑reasoning, Qwen3.5‑2B and SmolLM3‑3B on 6,000 examples with either original or compressed reasoning, and compared them to the untouched models on 4,462 held‑out questions.  \n\nThe study highlights pitfalls such as grader bias (up to 25 % of one untouched model’s answers were wrongly rejected), shared decode seeds that shift results beyond confidence intervals, and training‑order effects that change answer length and token savings. After correcting for these issues, no fine‑tuned model outperformed the untouched model prompted to be concise, though the magnitude of the effects changed."
+    },
+    {
+      "arxiv_id": "2612.10965",
+      "title": "Unlocking Native Fine-Grained Controllability for Token-Efficient Reasoning in LLMs and MLLMs",
+      "authors": [
+        "Weiyang Huang",
+        "Xuefeng Bai",
+        "Kehai Chen",
+        "Yibin Chen",
+        "Min Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.10965",
+      "similarity": 0.7207,
+      "summary": "The paper shows that existing LLMs and MLLMs already contain a fine‑grained control mechanism: a pre‑inserted reasoning‑termination boundary and selective attention masking let users adjust how many reasoning steps the model takes without any parameter updates. Building on this, the authors create a reasoning‑effort interface that allocates steps at test time based on uncertainty and uses structured rollout sampling for reinforcement learning. Across 13 model configurations and 8 benchmarks, the method cuts tokens by up to 77.6 % (average reductions of 32.9 % and 35.4 %) while improving accuracy by 2.3 and 0.4 percentage points in textual and multimodal tasks, and boosting AIME24/25 accuracy by 1.7 points over existing RL baselines."
+    },
+    {
+      "arxiv_id": "2612.09926",
+      "title": "Beyond Task-Based Data for Low-Resource Languages: Language Adaptation of LLMs for Maltese",
+      "authors": [
+        "Kurt Micallef",
+        "Gabriel Hili",
+        "Claudia Borg",
+        "Albert Gatt"
+      ],
+      "url": "https://arxiv.org/abs/2612.09926",
+      "similarity": 0.7188,
+      "summary": "The paper investigates how to adapt large language models to Maltese, a low‑resource language, by testing different pre‑training and instruction‑tuning strategies on several base models. It introduces Korpus Malti v4.3, a 1‑billion‑token Maltese corpus, and creates two instruction‑tuning datasets—one from publicly available Maltese labelled data (MELABench) and one from machine‑translated English instruction‑answer pairs (Alpaca). Task‑based evaluation shows that continued training on these datasets yields substantial improvements over the base models, while preference tests reveal that mixing datasets produces better overall responses, approaching the performance of closed‑source models."
+    },
+    {
+      "arxiv_id": "2612.08965",
+      "title": "Large language models cite what they can find and read",
+      "authors": [
+        "Andres Algaba",
+        "Ines Costa Carrapico",
+        "Bert Verbruggen",
+        "Brecht Verbeken",
+        "Vincent Ginis"
+      ],
+      "url": "https://arxiv.org/abs/2612.08965",
+      "similarity": 0.7176,
+      "summary": "The study examined how large language models build bibliographies for policy briefs. By analyzing 80 briefs written by GPT‑5.5 and Claude Opus 4.8 on 20 tasks, the authors found that the two models shared only 4.6 % of cited sources, and that each model matched only about 13–14 % of references from the original professional documents. Further experiments with six models selecting sources from a set of ten candidates showed that removing a source’s longer excerpt reduced its selection rate by 19.8–39.6 percentage points, and that providing identical excerpts increased overlap between model choices from 56.3 % to 66.4 %."
+    },
+    {
+      "arxiv_id": "2612.09756",
+      "title": "Scenarios as Modelling Unit for Grammar-Constrained Model Generation with Large Language Models",
+      "authors": [
+        "Milliam Maxime Zekeng Ndadji",
+        "Franck Bruno Tonle Noumbo"
+      ],
+      "url": "https://arxiv.org/abs/2612.09756",
+      "similarity": 0.7099,
+      "summary": "The paper introduces SGMS, a method that lets large language models generate concrete scenarios under a grammar, then a deterministic synthesiser abstracts those scenarios into a formal model while diagnostics guide scenario repair. On four benchmarks (97 descriptions, 9,470 runs with two OpenAI models), SGMS always produces a valid model and outperforms unconstrained generation, matching the performance of grammar‑constrained and validation‑repair approaches. Validation experiments show that reviewing three scenarios detects 88 % of incorrect models without false alarms, whereas reviewing the model alone yields 64 % false alarms on correct ones."
+    }
+  ]
+}

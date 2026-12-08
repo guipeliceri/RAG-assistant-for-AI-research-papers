@@ -666,5 +666,13 @@
   "acf8a49d322d:2612.04691": {
     "relevant": true,
     "reason": "Introduces a tool-augmented method for generating instruction-tuning data, directly relating to instruction tuning in large language models."
+  },
+  "acf8a49d322d:2612.05100": {
+    "relevant": true,
+    "reason": "Introduces a new method for small-large model collaboration to improve inference efficiency, matching the profile's focus on efficiency and frontier model techniques."
+  },
+  "acf8a49d322d:2612.05253": {
+    "relevant": true,
+    "reason": "Introduces a reasoning RL method for data-efficient pretraining, directly addressing pretraining recipes and chain-of-thought scaling."
   }
 }
