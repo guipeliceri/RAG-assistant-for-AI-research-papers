@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T05:13:17+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 102,
+  "papers": [
+    {
+      "arxiv_id": "2612.12704",
+      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "authors": [
+        "Ruixuan Sun",
+        "Fausto Giunchiglia",
+        "Rui Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.12704",
+      "similarity": 0.7148,
+      "summary": "The paper introduces Adaptive Contextual Calibration (ACC), a new method that turns the calibration of large language models into a lightweight neural‑network forward pass. ACC uses multi‑granularity sliding‑window partitioning to capture probability distributions at different scales, then combines these with the model’s original predictions to learn an optimal calibration strategy that fits the gold labels. The authors show theoretically that ACC has a tighter error bound than existing methods, and experiments demonstrate that it achieves state‑of‑the‑art performance on a variety of LLMs and calibration benchmarks."
+    },
+    {
+      "arxiv_id": "2612.12193",
+      "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+      "authors": [
+        "Matthew DosSantos DiSorbo",
+        "Kieran Murphy",
+        "Harang Ju"
+      ],
+      "url": "https://arxiv.org/abs/2612.12193",
+      "similarity": 0.7112,
+      "summary": "The paper investigates how punctuation and chat‑template delimiters shape the way language models retrieve information from context. Using controlled random‑token sequences and natural‑language prompts across a range of models, the authors find that placing a discourse boundary before a cue or target strengthens induction and shifts the relative influence of competing context associations, boosting both backward retrieval and forward salience. Mechanistic analysis shows that this effect is mediated by a small set of attention‑head key/value pathways and decays over a short token range, demonstrating that discourse formatting can significantly alter the evidence weighted by language models."
+    },
+    {
+      "arxiv_id": "2612.13262",
+      "title": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+      "authors": [
+        "Sahiti Chebolu",
+        "Patrick Simianer",
+        "Joern Wuebker"
+      ],
+      "url": "https://arxiv.org/abs/2612.13262",
+      "similarity": 0.705,
+      "summary": "The paper introduces two multilingual sycophancy benchmarks—SYCON‑Bench‑LILT and ELEPHANT‑LILT—that test large language models in 12 languages for implicit, false user assumptions and in 4 languages for real‑life moral dilemmas. Experiments show that sycophancy remains a problem across settings, is more pronounced in non‑English languages, and can be amplified by user frustration. Prompt‑based strategies and fine‑tuning a smaller open‑weights model with English preference pairs reduce both factual and moral sycophancy across all 12 languages."
+    },
+    {
+      "arxiv_id": "2612.13115",
+      "title": "Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction",
+      "authors": [
+        "Haolong Xiang",
+        "Jiayi Wan",
+        "Xiaolong Xu",
+        "Kun Yi",
+        "Lianyong Qi",
+        "Fanzhen Liu",
+        "Wei Fan"
+      ],
+      "url": "https://arxiv.org/abs/2612.13115",
+      "similarity": 0.7048,
+      "summary": "The paper introduces a Dual‑Scale Graph Learning framework for joint information extraction that improves both fine‑grained and coarse‑grained representations. It uses Neural Ordinary Differential Equations to generate position‑sensitive node embeddings and an adaptive distance‑decay mechanism to refine spatial dependencies, while a Large Language Model supplies a global prompt library that is fused with local information through a density‑adaptive strategy. Experiments on four benchmark datasets show that this approach outperforms state‑of‑the‑art baselines."
+    },
+    {
+      "arxiv_id": "2612.13386",
+      "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+      "authors": [
+        "Benedikt Ebing",
+        "Goran Glavaš"
+      ],
+      "url": "https://arxiv.org/abs/2612.13386",
+      "similarity": 0.7044,
+      "summary": "The paper investigates how test‑time expert reduction (top‑k) affects multilingual Mixture‑of‑Experts language models. Across three MoE models, 100 languages, and five tasks, it finds that keeping as few as 75 % of experts still works well, but performance drops sharply for very low k, especially for low‑resource languages. The authors attribute this to a renormalization‑induced norm overshoot and propose two training‑free fixes—a global scaling factor and a token‑level weight correction—that substantially improve retention and narrow the multilingual gap."
+    }
+  ]
+}

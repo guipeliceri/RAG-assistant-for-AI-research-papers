@@ -1,0 +1,881 @@
+{
+  "profile": "frontier-models",
+  "profile_name": "Advances in current frontier models",
+  "profile_fingerprint": "f0f03a6fcb04",
+  "model": "openai/gpt-oss-120b",
+  "borderline": "include",
+  "threshold": null,
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T05:18:31+00:00",
+  "candidates": 102,
+  "classified": 102,
+  "errors": 35,
+  "papers": [
+    {
+      "arxiv_id": "2612.13262",
+      "title": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
+      "authors": [
+        "Sahiti Chebolu",
+        "Patrick Simianer",
+        "Joern Wuebker"
+      ],
+      "url": "https://arxiv.org/abs/2612.13262",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces multilingual benchmarks evaluating frontier LLM behavior, fitting the profile's interest in capability measurement."
+    },
+    {
+      "arxiv_id": "2612.13385",
+      "title": "Scaling Looped Language Models: Regularization and Efficiency in Depth",
+      "authors": [
+        "Boyi Zeng",
+        "Jianyu Wei",
+        "Bo Yang",
+        "Zekang Li",
+        "Shijie Cao",
+        "Zhouhan Lin",
+        "Fuli Luo"
+      ],
+      "url": "https://arxiv.org/abs/2612.13385",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a scalable, efficient architecture (looped MoE) for large frontier language models."
+    },
+    {
+      "arxiv_id": "2612.12704",
+      "title": "Adaptive Contextual Calibration for Demonstration Shortcuts in In-Context Learning",
+      "authors": [
+        "Ruixuan Sun",
+        "Fausto Giunchiglia",
+        "Rui Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.12704",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a new calibration technique for in-context learning, advancing post‑training methods and benchmarks for LLM performance."
+    },
+    {
+      "arxiv_id": "2612.12385",
+      "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+      "authors": [
+        "Yucheng Zhang",
+        "Yuhang Zhou",
+        "Bo Peng",
+        "Yifan Wu",
+        "Zhuokai Zhao",
+        "Serena Li",
+        "Bruno Ribeiro",
+        "Lizhu Zhang",
+        "Mingyi Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.12385",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel distillation method for looped transformer models to improve reasoning, fitting the profile's focus on model architectures and efficiency techniques."
+    },
+    {
+      "arxiv_id": "2612.13265",
+      "title": "How Predictable Is Expert Routing in MoE Models?",
+      "authors": [
+        "Daize Dong",
+        "Ximeng Sun",
+        "Shwai He",
+        "Huanwei Di",
+        "Ang Li",
+        "Hongyi Wang",
+        "Jiang Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.13265",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC"
+      ],
+      "reason": "Analyzes and improves routing predictability in Mixture-of-Experts models, directly relevant to MoE architecture and efficiency."
+    },
+    {
+      "arxiv_id": "2612.12193",
+      "title": "Discourse Boundaries Shape Context Retrieval in Language Models",
+      "authors": [
+        "Matthew DosSantos DiSorbo",
+        "Kieran Murphy",
+        "Harang Ju"
+      ],
+      "url": "https://arxiv.org/abs/2612.12193",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "reason": "Analyzes how discourse formatting affects context retrieval, informing capabilities and limits of frontier language models."
+    },
+    {
+      "arxiv_id": "2612.12206",
+      "title": "Constraining Autoregressive Language Models to Attested Token Transitions with a Corpus-Built Graph",
+      "authors": [
+        "Ping Chen",
+        "Chengtao Lin",
+        "Wei Ding"
+      ],
+      "url": "https://arxiv.org/abs/2612.12206",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a novel graph‑based constraint method and evaluation protocol for autoregressive language models, fitting the profile's focus on model architecture advances and benchmarking."
+    },
+    {
+      "arxiv_id": "2612.12195",
+      "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
+      "authors": [
+        "Michael Ginn",
+        "Woojeh Chung",
+        "Shamik Roy",
+        "Tanya Shourya",
+        "Rashmi Gangadharaiah"
+      ],
+      "url": "https://arxiv.org/abs/2612.12195",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a method to improve crosslingual performance of multimodal models, aligning with the profile's focus on multimodal advances and capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.13362",
+      "title": "Hyperbolic Embedding Layers for Language Modeling",
+      "authors": [
+        "Daniela Noemi Rim",
+        "Heeyoul Choi"
+      ],
+      "url": "https://arxiv.org/abs/2612.13362",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel hyperbolic embedding layer for Transformers, advancing language model architecture."
+    },
+    {
+      "arxiv_id": "2612.12933",
+      "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
+      "authors": [
+        "Jiang Wu",
+        "Yutong Song",
+        "Hongbo Wang",
+        "Guanghe Cao",
+        "Jeff Lei Liang"
+      ],
+      "url": "https://arxiv.org/abs/2612.12933",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new initialization method for sparse MoE transformers, advancing architecture and pretraining techniques."
+    },
+    {
+      "arxiv_id": "2612.12709",
+      "title": "LEAP: Label-Efficient Evidence-Augmented Prompting for Annotation-Scarce Large-Label-Space In-Context Learning",
+      "authors": [
+        "Ruixuan Sun",
+        "Fausto Giunchiglia",
+        "Yingji Li",
+        "Rui Song",
+        "Hao Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.12709",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new prompting and two-stage reasoning method for in-context learning with large label spaces, aligning with the profile's interest in reasoning and ICL advances."
+    },
+    {
+      "arxiv_id": "2612.11983",
+      "title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+      "authors": [
+        "Hansika Aredla",
+        "Shoaib Sadiq Salehmohamed",
+        "Jinal Prashant Thakkar",
+        "Shaik Mohammed Omar",
+        "Naveen Bera",
+        "Pulijala Sai Nikhila",
+        "Kondaguduru Abhiram",
+        "Shaik Gayaz Ali",
+        "Shalmali Ayachit"
+      ],
+      "url": "https://arxiv.org/abs/2612.11983",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a probing-based evaluation of factuality in LLMs, a capability benchmark for state-of-the-art models."
+    },
+    {
+      "arxiv_id": "2612.12986",
+      "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+      "authors": [
+        "He Lu",
+        "Zhiren Gong",
+        "Fuyao Zhang",
+        "Tianbing Xia",
+        "Yufan Huang",
+        "Wei Yang Bryan Lim",
+        "Ran Yan"
+      ],
+      "url": "https://arxiv.org/abs/2612.12986",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLM agents' operational judgment, directly measuring capabilities of frontier models."
+    },
+    {
+      "arxiv_id": "2612.12570",
+      "title": "E-CONAN for Textual Generative Models Evaluation, SAMER as a Case Study",
+      "authors": [
+        "Khloud Al Jallad",
+        "Nada Ghneim",
+        "Ghaida Rebdawi"
+      ],
+      "url": "https://arxiv.org/abs/2612.12570",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "Introduces a new semantic evaluation benchmark for generative language models, fitting the profile's interest in benchmarks measuring model capabilities."
+    },
+    {
+      "arxiv_id": "2612.12407",
+      "title": "Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models",
+      "authors": [
+        "Germans Savcisens",
+        "Branden Fitelson",
+        "Tina Eliassi-Rad"
+      ],
+      "url": "https://arxiv.org/abs/2612.12407",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLMs' argument relevance versus probability, measuring capabilities of current models."
+    },
+    {
+      "arxiv_id": "2612.12575",
+      "title": "LiTe: A Linear Probe Is Enough to Stop Latent Reasoning",
+      "authors": [
+        "Jinho Ju",
+        "Minhyeok Lee"
+      ],
+      "url": "https://arxiv.org/abs/2612.12575",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a linear-probe method to improve efficiency of chain-of-thought reasoning, aligning with reasoning and efficiency topics."
+    },
+    {
+      "arxiv_id": "2612.12091",
+      "title": "BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection",
+      "authors": [
+        "Akash Bonagiri",
+        "Saee Patil",
+        "Vincent Xayasak",
+        "Clara Ogus",
+        "Varsha Sivaprakash",
+        "Angelina Lai",
+        "Shlok Khare",
+        "Setareh Rafatirad",
+        "Houman Homayoun"
+      ],
+      "url": "https://arxiv.org/abs/2612.12091",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLM bias detection, fitting the profile's interest in capability measurement benchmarks."
+    },
+    {
+      "arxiv_id": "2612.12635",
+      "title": "Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution",
+      "authors": [
+        "Wenwu Fan",
+        "Yizhe Yang",
+        "Sihao Wang",
+        "Juan Chen",
+        "Chengguang Zou",
+        "Liangsheng Zhu"
+      ],
+      "url": "https://arxiv.org/abs/2612.12635",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Addresses quantization efficiency and reasoning length in large language models, directly relevant to frontier model efficiency and reasoning topics."
+    },
+    {
+      "arxiv_id": "2612.12067",
+      "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+      "authors": [
+        "Hannah Sansford",
+        "Peter A. Devine",
+        "Nick Ryan",
+        "Ben Sirb",
+        "Alex Chiocchi"
+      ],
+      "url": "https://arxiv.org/abs/2612.12067",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces an efficient decision-model framework to reduce LLM inference cost, aligning with the profile's focus on efficiency and benchmarking."
+    },
+    {
+      "arxiv_id": "2612.11997",
+      "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
+      "authors": [
+        "Beatriz Almeida Felicio"
+      ],
+      "url": "https://arxiv.org/abs/2612.11997",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "Studies how quantization/compression affects chain-of-thought reasoning, linking efficiency techniques with reasoning performance"
+    },
+    {
+      "arxiv_id": "2612.12846",
+      "title": "TopoLearner: Topological Continual Learning for Large Language Models",
+      "authors": [
+        "Abdulkadir Erol",
+        "Tran Gia Bao Ngo",
+        "Santu Karmaker",
+        "Cuneyt G. Akcora",
+        "Mubarak Shah"
+      ],
+      "url": "https://arxiv.org/abs/2612.12846",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new parameter-efficient continual fine-tuning method for LLMs, fitting the profile's focus on post‑training techniques and efficiency benchmarks."
+    },
+    {
+      "arxiv_id": "2612.11920",
+      "title": "Remember, but Drop the Clocks: Training-Free Denoising Residuals for Multimodal Diffusion Language Models",
+      "authors": [
+        "Federico Melis",
+        "Thomas Bertolani",
+        "Leonardo Zini",
+        "Alberto Compagnoni",
+        "Sara Sarto",
+        "Marcella Cornia",
+        "Lorenzo Baraldi"
+      ],
+      "url": "https://arxiv.org/abs/2612.11920",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.MM"
+      ],
+      "reason": "Introduces a training-free method to improve reasoning and instruction following in multimodal diffusion language models, aligning with frontier model advances."
+    },
+    {
+      "arxiv_id": "2612.12138",
+      "title": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
+      "authors": [
+        "Akash Bonagiri",
+        "Clara Ogus",
+        "Saee Patil",
+        "Vincent Xayasak",
+        "Varsha Sivaprakash",
+        "Angelina Lai",
+        "Shlok Khare",
+        "Setareh Rafatirad",
+        "Houman Homayoun"
+      ],
+      "url": "https://arxiv.org/abs/2612.12138",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces new metrics to evaluate reasoning behavior of LLMs, directly relevant to measuring capabilities and limits of frontier models."
+    },
+    {
+      "arxiv_id": "2612.13188",
+      "title": "Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection",
+      "authors": [
+        "Aadi Joshi",
+        "Aleksandr Rubashevskii",
+        "Preslav Nakov"
+      ],
+      "url": "https://arxiv.org/abs/2612.13188",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new benchmark to evaluate LLMs' capabilities on table-text weakness detection"
+    },
+    {
+      "arxiv_id": "2612.12649",
+      "title": "RADI: Reasoning Anchor Guided Implicit Chain-of-Thought Distillation for Conversational Stance Detection",
+      "authors": [
+        "Kunjie Qian",
+        "Hui Ma",
+        "Xiaodong Zhang",
+        "Jinpeng Hu",
+        "Zenglin Shi"
+      ],
+      "url": "https://arxiv.org/abs/2612.12649",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a CoT-based distillation method improving reasoning efficiency, aligning with chain-of-thought and model distillation topics."
+    },
+    {
+      "arxiv_id": "2612.12306",
+      "title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+      "authors": [
+        "Xingming Li",
+        "Xixiang He",
+        "Qiyao Sun",
+        "Ao Cheng",
+        "Xuanyu Ji",
+        "Qingyong Hu"
+      ],
+      "url": "https://arxiv.org/abs/2612.12306",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CV"
+      ],
+      "reason": "Introduces a multimodal reasoning benchmark and a reasoning routing method, directly relevant to reasoning and multimodal model evaluation."
+    },
+    {
+      "arxiv_id": "2612.13575",
+      "title": "Many Sites, Rich Gates: Scaling LLMs with Per-Layer N-gram Embeddings",
+      "authors": [
+        "David Tarjan"
+      ],
+      "url": "https://arxiv.org/abs/2612.13575",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a new per-layer embedding architecture to scale LLMs efficiently, fitting the profile's focus on frontier model architectures and efficiency."
+    },
+    {
+      "arxiv_id": "2612.13471",
+      "title": "nanoMaternalPFN: A Family of Efficient Lightweight Tabular Foundation Models for Maternal and Perinatal Health Prediction",
+      "authors": [
+        "Jeremiah Adepoju",
+        "Thanni Adewuyi",
+        "Qahhar Okenla",
+        "Sandra Oko-Oba",
+        "Lily Aimas-Love",
+        "Ephraim Usani",
+        "Azeemah Bayero",
+        "Abiodun Adereni"
+      ],
+      "url": "https://arxiv.org/abs/2612.13471",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces efficient lightweight foundation models and benchmarks, aligning with the profile's focus on model efficiency and capability measurement."
+    },
+    {
+      "arxiv_id": "2612.12935",
+      "title": "Syllable-based Tokenization Improves Robustness for Atypical Speech",
+      "authors": [
+        "Christopher Witzl",
+        "Tobias Bocklet",
+        "Korbinian Riedhammer"
+      ],
+      "url": "https://arxiv.org/abs/2612.12935",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Analyzes scaling effects of tokenization in large speech models, touching on scaling laws and tokenization relevant to frontier model research"
+    },
+    {
+      "arxiv_id": "2612.12163",
+      "title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+      "authors": [
+        "Kejing Xia",
+        "Zhenbang Du",
+        "Shenglong Yao",
+        "Lucheng Fu",
+        "Hui Shen",
+        "Xutao Ma",
+        "Lixuan Wei",
+        "Mingzhe Li",
+        "Xiangchi Yuan",
+        "Dachuan Shi",
+        "Qirui Jin",
+        "B. Aditya Prakash",
+        "Wenke Lee",
+        "Renqian Luo"
+      ],
+      "url": "https://arxiv.org/abs/2612.12163",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces RL fine-tuning and inference-efficiency techniques for LLM-based computer-use agents, aligning with post‑training and efficiency topics."
+    },
+    {
+      "arxiv_id": "2612.13552",
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "authors": [
+        "Ian Wu",
+        "Yuxiao Qu",
+        "Amrith Setlur",
+        "Shilun Li",
+        "Xuandi Ren",
+        "Satyaki Chakraborty",
+        "Venkatesan Guruswami",
+        "Aviral Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2612.13552",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new RL-based training method to improve LLM orchestration and reasoning, directly advancing frontier model techniques."
+    },
+    {
+      "arxiv_id": "2612.13531",
+      "title": "The Block Boundary Curse: How Block Diffusion Language Models Bring Back the Reversal Curse",
+      "authors": [
+        "Zhicheng Zheng",
+        "Cheng Zhang",
+        "Shengping Yu",
+        "Tianxiang Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.13531",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "Introduces a new block-based transformer architecture and fine‑tuning method for long‑context generation, addressing efficiency and benchmarking."
+    },
+    {
+      "arxiv_id": "2612.12493",
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+      "authors": [
+        "Sungyeon Kim",
+        "Kevin Cheang",
+        "Murali Krishna Ramanathan",
+        "Anoop Deoras"
+      ],
+      "url": "https://arxiv.org/abs/2612.12493",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel recoverable context compression method addressing long-context handling in LLM agents."
+    },
+    {
+      "arxiv_id": "2612.12618",
+      "title": "Same Text, Different Bindings: Relational Memory in Contextualized KV States",
+      "authors": [
+        "Jeongho Yoon",
+        "Heuiseok Lim"
+      ],
+      "url": "https://arxiv.org/abs/2612.12618",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new method for reusing transformer KV caches, relevant to model architecture and fast inference."
+    },
+    {
+      "arxiv_id": "2612.11982",
+      "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
+      "authors": [
+        "Huanming Shen",
+        "Mengyao Xu",
+        "Jiahao Wang",
+        "Yifan Zhang",
+        "Hongtao Chen",
+        "Chen Lin",
+        "Peilin LI",
+        "Ziwei Yuan",
+        "Yongwei Wu",
+        "Mingxing Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.11982",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces efficient memory and KV-cache reuse techniques to speed up LLM inference, aligning with the profile's focus on fast inference and long-context handling."
+    },
+    {
+      "arxiv_id": "2612.12130",
+      "title": "How robust are MedGemma 2's medical gains? An independent, contamination-aware audit against its own base model",
+      "authors": [
+        "Seda Bayat Toksöz",
+        "Gültekin Işık"
+      ],
+      "url": "https://arxiv.org/abs/2612.12130",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Evaluates a post‑trained LLM and its benchmark performance, fitting the profile's focus on model releases and capability measurement."
+    },
+    {
+      "arxiv_id": "2612.12509",
+      "title": "VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces",
+      "authors": [
+        "Zetong Zhao",
+        "Pengyu Wang",
+        "Benfeng Xu",
+        "Shaohan Wang",
+        "Zheren Fu",
+        "Licheng Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.12509",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.MA",
+        "cs.MM"
+      ],
+      "reason": "Introduces a multimodal LLM approach for long-form video understanding with novel long-context handling and benchmark evaluation."
+    },
+    {
+      "arxiv_id": "2612.12131",
+      "title": "Cekura Bench: Benchmarking Realtime Voice Agents Under Cue-Anchored Perturbations",
+      "authors": [
+        "Cekura Team",
+        "Dileep Chagam",
+        "Luis Ojeda Aguiar",
+        "Shashij Gupta"
+      ],
+      "url": "https://arxiv.org/abs/2612.12131",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "reason": "Introduces a benchmark that measures the performance and limits of state‑of‑the‑art voice agents, fitting the profile's interest in capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.12529",
+      "title": "Do Mixture-of-Experts Transformers Repair Routing Errors?",
+      "authors": [
+        "Ahmed Haj Ahmed",
+        "Lucas Bandarkar"
+      ],
+      "url": "https://arxiv.org/abs/2612.12529",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Analyzes Mixture-of-Experts transformer routing behavior, a core architecture topic of interest."
+    },
+    {
+      "arxiv_id": "2612.12517",
+      "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+      "authors": [
+        "Jie Jin",
+        "Ziyin Ma",
+        "Min Yin",
+        "Jinyu Chen",
+        "Haigang Song",
+        "Zhaoyi Zhang",
+        "Shude Yang",
+        "Yu Yao"
+      ],
+      "url": "https://arxiv.org/abs/2612.12517",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "reason": "Introduces a new large language model architecture for real-time speech and reasoning, with efficiency improvements and benchmark evaluations."
+    },
+    {
+      "arxiv_id": "2612.13272",
+      "title": "Why Edits Erase Untouched Facts: Capacity Separation in Delta-Rule Memory",
+      "authors": [
+        "Zhecheng Hu",
+        "Yuanyi Xu",
+        "Siyu Li",
+        "Zhixu Li",
+        "Wei Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.13272",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "It proposes and analyzes a new memory architecture for sequence models, directly relating to frontier model architectures and capacity limits."
+    },
+    {
+      "arxiv_id": "2612.13127",
+      "title": "The AI Sedition Acts: Sabotage-by-Omission in LLM Briefing Pipelines",
+      "authors": [
+        "Advik Talasila",
+        "Calvin Supasanya",
+        "Dennis Andelman",
+        "Vishwesh Chinthukumar",
+        "Glenn Matlin"
+      ],
+      "url": "https://arxiv.org/abs/2612.13127",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "reason": "Introduces a benchmark and dataset to evaluate LLM summarization reliability, fitting the profile's interest in capability/limit measurements."
+    },
+    {
+      "arxiv_id": "2612.11965",
+      "title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+      "authors": [
+        "Nathan Sekar",
+        "João Aires de Matos",
+        "Michael Vandi"
+      ],
+      "url": "https://arxiv.org/abs/2612.11965",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark that evaluates frontier language models on complex end-to-end tasks, fitting the profile's interest in capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.12757",
+      "title": "Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening",
+      "authors": [
+        "Guangyu Cao",
+        "Zhiyuan Huang",
+        "Xian Gao",
+        "Zhiyue Xu",
+        "Ke Wang",
+        "Houxing Ren",
+        "Shuaibing Wan",
+        "Shijie Wang",
+        "Mingjie Zhan",
+        "Xuyao Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.12757",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark for evaluating LLM capabilities, which aligns with the profile's interest in capability measurement."
+    },
+    {
+      "arxiv_id": "2612.12974",
+      "title": "GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search",
+      "authors": [
+        "Chunyuan Yuan",
+        "Chong Zhang",
+        "Wei Pan",
+        "Xiaoyu He",
+        "Ming Pang",
+        "Changping Peng",
+        "Law Ching"
+      ],
+      "url": "https://arxiv.org/abs/2612.12974",
+      "categories": [
+        "cs.IR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces chain-of-thought aligned generative retrieval, a reasoning-focused method relevant to frontier model techniques"
+    },
+    {
+      "arxiv_id": "2612.13306",
+      "title": "Explain First, Abstain Less: How Reasoning RL Bypasses Format-Bound Abstention",
+      "authors": [
+        "Yilin Huang"
+      ],
+      "url": "https://arxiv.org/abs/2612.13306",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Investigates reinforcement learning for reasoning and abstention behavior in a large language model, fitting the post‑training RL focus."
+    },
+    {
+      "arxiv_id": "2612.12551",
+      "title": "SELAS: Self-Evolving Legal Agent System",
+      "authors": [
+        "Mengbing Wang",
+        "Lei Lu",
+        "Qihao Qin",
+        "Xiaokun Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.12551",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a self-evolving agent that refines reasoning skills via feedback, aligning with post‑training RLHF/skill‑tuning advances."
+    },
+    {
+      "arxiv_id": "2612.12235",
+      "title": "From Hating Owls to Hating People: Preference Labels Pass On a Judge's Persona but Not Its Target",
+      "authors": [
+        "Ge Lei",
+        "Samuel J. Cooper"
+      ],
+      "url": "https://arxiv.org/abs/2612.12235",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Analyzes preference label based optimization (DPO) and its effects on model behavior, directly relevant to RLHF/preference optimization."
+    },
+    {
+      "arxiv_id": "2612.12229",
+      "title": "Coding Agents (Don't) Adhere to Process Requirements",
+      "authors": [
+        "Zipeng Ling",
+        "Dayi Lin",
+        "Prachi Patel",
+        "Summer Davies",
+        "Sarah Payne",
+        "Judge Hiciano",
+        "Gemma Garriga",
+        "Zhou Yang"
+      ],
+      "url": "https://arxiv.org/abs/2612.12229",
+      "categories": [
+        "cs.SE",
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark evaluating coding agents' adherence to process requirements, relevant to measuring capabilities of frontier models."
+    },
+    {
+      "arxiv_id": "2612.12950",
+      "title": "A Rank-Level Attribution Analysis for Log-Prob-Based Hallucination Detection",
+      "authors": [
+        "Zohaib Ehtesham",
+        "Tatiana Kalganova",
+        "Nikolaos Boulgouris"
+      ],
+      "url": "https://arxiv.org/abs/2612.12950",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "It analyzes and measures hallucination detection, a capability/limit benchmark for large language models."
+    }
+  ]
+}

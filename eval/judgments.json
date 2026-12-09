@@ -674,5 +674,33 @@
   "acf8a49d322d:2612.05253": {
     "relevant": true,
     "reason": "Introduces a reasoning RL method for data-efficient pretraining, directly addressing pretraining recipes and chain-of-thought scaling."
+  },
+  "acf8a49d322d:2612.05680": {
+    "relevant": true,
+    "reason": "Introduces a new language model with instruction tuning and a detailed pretraining/evaluation recipe, matching the profile's focus on model releases and training methods."
+  },
+  "acf8a49d322d:2612.06258": {
+    "relevant": true,
+    "reason": "Introduces a new LLM instruction-following benchmark, aligning with interest in evaluation benchmarks for frontier models."
+  },
+  "acf8a49d322d:2612.06917": {
+    "relevant": true,
+    "reason": "Focuses on post‑training knowledge editing of large language models, aligning with the profile's interest in post‑training methods for frontier LLMs."
+  },
+  "acf8a49d322d:2612.06874": {
+    "relevant": true,
+    "reason": "Introduces a new large model family with post-training methods, retrieval-augmented translation, and a benchmark, fitting the frontier model and evaluation focus."
+  },
+  "acf8a49d322d:2612.06759": {
+    "relevant": false,
+    "reason": "The paper addresses fairness steering of LLMs, which is outside the profile's focus on model architectures, scaling, training, and capability benchmarks."
+  },
+  "acf8a49d322d:2612.06721": {
+    "relevant": true,
+    "reason": "Focus on multimodal pretraining strategies and scaling for audio-language models, matching the profile's interest in multimodal models and pretraining recipes."
+  },
+  "acf8a49d322d:2612.06883": {
+    "relevant": true,
+    "reason": "Introduces a new LLM reasoning strategy (Reasoning on Demand) to improve efficiency and quality in multi-agent assistants, aligning with the profile's focus on reasoning and inference efficiency."
   }
 }
