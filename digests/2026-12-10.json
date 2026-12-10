@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T09:07:48+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 88,
+  "papers": [
+    {
+      "arxiv_id": "2612.14811",
+      "title": "The Shelf Life of LLM Findings",
+      "authors": [
+        "Owen Queen",
+        "James Zou"
+      ],
+      "url": "https://arxiv.org/abs/2612.14811",
+      "similarity": 0.7467,
+      "summary": "The paper re‑examines 50 published findings about large language models by running the original tests on 20 models from eight developers released between July 2024 and September 2026. It measures how many of those findings still hold, finding that 22 (44 %) have expired, 17 (34 %) have weakened, 8 (16 %) persist, and 3 (6 %) have strengthened, with all nine reasoning‑related findings either expired or weakened. The study also notes that the average time from publication to expiration is about 14.7 months, highlighting the fragility of empirical LLM claims."
+    },
+    {
+      "arxiv_id": "2612.14279",
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "authors": [
+        "Quan Li",
+        "Qimei Cui",
+        "Xinchen Lyu",
+        "Guoshun Nan",
+        "Xiaofeng Tao",
+        "Xinchen Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.14279",
+      "similarity": 0.7206,
+      "summary": "AtFree is an attention‑free input‑side selector that removes low‑utility context before a decoder‑only LLM processes a prompt, avoiding the need for target‑model attention signals, hidden states, or KV‑cache contents. It first builds a high‑recall pool of chunks and then composes complementary spans using a state‑dependent ranker trained on evidence‑derived oracle preferences, which can be run efficiently on CPU servers and reused across model families. In experiments, AtFree meets a 95 % score‑retention criterion relative to the full prompt for all 17 backbone–dataset pairs, achieves the largest observed end‑to‑first‑token speedup in 15 cases, and ablations show that the full composition policy outperforms Stage 1‑only and MMR‑based selection, with compression effectiveness varying by evidence locality and context length."
+    },
+    {
+      "arxiv_id": "2612.14875",
+      "title": "What and How: A Content-Style Dual-View Framework for Machine-Revised Text Detection",
+      "authors": [
+        "Zhe Luo",
+        "Di Wu",
+        "Xuezheng Liu",
+        "Chunyu Guo",
+        "Guocong Quan"
+      ],
+      "url": "https://arxiv.org/abs/2612.14875",
+      "similarity": 0.7053,
+      "summary": "The paper introduces a Content‑Style Dual‑View Framework (CSDF) that detects machine‑revised text by jointly analyzing what is written (content) and how it is written (style). It uses Hierarchical Content Modeling and Content Preference Perception to capture multi‑granularity semantic features, and Style Preference Learning to learn style patterns from both human‑written and machine‑revised text. In experiments across four domains and eight model families, CSDF improves detection accuracy by an average of 17.93 percentage points on texts edited by mainstream closed‑source models, using only 500 sample pairs and under ten minutes of training."
+    },
+    {
+      "arxiv_id": "2612.15445",
+      "title": "Training LLMs to Guide Research by Studying AI Research Papers",
+      "authors": [
+        "Yuxiao Qu",
+        "David Acuna",
+        "Jan Kautz",
+        "Ruslan Salakhutdinov",
+        "Aviral Kumar"
+      ],
+      "url": "https://arxiv.org/abs/2612.15445",
+      "similarity": 0.7047,
+      "summary": "The paper introduces PESTO, a method that trains large language models to give research guidance by learning from decisions made in scientific papers. It breaks each paper into decisions such as spotting literature gaps, proposing methods, designing experiments, and interpreting results, turns those into short‑horizon tasks with rubric rewards, and trains a 27B‑parameter model with supervised fine‑tuning followed by reinforcement learning on tasks drawn from ICML, ICLR, NeurIPS, and arXiv. The trained model shows improved performance on held‑out research tasks and can transfer to more open‑ended settings, with a case study where it extends an ICML 2026 paper beyond the reproduced baseline."
+    },
+    {
+      "arxiv_id": "2612.14954",
+      "title": "Steering by Osmosis: Implicit LLM Behavior Steering through Context",
+      "authors": [
+        "Zhanzhi Lou",
+        "Xijia Lou",
+        "Yilei Jiang",
+        "Qian Wang",
+        "Hui Chen",
+        "Bryan Hooi",
+        "See-Kiong Ng"
+      ],
+      "url": "https://arxiv.org/abs/2612.14954",
+      "similarity": 0.7037,
+      "summary": "The paper investigates whether unrelated in‑context examples can steer a large language model toward a target trait. By greedily adding request‑response pairs that move model activations along a trait’s persona vector, the authors create short contexts (5–10 examples) that produce strong behavioral shifts across four models and four traits, outperforming baselines in 15 of 16 settings and exceeding the best baseline by an average of 25.5 points on a 0–100 scale. The contexts have low semantic similarity to the trait, are not flagged as steering instructions, and transfer across model families up to 235 B parameters, suggesting that reading a context alone may not reveal its influence and that the gap between data and model learning extends beyond training."
+    }
+  ]
+}

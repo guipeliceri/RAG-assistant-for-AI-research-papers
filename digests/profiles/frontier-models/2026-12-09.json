@@ -6,11 +6,24 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-09",
-  "generated_at": "2026-12-09T05:18:31+00:00",
-  "candidates": 102,
-  "classified": 102,
-  "errors": 35,
+  "generated_at": "2026-12-10T09:14:50+00:00",
+  "candidates": 111,
+  "classified": 111,
+  "errors": 15,
   "papers": [
+    {
+      "arxiv_id": "2612.13386",
+      "title": "Watch Your Norms: On Test-Time Expert Reduction in Multilingual MoEs",
+      "authors": [
+        "Benedikt Ebing",
+        "Goran Glavaš"
+      ],
+      "url": "https://arxiv.org/abs/2612.13386",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Analyzes and improves inference efficiency of multilingual Mixture-of-Experts models, fitting the architecture and efficiency focus."
+    },
     {
       "arxiv_id": "2612.13262",
       "title": "Evaluating Multilingual Sycophancy in Frontier Large Language Models",
@@ -131,6 +144,32 @@
       "reason": "Introduces a novel graph‑based constraint method and evaluation protocol for autoregressive language models, fitting the profile's focus on model architecture advances and benchmarking."
     },
     {
+      "arxiv_id": "2612.13667",
+      "title": "Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?",
+      "authors": [
+        "Mina Mikhael"
+      ],
+      "url": "https://arxiv.org/abs/2612.13667",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark probing model knowledge, measuring capabilities and limits of instruction-tuned LLMs."
+    },
+    {
+      "arxiv_id": "2612.13444",
+      "title": "DoZero: Tiny Portuguese Embedding Models Trained from Scratch",
+      "authors": [
+        "Tardelli Ronan Coelho Stekel"
+      ],
+      "url": "https://arxiv.org/abs/2612.13444",
+      "categories": [
+        "cs.CL",
+        "cs.IR"
+      ],
+      "reason": "Presents new mixture-of-experts embedding models, focusing on distillation, scaling, efficiency, and benchmark evaluation, which align with the profile's interests."
+    },
+    {
       "arxiv_id": "2612.12195",
       "title": "Label-Free Crosslingual Alignment for Visual Question Answering",
       "authors": [
@@ -160,6 +199,21 @@
       "reason": "Introduces a novel hyperbolic embedding layer for Transformers, advancing language model architecture."
     },
     {
+      "arxiv_id": "2612.12987",
+      "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+      "authors": [
+        "Taoran Fu",
+        "Ziqian Wang",
+        "Shugong Xu"
+      ],
+      "url": "https://arxiv.org/abs/2612.12987",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new training objective for LLM agents to improve lookahead planning, fitting post‑training and reasoning advances."
+    },
+    {
       "arxiv_id": "2612.12933",
       "title": "Poisson-Kernel Attention Initialization for Sparse MoE Pretraining",
       "authors": [
@@ -175,6 +229,22 @@
         "cs.CL"
       ],
       "reason": "Introduces a new initialization method for sparse MoE transformers, advancing architecture and pretraining techniques."
+    },
+    {
+      "arxiv_id": "2612.12340",
+      "title": "Residual-Aware Sparsification and Pruning: Protecting Principal Subspaces During Sparsification or Pruning",
+      "authors": [
+        "Jonathan Pilault",
+        "Atah Nuh Mih",
+        "Filip Grigorov",
+        "Zhan Su"
+      ],
+      "url": "https://arxiv.org/abs/2612.12340",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a pruning/sparsification method to improve efficiency and inference speed of large language models"
     },
     {
       "arxiv_id": "2612.12709",
@@ -214,6 +284,38 @@
         "cs.LG"
       ],
       "reason": "Introduces a probing-based evaluation of factuality in LLMs, a capability benchmark for state-of-the-art models."
+    },
+    {
+      "arxiv_id": "2612.13565",
+      "title": "WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization",
+      "authors": [
+        "Ravi Kiran Chikkala",
+        "Jemsungba Walling",
+        "Lennart Keller",
+        "Goran Glavaš"
+      ],
+      "url": "https://arxiv.org/abs/2612.13565",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "It studies LoRA fine‑tuning of LLMs for translation, a post‑training technique and benchmark relevant to frontier model advances."
+    },
+    {
+      "arxiv_id": "2612.13589",
+      "title": "Not All Errors Are Final: Hallucination Mitigation as Trajectory Search in Diffusion Language Models",
+      "authors": [
+        "Sike Xiang",
+        "Yuqicheng Zhu",
+        "Bohang Sun",
+        "Amir Atapour-Abarghouei",
+        "Jialin Yu"
+      ],
+      "url": "https://arxiv.org/abs/2612.13589",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new diffusion LLM architecture and inference method to mitigate hallucinations, advancing frontier model capabilities."
     },
     {
       "arxiv_id": "2612.12986",
@@ -302,6 +404,22 @@
       "reason": "Introduces a new benchmark evaluating LLM bias detection, fitting the profile's interest in capability measurement benchmarks."
     },
     {
+      "arxiv_id": "2612.12287",
+      "title": "DGTune: Dynamic Hierarchical Gradient Aggregation for Multi-Dimensional Tutor Model Optimization",
+      "authors": [
+        "Zhiwei Zhang",
+        "Jianrong Wang",
+        "Kequan Chen",
+        "Dengcheng Hu",
+        "Jianling Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.12287",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel multi-objective fine-tuning method for LLM tutor models, fitting the profile's interest in post‑training optimization techniques."
+    },
+    {
       "arxiv_id": "2612.12635",
       "title": "Quantized Models That Think Too Long: A Think-Budget Remedy for Speedup Dilution",
       "authors": [
@@ -336,6 +454,19 @@
         "cs.CL"
       ],
       "reason": "Introduces an efficient decision-model framework to reduce LLM inference cost, aligning with the profile's focus on efficiency and benchmarking."
+    },
+    {
+      "arxiv_id": "2612.13423",
+      "title": "Sample Frequencies Are Not Probabilities: Label-Free Thresholds for Set-Valued Self-Consistency",
+      "authors": [
+        "Varun Kotte"
+      ],
+      "url": "https://arxiv.org/abs/2612.13423",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "It studies instruction-tuned model calibration and proposes a label-free aggregation method, directly relating to post‑training behavior and benchmarking model capabilities."
     },
     {
       "arxiv_id": "2612.11997",
@@ -408,6 +539,39 @@
         "cs.CL"
       ],
       "reason": "Introduces new metrics to evaluate reasoning behavior of LLMs, directly relevant to measuring capabilities and limits of frontier models."
+    },
+    {
+      "arxiv_id": "2612.13543",
+      "title": "Not All Audio Counts: Diagnosing and Mitigating the Speech-Nonspeech Gap in Large Audio-Language Models",
+      "authors": [
+        "Ziqi Wang",
+        "Boyan Han",
+        "Yiwei Wang",
+        "Junsong Yuan",
+        "Yujun Cai"
+      ],
+      "url": "https://arxiv.org/abs/2612.13543",
+      "categories": [
+        "cs.SD",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new adaptation method for large multimodal audio-language models and evaluates benchmark performance, fitting the multimodal model focus."
+    },
+    {
+      "arxiv_id": "2612.12404",
+      "title": "Constraint Lifecycle Tracking for Multi-Turn Instruction Following in Large Language Models",
+      "authors": [
+        "Yujie Feng",
+        "Yueheng Sun",
+        "Wei Yu",
+        "Qiyao Peng"
+      ],
+      "url": "https://arxiv.org/abs/2612.12404",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new framework for multi-turn instruction following, directly advancing instruction-tuning techniques and benchmarks for LLMs."
     },
     {
       "arxiv_id": "2612.13188",
@@ -587,6 +751,22 @@
       "reason": "Introduces a novel recoverable context compression method addressing long-context handling in LLM agents."
     },
     {
+      "arxiv_id": "2612.13673",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "authors": [
+        "Laurentiu-Georgian Vasilescu",
+        "Ritvik Gupta",
+        "Pavlos Andreadis"
+      ],
+      "url": "https://arxiv.org/abs/2612.13673",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark to evaluate LLMs' persuasive/negotiation capabilities, fitting the profile's interest in capability measurement."
+    },
+    {
       "arxiv_id": "2612.12618",
       "title": "Same Text, Different Bindings: Relational Memory in Contextualized KV States",
       "authors": [
@@ -599,6 +779,37 @@
         "cs.AI"
       ],
       "reason": "Introduces a new method for reusing transformer KV caches, relevant to model architecture and fast inference."
+    },
+    {
+      "arxiv_id": "2612.12957",
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "authors": [
+        "Jeffrey T. H. Wong",
+        "Cheng Zhang",
+        "Wayne Luk",
+        "Yiren Zhao"
+      ],
+      "url": "https://arxiv.org/abs/2612.12957",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces an automated framework for optimized LLM quantization, directly addressing efficiency and inference performance."
+    },
+    {
+      "arxiv_id": "2612.13263",
+      "title": "VoxNexus-MT-0.6B: Compact Multilingual Translation from Structural Compression to Ultra-Low Bits",
+      "authors": [
+        "Zihao Wang",
+        "Zebiao Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.13263",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a new compact multilingual model with novel compression and quantization techniques, aligning with efficiency and model advancement interests."
     },
     {
       "arxiv_id": "2612.11982",
@@ -672,6 +883,24 @@
         "cs.SD"
       ],
       "reason": "Introduces a benchmark that measures the performance and limits of state‑of‑the‑art voice agents, fitting the profile's interest in capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.12564",
+      "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "authors": [
+        "Chuhong Xu",
+        "Bo Su",
+        "Ziyao Chen",
+        "Ruiyang Xu",
+        "Shimeng Dai",
+        "Xinyu Qiu"
+      ],
+      "url": "https://arxiv.org/abs/2612.12564",
+      "categories": [
+        "cs.CL",
+        "cs.DB"
+      ],
+      "reason": "Introduces a benchmark evaluating LLM memory and revocation behavior, measuring capabilities of frontier models."
     },
     {
       "arxiv_id": "2612.12529",
@@ -812,6 +1041,21 @@
         "cs.CL"
       ],
       "reason": "Investigates reinforcement learning for reasoning and abstention behavior in a large language model, fitting the post‑training RL focus."
+    },
+    {
+      "arxiv_id": "2612.12952",
+      "title": "Explainable Hallucination Detection for Critical Token Identification Based on Log-probs",
+      "authors": [
+        "Zohaib Ehtesham",
+        "Tatiana Kalganova",
+        "Nikolaos Boulgouris"
+      ],
+      "url": "https://arxiv.org/abs/2612.12952",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a token-level hallucination detection method, a new evaluation approach for LLM capabilities."
     },
     {
       "arxiv_id": "2612.12551",

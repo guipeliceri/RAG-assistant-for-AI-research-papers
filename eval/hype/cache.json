@@ -1260,11 +1260,25 @@
    "reach": 4,
    "result": 3
   },
+  "openai/gpt-oss-120b:2612.07555": {
+   "appeal": 4,
+   "novelty": 4,
+   "openness": 1,
+   "reach": 4,
+   "result": 3
+  },
   "openai/gpt-oss-120b:2612.07603": {
    "appeal": 4,
    "novelty": 3,
    "openness": 2,
    "reach": 4,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.07676": {
+   "appeal": 3,
+   "novelty": 3,
+   "openness": 1,
+   "reach": 3,
    "result": 4
   },
   "openai/gpt-oss-120b:2612.07857": {
@@ -1350,6 +1364,48 @@
    "openness": 2,
    "reach": 4,
    "result": 3
+  },
+  "openai/gpt-oss-120b:2612.08974": {
+   "appeal": 3,
+   "novelty": 3,
+   "openness": 1,
+   "reach": 3,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.08999": {
+   "appeal": 5,
+   "novelty": 4,
+   "openness": 5,
+   "reach": 4,
+   "result": 4
+  },
+  "openai/gpt-oss-120b:2612.09009": {
+   "appeal": 3,
+   "novelty": 3,
+   "openness": 1,
+   "reach": 2,
+   "result": 2
+  },
+  "openai/gpt-oss-120b:2612.09011": {
+   "appeal": 4,
+   "novelty": 3,
+   "openness": 5,
+   "reach": 4,
+   "result": 5
+  },
+  "openai/gpt-oss-120b:2612.09022": {
+   "appeal": 2,
+   "novelty": 2,
+   "openness": 1,
+   "reach": 2,
+   "result": 3
+  },
+  "openai/gpt-oss-120b:2612.09047": {
+   "appeal": 4,
+   "novelty": 4,
+   "openness": 1,
+   "reach": 4,
+   "result": 4
   }
  },
  "stage_b": {

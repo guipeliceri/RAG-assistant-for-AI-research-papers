@@ -702,5 +702,21 @@
   "acf8a49d322d:2612.06883": {
     "relevant": true,
     "reason": "Introduces a new LLM reasoning strategy (Reasoning on Demand) to improve efficiency and quality in multi-agent assistants, aligning with the profile's focus on reasoning and inference efficiency."
+  },
+  "acf8a49d322d:2612.09347": {
+    "relevant": true,
+    "reason": "Focuses on fine-tuning vs prompting for reasoning in small LMs and evaluation pitfalls, directly relating to reasoning, instruction tuning, and benchmarking."
+  },
+  "acf8a49d322d:2612.10965": {
+    "relevant": true,
+    "reason": "Introduces a novel method for fine-grained control of reasoning effort in LLMs/MLLMs, addressing token efficiency and RL-based reasoning, which matches the profile topics."
+  },
+  "acf8a49d322d:2612.09926": {
+    "relevant": true,
+    "reason": "The paper studies instruction-tuning and data adaptation for LLMs, directly addressing post‑training methods and data recipes highlighted in the interest profile."
+  },
+  "acf8a49d322d:2612.08965": {
+    "relevant": true,
+    "reason": "Introduces a benchmark evaluating LLM citation behavior, measuring model capabilities and limits."
   }
 }
