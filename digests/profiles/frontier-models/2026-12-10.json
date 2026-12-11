@@ -6,11 +6,26 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:12:24+00:00",
+  "generated_at": "2026-12-11T10:49:46+00:00",
   "candidates": 88,
   "classified": 88,
-  "errors": 29,
+  "errors": 13,
   "papers": [
+    {
+      "arxiv_id": "2612.14811",
+      "title": "The Shelf Life of LLM Findings",
+      "authors": [
+        "Owen Queen",
+        "James Zou"
+      ],
+      "url": "https://arxiv.org/abs/2612.14811",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.SE"
+      ],
+      "reason": "Provides a benchmark-like longitudinal evaluation of LLM capabilities across model releases"
+    },
     {
       "arxiv_id": "2612.14279",
       "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
@@ -190,6 +205,20 @@
       "reason": "Introduces a novel knowledge distillation technique for multimodal speech models, aligning with the profile's interest in distillation and multimodal efficiency advances."
     },
     {
+      "arxiv_id": "2612.14917",
+      "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+      "authors": [
+        "Bahar İlgen"
+      ],
+      "url": "https://arxiv.org/abs/2612.14917",
+      "categories": [
+        "cs.HC",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a framework to analyze and benchmark uncertainty dynamics in LLM reasoning traces, directly relevant to reasoning and capability measurement."
+    },
+    {
       "arxiv_id": "2612.14092",
       "title": "Instruction Distillation for Startup Pitch Ranking: LLMs as a Scalable First-Pass Filter",
       "authors": [
@@ -247,6 +276,27 @@
       "reason": "Introduces a novel inference-time technique to improve LLM reasoning, aligning with the profile's focus on reasoning enhancements and post-training methods."
     },
     {
+      "arxiv_id": "2612.15037",
+      "title": "Latent Geometry Compression for Spatially Intelligent Multimodal LLMs",
+      "authors": [
+        "Davide Caffagni",
+        "Adrian Bulat",
+        "Alberto Baldrati",
+        "Ioannis Maniadis Metaxas",
+        "Lorenzo Baraldi",
+        "Marcella Cornia",
+        "Georgios Tzimiropoulos"
+      ],
+      "url": "https://arxiv.org/abs/2612.15037",
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.CL",
+        "cs.MM"
+      ],
+      "reason": "Introduces a new multimodal LLM framework improving spatial understanding, aligning with frontier multimodal model advances."
+    },
+    {
       "arxiv_id": "2612.15402",
       "title": "MAPP: Cross-Lingual Transfer through Representation Alignment with Performance-Gap Probing",
       "authors": [
@@ -258,6 +308,25 @@
         "cs.CL"
       ],
       "reason": "Introduces a novel probing-based alignment method to improve LLM performance on low-resource languages, a post‑training technique for frontier models."
+    },
+    {
+      "arxiv_id": "2612.14333",
+      "title": "Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects",
+      "authors": [
+        "Md Mubtasim Ahasan",
+        "Akm Moshiur Rahman Mazumder",
+        "Sami Rashid",
+        "Syed Mohaiminul Hoque",
+        "A K M Mahbubur Rahman",
+        "Amin Ahsan Ali"
+      ],
+      "url": "https://arxiv.org/abs/2612.14333",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "It studies and benchmarks cross‑lingual emotion steering capabilities of large language models, fitting the profile's interest in capability measurements."
     },
     {
       "arxiv_id": "2612.15097",
@@ -384,6 +453,26 @@
       "reason": "Introduces a novel self‑play training method for LLMs that impacts capability acquisition and principle adherence, fitting post‑training advances."
     },
     {
+      "arxiv_id": "2612.14626",
+      "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+      "authors": [
+        "Qixuan Sun",
+        "Yue Que",
+        "Bowei He",
+        "Li Yifei",
+        "Wenchang Situ",
+        "Dihang Yang",
+        "Qinglong Yang",
+        "Jin Guo",
+        "Chen Ma"
+      ],
+      "url": "https://arxiv.org/abs/2612.14626",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces an efficient long-term memory architecture for LLMs, addressing long context and efficiency concerns."
+    },
+    {
       "arxiv_id": "2612.13983",
       "title": "Decoupled Dual-Consumer Manifold Distillation: Accelerating Frozen Hierarchical Speech Models",
       "authors": [
@@ -396,6 +485,23 @@
         "cs.LG"
       ],
       "reason": "Introduces a novel distillation technique to speed up frozen multimodal speech models, fitting the profile's focus on efficiency and omni-model advances."
+    },
+    {
+      "arxiv_id": "2612.15491",
+      "title": "Let's Fail Step by Step: Better Contrastive Distillation with Reliable Worse Teachers",
+      "authors": [
+        "Yunjae Won",
+        "Hyeonbin Hwang",
+        "Minjoon Seo",
+        "Seong Joon Oh"
+      ],
+      "url": "https://arxiv.org/abs/2612.15491",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel contrastive distillation method for training smaller models, directly relevant to efficiency and distillation topics."
     },
     {
       "arxiv_id": "2612.14464",
@@ -429,6 +535,31 @@
         "cs.CL"
       ],
       "reason": "Introduces test-time decoding adaptation for masked diffusion language models, a novel generation technique for frontier LMs."
+    },
+    {
+      "arxiv_id": "2612.14433",
+      "title": "Same Checkpoint, Different Verdict: An Audit of How Forgetting Is Evaluated",
+      "authors": [
+        "Gongce Cao",
+        "Mingyang Lyu",
+        "Yu Chen",
+        "Guobin Shen",
+        "Jiawei Xie",
+        "Yiyang Jia",
+        "Yuxuan Peng",
+        "Enmeng Lu",
+        "Shuai Yang",
+        "Zhengqi Wang",
+        "Jinyu Fan",
+        "Yi Zeng"
+      ],
+      "url": "https://arxiv.org/abs/2612.14433",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Presents a new evaluation methodology for model forgetting, a benchmark that measures a limitation of large language models"
     },
     {
       "arxiv_id": "2612.14731",
@@ -636,6 +767,19 @@
         "cs.CV"
       ],
       "reason": "Introduces a new benchmark and evaluation framework for multimodal models, aligning with the profile's interest in capability measurement."
+    },
+    {
+      "arxiv_id": "2612.15368",
+      "title": "HyperLean: Beyond Isolated Proofs via Multi-Corpus Proof Hypergraphs",
+      "authors": [
+        "Lin Yao"
+      ],
+      "url": "https://arxiv.org/abs/2612.15368",
+      "categories": [
+        "cs.CL",
+        "cs.LO"
+      ],
+      "reason": "Introduces new benchmarks and training methods for LLM reasoning in formal theorem proving, aligning with the profile's interest in capabilities and benchmarks of frontier models."
     },
     {
       "arxiv_id": "2612.14376",

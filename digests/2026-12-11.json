@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T10:43:47+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 86,
+  "papers": [
+    {
+      "arxiv_id": "2612.15931",
+      "title": "How to Train a Frontier LLM-based ASR Model",
+      "authors": [
+        "Shiladitya Dutta",
+        "Zakaria Aldeneh",
+        "Shaoen Qin",
+        "Loren Lugosch",
+        "Zijin Gu",
+        "Tatiana Likhomanenko"
+      ],
+      "url": "https://arxiv.org/abs/2612.15931",
+      "similarity": 0.7481,
+      "summary": "The paper builds a full‑pipeline ASR system that mirrors the training stages of large language models: it first pre‑trains an acoustic encoder with CTC, then fine‑tunes an adapter and language‑model decoder, and finally applies reinforcement learning (GRPO) to the decoder. At each stage the authors systematically ablate and sweep the design space, reporting which architectural and training choices lower or raise word error rate. The resulting 1‑billion‑parameter model attains state‑of‑the‑art performance on English ASR compared to other systems in the same size class."
+    },
+    {
+      "arxiv_id": "2612.16875",
+      "title": "Large Language Models in Historical Studies: From Short Answer Scoring to Subject Indexing",
+      "authors": [
+        "Georg Hofmann",
+        "Andreas Hartmann",
+        "Fabio Mariani",
+        "Annemarie Friedrich"
+      ],
+      "url": "https://arxiv.org/abs/2612.16875",
+      "similarity": 0.715,
+      "summary": "The paper introduces a benchmark for subject indexing in historical studies, framing it as a hierarchical multi‑label classification over 648 labels from the Gnomon Bibliographic Database. It compares zero‑shot large language models with flat and hierarchy‑aware supervised neural classifiers, finding that fine‑tuned supervised models—especially the hierarchy‑aware one—consistently outperform zero‑shot LLMs, and that synthetic‑data augmentation further improves supervised performance, particularly for rare labels. Additionally, the study shows that LLMs that perform better on university‑level history exam questions also achieve better zero‑shot indexing, while fine‑tuned classifiers remain robust to variations in synthetic data quality."
+    },
+    {
+      "arxiv_id": "2612.15773",
+      "title": "DecisionScore: Exploring Decision Models for Summarization Evaluation",
+      "authors": [
+        "Haohan Yuan",
+        "Xi Niu",
+        "Zhen Tan",
+        "Depeng Xu",
+        "Haopeng Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.15773",
+      "similarity": 0.7139,
+      "summary": "The paper introduces DecisionScore, a framework that uses decision‑based language models as judges for summarization evaluation, targeting faithfulness and coverage in both zero‑shot and fine‑tuned settings. In zero‑shot mode, DecisionScore‑ZS outperforms all baselines in overall faithfulness while costing only about 1/70 of G‑Eval’s API usage; in fine‑tuned mode, DecisionScore‑FT provides a 2B‑parameter local evaluator that requires just one forward pass per summary and beats all local baselines on faithfulness and coverage, achieving the strongest agreement with human judgments on an LLM‑generated summary benchmark. The authors also analyze how decision probabilities capture quality differences missed by generated ratings and plan to release the code and fine‑tuned model."
+    },
+    {
+      "arxiv_id": "2612.16107",
+      "title": "Language Denoising Objectives Extend the Value of Limited Data",
+      "authors": [
+        "Justin Lovelace",
+        "Christian Belardi",
+        "Srivatsa Kundurthy",
+        "Shriya Sudhakar",
+        "Kilian Q. Weinberger"
+      ],
+      "url": "https://arxiv.org/abs/2612.16107",
+      "similarity": 0.7094,
+      "summary": "The paper proposes adding denoising objectives—such as span masking—to causal language modeling to reduce overfitting when training data is repeatedly used. A scaling study across different model sizes, unique data budgets, and repetition counts shows that this mix cuts overfitting by nearly half while adding negligible cost per epoch. The benefit also transfers to downstream math‑reasoning tasks when a small domain corpus is repeated, making the change a simple way to get more value from limited data."
+    },
+    {
+      "arxiv_id": "2612.17084",
+      "title": "Fixed Memory, Long Context: Semantic Gravity Fields for Unmodified Language Models",
+      "authors": [
+        "Curtis Siemens"
+      ],
+      "url": "https://arxiv.org/abs/2612.17084",
+      "similarity": 0.7068,
+      "summary": "Semantic Gravity Fields (SGF) replace a transformer’s growing key‑value cache with a fixed‑size field that summarizes the entire history and an orbital memory on disk that can be recalled when needed. On Gemma 4 E2B, SGF keeps a resident state of about 19 MB for any context length from 4 K to 4 M tokens, and on 13 RULER tasks it matches or exceeds full‑KV performance—scoring 87.1 at 128 K tokens and staying above 80 % up to 4 M tokens, while a full‑KV cache would require 25.8 GB. SGF also supports long conversations with flat memory usage, achieving 71 % correct answers in a 2 M‑token, four‑year dialogue, suggesting larger models could further improve these results."
+    }
+  ]
+}

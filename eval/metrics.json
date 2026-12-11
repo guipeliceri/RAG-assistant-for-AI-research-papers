@@ -34,7 +34,7 @@
     "invalid_rate": 0.133,
     "invalid_questions": [
       "What came out recently about retrieval-augmented generation?",
-      "What is new in retrieval for code?"
+      "How are RAG systems being evaluated?"
     ]
   },
   "calibration": {

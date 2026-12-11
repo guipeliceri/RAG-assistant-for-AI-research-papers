@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-09",
-  "generated_at": "2026-12-10T09:14:50+00:00",
+  "generated_at": "2026-12-11T10:50:32+00:00",
   "candidates": 111,
   "classified": 111,
-  "errors": 15,
+  "errors": 6,
   "papers": [
     {
       "arxiv_id": "2612.13386",
@@ -142,6 +142,24 @@
         "cs.AI"
       ],
       "reason": "Introduces a novel graph‑based constraint method and evaluation protocol for autoregressive language models, fitting the profile's focus on model architecture advances and benchmarking."
+    },
+    {
+      "arxiv_id": "2612.12468",
+      "title": "Certunda: Certified Rounding for Bit-Identical LLM Inference Across Independent Implementations",
+      "authors": [
+        "Yunqi Zhang",
+        "Vassil Dimitrov",
+        "Shaileshh Bojja Venkatakrishnan",
+        "Shayan Hamidi Dehshali"
+      ],
+      "url": "https://arxiv.org/abs/2612.12468",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "cs.DC",
+        "cs.MS"
+      ],
+      "reason": "Introduces a certified rounding technique to improve deterministic, fast LLM inference across hardware, aligning with efficiency and inference advances."
     },
     {
       "arxiv_id": "2612.13667",
@@ -469,6 +487,20 @@
       "reason": "It studies instruction-tuned model calibration and proposes a label-free aggregation method, directly relating to post‑training behavior and benchmarking model capabilities."
     },
     {
+      "arxiv_id": "2612.12664",
+      "title": "Who Translated the Buddha's Word? TripitakaBench: Attributing, Dating, and Classifying a Millennium of Chinese Sutras",
+      "authors": [
+        "Tianlin Zhang",
+        "Pei Quan"
+      ],
+      "url": "https://arxiv.org/abs/2612.12664",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new benchmark for evaluating LLM capabilities, matching the profile's interest in capability benchmarks."
+    },
+    {
       "arxiv_id": "2612.11997",
       "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
       "authors": [
@@ -587,6 +619,24 @@
         "cs.AI"
       ],
       "reason": "Introduces a new benchmark to evaluate LLMs' capabilities on table-text weakness detection"
+    },
+    {
+      "arxiv_id": "2612.13448",
+      "title": "OfficeRL: Training Office-Editing Agents via Verified Task Synthesis",
+      "authors": [
+        "Mingxuan Li",
+        "Jingbo Zhou",
+        "Le Zhang",
+        "Dejing Dou",
+        "Hua Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.13448",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.HC"
+      ],
+      "reason": "Introduces RL fine-tuning of a frontier LLM for office editing and releases new benchmarks, fitting post‑training and evaluation topics."
     },
     {
       "arxiv_id": "2612.12649",
@@ -812,6 +862,29 @@
       "reason": "Introduces a new compact multilingual model with novel compression and quantization techniques, aligning with efficiency and model advancement interests."
     },
     {
+      "arxiv_id": "2612.13684",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang",
+        "Zihao Wang",
+        "Wancheng Niu",
+        "Luoyuan Zhang",
+        "Junjie Ma",
+        "Yingda Shen",
+        "Yuxiang Wang",
+        "Zhizheng Wu"
+      ],
+      "url": "https://arxiv.org/abs/2612.13684",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.SD"
+      ],
+      "reason": "Introduces a new multimodal LLM-based voice interaction system with benchmarks, fitting the multimodal frontier model focus"
+    },
+    {
       "arxiv_id": "2612.11982",
       "title": "FlashMEM: Bridging Agent Memory and Efficient LLM Inference",
       "authors": [
@@ -883,6 +956,27 @@
         "cs.SD"
       ],
       "reason": "Introduces a benchmark that measures the performance and limits of state‑of‑the‑art voice agents, fitting the profile's interest in capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.13082",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "authors": [
+        "Hongjin Qian",
+        "Jingsong Gao",
+        "Lei Xiong",
+        "Yuyang Hu",
+        "Guanting Dong",
+        "Yutao Zhu",
+        "Zhicheng Dou",
+        "Zheng Liu"
+      ],
+      "url": "https://arxiv.org/abs/2612.13082",
+      "categories": [
+        "cs.AI",
+        "cs.CE",
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark that measures LLM agents' capabilities, fitting the profile's interest in capability benchmarks."
     },
     {
       "arxiv_id": "2612.12564",
@@ -1058,6 +1152,22 @@
       "reason": "Introduces a token-level hallucination detection method, a new evaluation approach for LLM capabilities."
     },
     {
+      "arxiv_id": "2612.12830",
+      "title": "LLM Sycophancy Follows Who Claims to Know, Not Who Is Judged to Know",
+      "authors": [
+        "Jianfei Ma",
+        "Zhaoxin Feng",
+        "Emmanuele Chersoni",
+        "Si Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.12830",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Analyzes post‑training effects on LLM behavior and proposes steering methods, relevant to capability limits and instruction tuning."
+    },
+    {
       "arxiv_id": "2612.12551",
       "title": "SELAS: Self-Evolving Legal Agent System",
       "authors": [
@@ -1085,6 +1195,21 @@
         "cs.CL"
       ],
       "reason": "Analyzes preference label based optimization (DPO) and its effects on model behavior, directly relevant to RLHF/preference optimization."
+    },
+    {
+      "arxiv_id": "2612.12583",
+      "title": "PatientLM: Controllable Patient Simulation for Interactive Medical Evaluation and Training",
+      "authors": [
+        "Junhao Chen",
+        "Bowen Wang",
+        "Dianxing Shi",
+        "Yuta Nakashima"
+      ],
+      "url": "https://arxiv.org/abs/2612.12583",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a controllable LLM-based simulator for evaluating and training medical assistants, a new benchmark for model capabilities."
     },
     {
       "arxiv_id": "2612.12229",

@@ -718,5 +718,17 @@
   "acf8a49d322d:2612.08965": {
     "relevant": true,
     "reason": "Introduces a benchmark evaluating LLM citation behavior, measuring model capabilities and limits."
+  },
+  "acf8a49d322d:2612.09756": {
+    "relevant": false,
+    "reason": "The paper focuses on a method for using LLMs in model generation, not on advancing LLM architectures, training, or evaluation benchmarks."
+  },
+  "acf8a49d322d:2612.12704": {
+    "relevant": true,
+    "reason": "Introduces a new calibration method for in-context learning, a post‑training technique that directly improves LLM reasoning reliability and is evaluated on calibration benchmarks."
+  },
+  "acf8a49d322d:2612.12193": {
+    "relevant": true,
+    "reason": "Analyzes how discourse formatting affects context use and model behavior, relevant to long‑context capabilities and benchmarking state‑of‑the‑art LLMs."
   }
 }
