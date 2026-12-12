@@ -730,5 +730,37 @@
   "acf8a49d322d:2612.12193": {
     "relevant": true,
     "reason": "Analyzes how discourse formatting affects context use and model behavior, relevant to long‑context capabilities and benchmarking state‑of‑the‑art LLMs."
+  },
+  "acf8a49d322d:2612.13262": {
+    "relevant": true,
+    "reason": "Introduces multilingual benchmarks evaluating frontier LLM behavior, fitting the profile's interest in capability/limit benchmarks."
+  },
+  "acf8a49d322d:2612.13115": {
+    "relevant": false,
+    "reason": "The main contribution is a graph-based IE framework, with LLM used only as a component, not advancing LLM models or related frontier topics."
+  },
+  "acf8a49d322d:2612.13386": {
+    "relevant": true,
+    "reason": "Focuses on inference efficiency and expert reduction in multilingual Mixture-of-Experts models, directly matching the profile's interest in MoE architectures and efficiency."
+  },
+  "acf8a49d322d:2612.14811": {
+    "relevant": true,
+    "reason": "Introduces a benchmark/analysis framework to track LLM capability claims across model releases, aligning with interest in capability measurement."
+  },
+  "acf8a49d322d:2612.14279": {
+    "relevant": true,
+    "reason": "Focuses on long-context LLM inference efficiency via input-side evidence selection, matching the profile's interest in long context and efficient inference."
+  },
+  "acf8a49d322d:2612.14875": {
+    "relevant": false,
+    "reason": "Focuses on detecting LLM-generated text rather than advancing model architectures, training, or capability benchmarks."
+  },
+  "acf8a49d322d:2612.15445": {
+    "relevant": true,
+    "reason": "Introduces a new RL/SFT training approach for LLMs, aligning with post‑training methods like instruction tuning and RLHF."
+  },
+  "acf8a49d322d:2612.14954": {
+    "relevant": false,
+    "reason": "The paper focuses on in-context behavior steering, not on model architectures, training methods, scaling, or benchmarks covered by the profile."
   }
 }

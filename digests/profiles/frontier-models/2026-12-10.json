@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-10",
-  "generated_at": "2026-12-11T10:49:46+00:00",
+  "generated_at": "2026-12-12T10:52:05+00:00",
   "candidates": 88,
   "classified": 88,
-  "errors": 13,
+  "errors": 7,
   "papers": [
     {
       "arxiv_id": "2612.14811",
@@ -190,6 +190,23 @@
       "reason": "Introduces a new fine-tuning method and scaling analysis for long-horizon LLM agents, fitting post‑training and scaling interests."
     },
     {
+      "arxiv_id": "2612.14399",
+      "title": "Can Language Models Learn When to Draw Scalar Implicatures?",
+      "authors": [
+        "Yuhe Hu",
+        "Haoran Liu",
+        "Junwei He",
+        "Jiaming Li",
+        "Yipeng Yu",
+        "Zhuoxuan Jiang"
+      ],
+      "url": "https://arxiv.org/abs/2612.14399",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new evaluation benchmark for LLMs' pragmatic inference capabilities, fitting the profile's interest in capability measurement."
+    },
+    {
       "arxiv_id": "2612.14442",
       "title": "CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation",
       "authors": [
@@ -295,6 +312,21 @@
         "cs.MM"
       ],
       "reason": "Introduces a new multimodal LLM framework improving spatial understanding, aligning with frontier multimodal model advances."
+    },
+    {
+      "arxiv_id": "2612.15433",
+      "title": "Can Language Models Learn from Failures Alone at Test Time?",
+      "authors": [
+        "Songtao Wang",
+        "Quang Hieu Pham",
+        "Xi Ye"
+      ],
+      "url": "https://arxiv.org/abs/2612.15433",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel test-time training method for adapting LMs, fitting the post‑training/adaptation focus of the profile"
     },
     {
       "arxiv_id": "2612.15402",
@@ -562,6 +594,23 @@
       "reason": "Presents a new evaluation methodology for model forgetting, a benchmark that measures a limitation of large language models"
     },
     {
+      "arxiv_id": "2612.15369",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "authors": [
+        "Di Zhu",
+        "Zihan Chen",
+        "Lei Nico Zheng"
+      ],
+      "url": "https://arxiv.org/abs/2612.15369",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG",
+        "cs.MA"
+      ],
+      "reason": "It studies LLM agent reasoning and sharing, providing benchmark measurements of model capabilities."
+    },
+    {
       "arxiv_id": "2612.14731",
       "title": "Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification",
       "authors": [
@@ -657,6 +706,19 @@
         "cs.CL"
       ],
       "reason": "Introduces a novel multi-turn retrieval-augmented generation method that advances reasoning and benchmark performance for large models"
+    },
+    {
+      "arxiv_id": "2612.14920",
+      "title": "Automated Arabic Employment Contract Compliance Review under the Saudi Labor Law: The AraEmpCont Dataset and a Comparison of Fine-Tuning, RAG, and Hybrid LLM Approaches",
+      "authors": [
+        "Lulwah Al-Harigy",
+        "Hana Al-Nuaim"
+      ],
+      "url": "https://arxiv.org/abs/2612.14920",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new dataset and benchmark evaluating fine-tuned and RAG LLM approaches, fitting the profile's interest in model evaluation and post‑training methods"
     },
     {
       "arxiv_id": "2612.13889",
