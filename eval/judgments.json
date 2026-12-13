@@ -762,5 +762,21 @@
   "acf8a49d322d:2612.14954": {
     "relevant": false,
     "reason": "The paper focuses on in-context behavior steering, not on model architectures, training methods, scaling, or benchmarks covered by the profile."
+  },
+  "acf8a49d322d:2612.15931": {
+    "relevant": true,
+    "reason": "Focuses on training and analysis of a frontier LLM-based model with pretraining, SFT, and RL, matching the profile's interest in LLM training methods and scaling."
+  },
+  "acf8a49d322d:2612.16875": {
+    "relevant": false,
+    "reason": "Focuses on applying existing LLMs to a domain-specific indexing task rather than advancing model architectures, training methods, or general capability benchmarks."
+  },
+  "acf8a49d322d:2612.15773": {
+    "relevant": false,
+    "reason": "The paper focuses on a summarization evaluation method rather than advancing or benchmarking frontier LLM models or techniques."
+  },
+  "acf8a49d322d:2612.16107": {
+    "relevant": true,
+    "reason": "Focuses on new pretraining objectives and scaling studies to improve data efficiency, matching the profile's interest in pretraining recipes and scaling laws."
   }
 }

@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-11",
-  "generated_at": "2026-12-12T10:51:26+00:00",
+  "generated_at": "2026-12-13T08:57:15+00:00",
   "candidates": 86,
   "classified": 86,
-  "errors": 6,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2612.15931",
@@ -142,6 +142,19 @@
         "cs.CL"
       ],
       "reason": "Introduces a benchmark measuring LLM semantic convergence and capabilities compared to humans"
+    },
+    {
+      "arxiv_id": "2612.16916",
+      "title": "Benchmarking Discriminative Fine-Tuning vs. Generative In-Context Prompting for Nepali Named Entity Recognition on the EverestNER Corpus",
+      "authors": [
+        "Ujjwal Nepal",
+        "Samir Khanal"
+      ],
+      "url": "https://arxiv.org/abs/2612.16916",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Provides a benchmark evaluating the performance and limits of current large language models on a NER task."
     },
     {
       "arxiv_id": "2612.16310",
@@ -315,6 +328,21 @@
       "reason": "Introduces a new evaluation method for LLMs, fitting the profile's interest in benchmarks measuring model capabilities."
     },
     {
+      "arxiv_id": "2612.16742",
+      "title": "When the Gain Is in the Ruler: Criteria, Sampling, and Models: Quantifying Measurement Sensitivity in Post-Training and Agent Evaluation",
+      "authors": [
+        "Jiawei Xin",
+        "Minjie Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.16742",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "It analyzes and proposes methods for evaluating post‑training models, directly addressing benchmark measurement and evaluation of frontier models."
+    },
+    {
       "arxiv_id": "2612.16318",
       "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
       "authors": [
@@ -389,6 +417,19 @@
         "cs.CL"
       ],
       "reason": "Introduces a new KV cache compression technique to extend context length and improve inference efficiency of large language models."
+    },
+    {
+      "arxiv_id": "2612.17062",
+      "title": "From Contrastive Embeddings to Generative Manifolds: Vocabulary-Free Output Heads for Small Language Models",
+      "authors": [
+        "Nihal Gazi"
+      ],
+      "url": "https://arxiv.org/abs/2612.17062",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a novel, parameter‑efficient architecture for language models, aligning with the profile's focus on model efficiency and architectural advances."
     },
     {
       "arxiv_id": "2612.16726",

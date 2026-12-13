@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-10",
-  "generated_at": "2026-12-12T10:52:05+00:00",
+  "generated_at": "2026-12-13T08:57:38+00:00",
   "candidates": 88,
   "classified": 88,
-  "errors": 7,
+  "errors": 0,
   "papers": [
     {
       "arxiv_id": "2612.14811",
@@ -485,6 +485,20 @@
       "reason": "Introduces a novel self‑play training method for LLMs that impacts capability acquisition and principle adherence, fitting post‑training advances."
     },
     {
+      "arxiv_id": "2612.14305",
+      "title": "Price, Don't Erase: An Amplitude Budget That Generalizes Per-Token Normalization",
+      "authors": [
+        "Meiying Xue",
+        "Bing Zhou"
+      ],
+      "url": "https://arxiv.org/abs/2612.14305",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a transformer normalization technique that improves quantization efficiency, directly relevant to model efficiency and architecture advances."
+    },
+    {
       "arxiv_id": "2612.14626",
       "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
       "authors": [
@@ -549,6 +563,20 @@
         "cs.LG"
       ],
       "reason": "Introduces an efficiency technique for multimodal vision-language models, aligning with the profile's focus on multimodal models and fast inference."
+    },
+    {
+      "arxiv_id": "2612.14970",
+      "title": "Mid-Layer Speech Alignment: From 2.4-Second Closed-Form Ridge to Local Full-Duplex Tool-Using Voice Agents",
+      "authors": [
+        "Aswin Chandrasekaran"
+      ],
+      "url": "https://arxiv.org/abs/2612.14970",
+      "categories": [
+        "cs.SD",
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Presents an efficient multimodal method for integrating speech into frozen LLMs with distillation and benchmark evaluation."
     },
     {
       "arxiv_id": "2612.14222",
@@ -642,6 +670,19 @@
       "reason": "It studies token design and scaling of language models for multimodal sign language generation, fitting the profile's interest in multimodal models and scaling laws."
     },
     {
+      "arxiv_id": "2612.14710",
+      "title": "Vectaix C1: Compact Bilingual Chemistry Reasoning, Calibrated Verification, and Budget-Optimal Multi-Model Fusion",
+      "authors": [
+        "Shuai Wu",
+        "Zhijun Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.14710",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces new compact bilingual chemistry reasoning models with specialized pretraining, instruction tuning, verification, efficiency techniques, and benchmark evaluations."
+    },
+    {
       "arxiv_id": "2612.15419",
       "title": "When English Says Only \"You\": Script and Social Register in LLM Generation",
       "authors": [
@@ -686,6 +727,21 @@
         "cs.RO"
       ],
       "reason": "Introduces a new multimodal large language model for 3D grounding, fitting the multimodal model focus."
+    },
+    {
+      "arxiv_id": "2612.14463",
+      "title": "FINCH 2.0: Knowing When Not to Answer in Conversational Financial Text-to-SQL",
+      "authors": [
+        "Avinash Kumar Singh",
+        "Shikhar Dave. Bhaskarjit Sarmah",
+        "Stefano Pasquali"
+      ],
+      "url": "https://arxiv.org/abs/2612.14463",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a new benchmark evaluating LLM decision-making and text-to-SQL performance, fitting the profile's interest in capability measurement."
     },
     {
       "arxiv_id": "2612.14996",
@@ -748,6 +804,48 @@
         "cs.CL"
       ],
       "reason": "Introduces a benchmark evaluating RAG and agentic LLM capabilities, fitting the profile's interest in capability measurements."
+    },
+    {
+      "arxiv_id": "2612.15271",
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "authors": [
+        "Razvan-Gabriel Dumitru",
+        "Tu Trinh",
+        "Edgar Arakelyan",
+        "Kelvin Luu",
+        "Rohit Agarwal",
+        "Andrew Liu",
+        "Isaac Ng",
+        "Mateusz Cikowski",
+        "Revan Aleti",
+        "Renxiong Wang",
+        "Nikhil Thakur",
+        "Kai Hackney",
+        "Alexander Schwartzman",
+        "Judah Engel",
+        "Christina Ba",
+        "Minglai Yang",
+        "Christopher Wang",
+        "Chen Yang",
+        "Guangze Luo",
+        "Soham Dinesh Tiwari",
+        "Vaibhav Shah",
+        "Pablo Paniagua",
+        "Tejas Polakam",
+        "Mark Kejian Shi",
+        "Sunjie Hou",
+        "Mohamed Elfeki",
+        "Andrew Park",
+        "Yuan Xue",
+        "Daniel Yue Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.15271",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.MA"
+      ],
+      "reason": "Introduces a new benchmark measuring LLM agents' cooperative capabilities, fitting the profile's interest in capability benchmarks."
     },
     {
       "arxiv_id": "2612.14829",
@@ -844,6 +942,22 @@
       "reason": "Introduces new benchmarks and training methods for LLM reasoning in formal theorem proving, aligning with the profile's interest in capabilities and benchmarks of frontier models."
     },
     {
+      "arxiv_id": "2612.15175",
+      "title": "vMF-CLIP: Learning Hyperspherical Concentrations through Feature Norms",
+      "authors": [
+        "Shota Sato",
+        "Hajime Kiyama",
+        "Tosho Hirasawa",
+        "Mamoru Komachi"
+      ],
+      "url": "https://arxiv.org/abs/2612.15175",
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "reason": "Introduces a novel multimodal contrastive learning technique for CLIP, advancing state-of-the-art multimodal models and retrieval benchmarks."
+    },
+    {
       "arxiv_id": "2612.14376",
       "title": "AuthorityKV: Preventing Authority Reversals in KV-Cache Compression",
       "authors": [
@@ -854,6 +968,23 @@
         "cs.CL"
       ],
       "reason": "Introduces a method for KV-cache compression to improve long-context handling and inference efficiency in instruction-tuned models."
+    },
+    {
+      "arxiv_id": "2612.14519",
+      "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+      "authors": [
+        "Farshad Noravesh",
+        "Gholamreza Haffari",
+        "Mohammad Sajjad Ghaemi",
+        "Lay-Ki Soon",
+        "Arghya Pal"
+      ],
+      "url": "https://arxiv.org/abs/2612.14519",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel looped transformer architecture with efficiency gains, fitting the profile's focus on transformer variants and fast inference."
     },
     {
       "arxiv_id": "2612.14317",

@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-09",
-  "generated_at": "2026-12-12T10:52:26+00:00",
+  "generated_at": "2026-12-13T08:57:47+00:00",
   "candidates": 111,
   "classified": 111,
-  "errors": 3,
+  "errors": 2,
   "papers": [
     {
       "arxiv_id": "2612.13386",
@@ -472,6 +472,22 @@
         "cs.CL"
       ],
       "reason": "Introduces an efficient decision-model framework to reduce LLM inference cost, aligning with the profile's focus on efficiency and benchmarking."
+    },
+    {
+      "arxiv_id": "2612.12449",
+      "title": "ReCAT: Recalibrating LLM Confidence on African-Language Tasks",
+      "authors": [
+        "Bonaventure F. P. Dossou",
+        "Fréjus Laleye",
+        "Mame Diarra Toure"
+      ],
+      "url": "https://arxiv.org/abs/2612.12449",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.HC"
+      ],
+      "reason": "Presents a new benchmark and calibration framework for evaluating LLM confidence and reliability across many tasks and African languages."
     },
     {
       "arxiv_id": "2612.13423",
