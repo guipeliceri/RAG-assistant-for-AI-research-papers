@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:15:29+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 40,
+  "papers": [
+    {
+      "arxiv_id": "2612.18699",
+      "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "authors": [
+        "Gennaro Gala",
+        "Johannes C. Thiele",
+        "Xin Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18699",
+      "similarity": 0.7306,
+      "summary": "The paper investigates whether information in the pretraining loss landscape can predict how well instruction‑tuned and quantized large language models will perform on downstream tasks. By conducting a systematic empirical study, the authors find that the raw pretraining loss value does not explain downstream performance, but the local shape of the loss landscape does. These results suggest that higher‑order, easily measurable features of the pretraining loss landscape can serve as predictors of downstream task performance for models that have undergone post‑training alignment and quantization."
+    },
+    {
+      "arxiv_id": "2612.18774",
+      "title": "The Language Energy Tax: Tokenization, Prompt Language, and Inference Cost in Multilingual LLMs",
+      "authors": [
+        "Boris Ruf",
+        "Marcin Detyniecki"
+      ],
+      "url": "https://arxiv.org/abs/2612.18774",
+      "similarity": 0.7078,
+      "summary": "The paper defines a “language energy tax” to measure how non‑Latin languages impose higher token counts, shorter context windows, and lower output quality in multilingual LLMs. Using a reproducible framework, the authors survey tokenization across 14 languages and 6 tokenizers, project context budgets, benchmark comprehension with two API‑accessed models in native and non‑native settings, and run a local GPU‑telemetry test on seven open‑weight models. They find that token counts explain 92.6–98.9 % of energy variation, with completion tokens costing 4.1–4.5 J each versus 0.02–0.05 J for prompt tokens, showing that language differences are largely mediated by token overhead and providing a reproducible audit of per‑language deployment costs."
+    },
+    {
+      "arxiv_id": "2612.18568",
+      "title": "When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers",
+      "authors": [
+        "George Yakushev",
+        "Kirill Pupkov",
+        "Stepan Epifantsev"
+      ],
+      "url": "https://arxiv.org/abs/2612.18568",
+      "similarity": 0.7003,
+      "summary": "The paper studies how two open‑weight language models, Llama 3 8B and Mistral 7B, can keep following instructions while their safeguards are weakened by using circuit breakers that clip activations along a direction derived from incoherent and benign requests. It compares plain clipping, which uses a single threshold, with gated clipping, which separates the threshold and the amount of change, and finds that gated clipping consistently improves accuracy on all three capability benchmarks. However, on Llama the IFEval accuracy stays at 67.7 % versus 67.8 % after gating while harmful compliance on AdvBench jumps from 1 to 355 of 520 requests (0.19 % to 68.27 %), and on Mistral IFEval accuracy drops by 5.2 percentage points while compliance rises from 0 to 120 of 520 requests (23.08 %), showing that task accuracy alone can mislead about safeguard robustness."
+    },
+    {
+      "arxiv_id": "2612.18692",
+      "title": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+      "authors": [
+        "Denis Sidorenko",
+        "Vladimir Naumov",
+        "Maksim Kuznetsov",
+        "Stefan Pushkov",
+        "Diana Zagirova",
+        "Jianjiu Chen",
+        "Chengchen Duan",
+        "Vladimir Aladinskiy",
+        "Alex Aliper",
+        "Frank W. Pun",
+        "Alex Zhavoronkov"
+      ],
+      "url": "https://arxiv.org/abs/2612.18692",
+      "similarity": 0.6989,
+      "summary": ""
+    },
+    {
+      "arxiv_id": "2612.18878",
+      "title": "Multi-Stream Residuals Carry Their Own Bias",
+      "authors": [
+        "Zijing Wu",
+        "Bingchen Yao",
+        "Jing Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.18878",
+      "similarity": 0.6978,
+      "summary": "The paper studies multi‑stream residual connections in language models, examining how learned read gates and stream constants affect performance. It shows that the stream with the smallest read gate is actually the most expensive to stop reading; removing its constant raises loss by 4.09 nats, while replacing it with a fixed vector only adds 0.08, indicating the constant mainly acts as a bias. Experiments confirm this: skipping 18–28 % of the smallest writes has no measurable cost, and in 12‑layer models a tenfold increase in bias learning rate reduces reliance on constants by about 40 % and lowers held‑out loss by 0.026 nats."
+    }
+  ]
+}

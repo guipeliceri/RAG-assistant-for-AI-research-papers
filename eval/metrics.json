@@ -22,10 +22,22 @@
       "2026-11-23": 1.0,
       "2026-11-24": 0.6,
       "2026-11-25": 0.8,
-      "2026-11-26": 0.8
+      "2026-11-26": 0.8,
+      "2026-11-27": 1.0,
+      "2026-11-30": 1.0,
+      "2026-12-01": 0.8,
+      "2026-12-02": 1.0,
+      "2026-12-03": 0.8,
+      "2026-12-04": 1.0,
+      "2026-12-07": 0.8,
+      "2026-12-08": 0.8,
+      "2026-12-09": 0.8,
+      "2026-12-10": 0.6,
+      "2026-12-11": 0.6,
+      "2026-12-14": 1.0
     },
-    "mean_precision_at_5": 0.748,
-    "days": 22
+    "mean_precision_at_5": 0.784,
+    "days": 34
   },
   "judge_model": "openai/gpt-oss-120b",
   "faithfulness": {
@@ -33,7 +45,7 @@
     "answered": 15,
     "invalid_rate": 0.067,
     "invalid_questions": [
-      "What is new in retrieval for code?"
+      "Are there new benchmarks for long-context question answering?"
     ]
   },
   "calibration": {

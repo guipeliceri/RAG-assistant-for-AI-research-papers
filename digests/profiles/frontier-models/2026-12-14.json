@@ -1,0 +1,223 @@
+{
+  "profile": "frontier-models",
+  "profile_name": "Advances in current frontier models",
+  "profile_fingerprint": "f0f03a6fcb04",
+  "model": "openai/gpt-oss-120b",
+  "borderline": "include",
+  "threshold": null,
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:17:42+00:00",
+  "candidates": 40,
+  "classified": 40,
+  "errors": 10,
+  "papers": [
+    {
+      "arxiv_id": "2612.18699",
+      "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "authors": [
+        "Gennaro Gala",
+        "Johannes C. Thiele",
+        "Xin Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18699",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Analyzes how pretraining loss landscape predicts downstream performance of instruction-tuned and quantized LLMs, covering scaling laws, post-training alignment, and quantization."
+    },
+    {
+      "arxiv_id": "2612.18878",
+      "title": "Multi-Stream Residuals Carry Their Own Bias",
+      "authors": [
+        "Zijing Wu",
+        "Bingchen Yao",
+        "Jing Li"
+      ],
+      "url": "https://arxiv.org/abs/2612.18878",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "reason": "Introduces and analyzes a novel multi‑stream residual architecture for large language models, fitting the profile's focus on frontier model architectures."
+    },
+    {
+      "arxiv_id": "2612.18742",
+      "title": "Evaluating LLM Translation into First-Order Logic: Surface Similarity and Prover Accuracy",
+      "authors": [
+        "Faith Sang",
+        "Mina Gabriel",
+        "Pei Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18742",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LO"
+      ],
+      "reason": "It proposes a benchmark evaluating LLM reasoning and translation accuracy, fitting the profile's interest in capability measurements."
+    },
+    {
+      "arxiv_id": "2612.18312",
+      "title": "Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing",
+      "authors": [
+        "Dongyeon Kim",
+        "ChangSu Choi",
+        "SunJin Park",
+        "Hoyun Song",
+        "KyungTae Lim"
+      ],
+      "url": "https://arxiv.org/abs/2612.18312",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new method to improve LLM reasoning efficiency by selective tool use, aligning with the profile's focus on reasoning and efficiency advances."
+    },
+    {
+      "arxiv_id": "2612.18226",
+      "title": "CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information",
+      "authors": [
+        "Qing Zong",
+        "Yue Guo",
+        "Zecong Tang",
+        "Yisen Gao",
+        "Jiayu Liu",
+        "Yuxuan Liu",
+        "Zhanqiu Zhang",
+        "Yiwen Guo",
+        "Yangqiu Song"
+      ],
+      "url": "https://arxiv.org/abs/2612.18226",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a novel joint training approach for LLM agents and world models, advancing frontier model architectures and training methods."
+    },
+    {
+      "arxiv_id": "2612.18311",
+      "title": "Routers Route Routers: Your MoE's Internal Router Is Secretly an External LLM Router",
+      "authors": [
+        "Jia Tang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18311",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Focuses on MoE routing mechanisms and efficient model cascades, directly relevant to frontier model architectures and efficiency."
+    },
+    {
+      "arxiv_id": "2612.18252",
+      "title": "DartMoQP: A Unified Framework for Mixed-Precision Quantization and Pruning of Mixture-of-Experts Models",
+      "authors": [
+        "Zhaoning Zhang",
+        "Jiahui Wang",
+        "Zhongxing Li",
+        "Peng Qiao",
+        "Libo Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18252",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LO"
+      ],
+      "reason": "Addresses mixed-precision quantization and pruning for Mixture-of-Experts models, directly relevant to efficiency and MoE architecture advances."
+    },
+    {
+      "arxiv_id": "2612.18339",
+      "title": "EventBound-Lit: What Do Narrative Transition Scores Measure?",
+      "authors": [
+        "Yupeng Tang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18339",
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "reason": "It evaluates and benchmarks language model signals for narrative event detection, measuring model capabilities."
+    },
+    {
+      "arxiv_id": "2612.18709",
+      "title": "R3Trace: Inspectable Long-Context Reasoning with Evidence Attribution",
+      "authors": [
+        "Michael Theologitis",
+        "Brooke Fisher",
+        "Haemin Choi",
+        "Hoda Ayad",
+        "Dean Light",
+        "Benjamin Newman",
+        "Shuyue Stella Li",
+        "Tanu Mitra",
+        "Dan Suciu",
+        "Yulia Tsvetkov"
+      ],
+      "url": "https://arxiv.org/abs/2612.18709",
+      "categories": [
+        "cs.CL",
+        "cs.AI"
+      ],
+      "reason": "Introduces a novel long-context reasoning and evidence attribution pipeline, aligning with the profile's focus on reasoning and long-context capabilities."
+    },
+    {
+      "arxiv_id": "2612.18366",
+      "title": "DADR: Dependence-Aware Drafting and Revision for Sampling Text from Masked Diffusion Language Models",
+      "authors": [
+        "Yixia Yu",
+        "Qingyue Zhu",
+        "Shengjie Wang"
+      ],
+      "url": "https://arxiv.org/abs/2612.18366",
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "reason": "Introduces a novel decoding method for masked diffusion language models, a new architecture relevant to frontier model advances"
+    },
+    {
+      "arxiv_id": "2612.18892",
+      "title": "No More Half Measures: CT Report Generation Needs Location, Size, and Better Baselines",
+      "authors": [
+        "Maulik Chevli",
+        "Johannes Brandt",
+        "Rickmer Braren",
+        "Daniel Rueckert",
+        "Philip Müller"
+      ],
+      "url": "https://arxiv.org/abs/2612.18892",
+      "categories": [
+        "cs.CV",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark evaluating multimodal model capabilities (CT report generation) on location and size, fitting the profile's interest in capability benchmarks."
+    },
+    {
+      "arxiv_id": "2612.18466",
+      "title": "Active Preference Learning Under Deployment Shift and Ties",
+      "authors": [
+        "Anass Al ammiri",
+        "Sebastian Schmidt",
+        "Stephan Günnemann"
+      ],
+      "url": "https://arxiv.org/abs/2612.18466",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "stat.ML"
+      ],
+      "reason": "It studies active preference learning and reward model training for LLMs, directly relevant to RLHF and preference optimization."
+    },
+    {
+      "arxiv_id": "2612.19027",
+      "title": "True Friends: Cross-Lingual Alignment for Similar Words in Subword, Character-Based and PIXEL Models",
+      "authors": [
+        "Jenny Kunz"
+      ],
+      "url": "https://arxiv.org/abs/2612.19027",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a benchmark dataset and probes subword vs character/pixel models, analyzing model alignment across scripts, which fits the profile's interest in capabilities and input representations of frontier models."
+    }
+  ]
+}

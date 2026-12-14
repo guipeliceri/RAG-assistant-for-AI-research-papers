@@ -778,5 +778,29 @@
   "acf8a49d322d:2612.16107": {
     "relevant": true,
     "reason": "Focuses on new pretraining objectives and scaling studies to improve data efficiency, matching the profile's interest in pretraining recipes and scaling laws."
+  },
+  "acf8a49d322d:2612.17084": {
+    "relevant": true,
+    "reason": "Introduces a training-free method to enable fixed-size memory for long-context processing in LLMs, directly addressing long context and efficiency topics."
+  },
+  "acf8a49d322d:2612.18699": {
+    "relevant": true,
+    "reason": "Focuses on pretraining loss landscape, instruction tuning, and quantization of LLMs, matching the profile topics."
+  },
+  "acf8a49d322d:2612.18774": {
+    "relevant": true,
+    "reason": "Introduces a benchmark and analysis of multilingual tokenization and inference cost, aligning with efficiency and capability measurement interests."
+  },
+  "acf8a49d322d:2612.18568": {
+    "relevant": true,
+    "reason": "Presents a benchmark assessing safety and task performance of frontier LLMs, fitting the profile's interest in capability limits."
+  },
+  "acf8a49d322d:2612.18692": {
+    "relevant": true,
+    "reason": "Introduces a benchmark evaluating frontier language models on clinical trial analysis tasks, fitting the profile's interest in capability benchmarks."
+  },
+  "acf8a49d322d:2612.18878": {
+    "relevant": true,
+    "reason": "The paper investigates a new multi‑stream residual architecture in a large language model, directly addressing frontier model architecture advances."
   }
 }
