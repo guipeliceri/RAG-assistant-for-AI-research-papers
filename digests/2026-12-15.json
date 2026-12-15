@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T15:11:54+00:00",
+  "summary_model": "openai/gpt-oss-20b",
+  "profile_id": "acf8a49d322d",
+  "profile_name": "Advances in current frontier models",
+  "candidates": 146,
+  "papers": [
+    {
+      "arxiv_id": "2612.21229",
+      "title": "Does Better Rationale Generation Improve Classification? Context-Aware Fusion and Dual-Head Reasoning Distillation for Small Language Models",
+      "authors": [
+        "Guibin Chen"
+      ],
+      "url": "https://arxiv.org/abs/2612.21229",
+      "similarity": 0.7322,
+      "summary": "The paper introduces a context‑aware dual‑head framework for query‑product relevance classification that fuses numerical statistics of candidate sets with a language‑model representation using a lightweight MLP. A discriminative head predicts relevance while the language‑model head supplies teacher‑rationale supervision, and the authors also test rejection sampling and group relative policy optimization (GRPO) to refine factor‑level rationales. Preliminary results on a query‑disjoint binary adaptation of the ESCI dataset show that numerical fusion raises ROC‑AUC from about 0.69 to 0.70, joint rationale supervision adds roughly 35 basis points, and GRPO boosts teacher‑factor agreement by about 100 basis points, though it does not improve ROC‑AUC or macro‑F1."
+    },
+    {
+      "arxiv_id": "2612.20658",
+      "title": "Uncovering Multilingual Forward-Pass Representation Dynamics across LLMs",
+      "authors": [
+        "Ayu Purwarianti",
+        "Antonio Natthan Krishna",
+        "Wilson Tansil",
+        "Hanif Muhammad Zhafran",
+        "Muhammad Risqi Firdaus",
+        "Nur Ahmadi",
+        "Achmad Imam Kistijantoro",
+        "Rahmat Mulyawan",
+        "Dessi Puji Lestari",
+        "Mehdi Saligane",
+        "Gregory Kielian"
+      ],
+      "url": "https://arxiv.org/abs/2612.20658",
+      "similarity": 0.7237,
+      "summary": "The paper studies how multilingual representations change across layers in large language models by examining last‑token activations from the FLORES+ dataset. Using silhouette scores and dendrograms, it compares 79 languages across six open‑weight LLM families to identify where representations converge or diverge. The authors find that extracting representations after the residual post‑MLP yields clearer, more stable trajectories than other points, and that interactions depend on linguistic features and architectural choices, laying groundwork for future interpretability research."
+    },
+    {
+      "arxiv_id": "2612.20313",
+      "title": "NexTron: Next-Generation Training Engine for Frontier Models",
+      "authors": [
+        "Zhengqing Yuan",
+        "Jiahao Li",
+        "Qin Zhang"
+      ],
+      "url": "https://arxiv.org/abs/2612.20313",
+      "similarity": 0.7176,
+      "summary": "NexTron is a GPU‑agnostic training engine that keeps persistent model states in host RAM while only the working set resides in GPU HBM, enabling larger batches, less recomputation, longer contexts, and overlapping data movement with GPU execution. Across 14 dense and MoE models ranging from 4 B to 2.8 T parameters on 8–224 NVIDIA H100 GPUs, it achieves up to 54.9 % MFU in BF16, scales MoE pre‑training to 224 GPUs at 97.5 % linear throughput, and trains the 2.8 T‑parameter Kimi‑K3.1‑Pro with a million‑token context. The engine also delivers 1.13–6.6× per‑GPU throughput over NVIDIA’s fastest Megatron Bridge runs, 3.35–21.4× over Megatron Core and DeepSpeed ZeRO‑3, and similar gains on AMD Instinct and in reinforcement‑learning workloads, enabling larger models and higher performance within the same hardware budget."
+    },
+    {
+      "arxiv_id": "2612.21516",
+      "title": "When Is It Worth Asking the Large Model? Value-of-Information Routing for LLM Cascades",
+      "authors": [
+        "Karthik Subramanian",
+        "Divya Krishnan",
+        "Deepak Banerjee",
+        "Arun Prakash",
+        "Meenakshi Raman"
+      ],
+      "url": "https://arxiv.org/abs/2612.21516",
+      "similarity": 0.7165,
+      "summary": "The paper introduces Glance, a cascade that can either keep a small model’s answer, immediately ask a large model, or first probe the large model and then decide. It learns when probing is worthwhile by estimating the expected improvement of escalation versus the probe cost, using paired calibration data to separate expected improvement from regression. In experiments with Qwen2.5‑3B and 14B, Glance scores 77.3 on four tasks versus 75.9 for a gain router, probes 21.4 % of requests, and reduces regressions after escalation on AlpacaEval~2 from 13.8 % to 10.4 %."
+    },
+    {
+      "arxiv_id": "2612.22646",
+      "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
+      "authors": [
+        "Shaman Narayanasamy"
+      ],
+      "url": "https://arxiv.org/abs/2612.22646",
+      "similarity": 0.7072,
+      "summary": "The study compares a hosted System One model (Jev) with seven open‑source models ranging from 0.3 B to 27 B parameters on 13 regulated‑text datasets, evaluating accuracy with AUROC and consistency across repeated queries. Two 27 B open models matched Jev’s AUROC (+0.001 and –0.005 differences), while smaller models lagged by 0.019–0.028 and those under 1 B had AUROC 0.63–0.69. The authors conclude that 9–27 B open models run locally can replace Jev for regulated and sensitive text, provided sufficient GPU capacity."
+    }
+  ]
+}

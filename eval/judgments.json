@@ -802,5 +802,9 @@
   "acf8a49d322d:2612.18878": {
     "relevant": true,
     "reason": "The paper investigates a new multi‑stream residual architecture in a large language model, directly addressing frontier model architecture advances."
+  },
+  "acf8a49d322d:2612.21229": {
+    "relevant": true,
+    "reason": "Introduces a dual-head reasoning distillation method and rationale supervision for small LLMs, touching on reasoning, distillation, and RL-based optimization."
   }
 }

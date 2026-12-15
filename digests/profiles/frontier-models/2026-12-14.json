@@ -6,10 +6,10 @@
   "borderline": "include",
   "threshold": null,
   "date": "2026-12-14",
-  "generated_at": "2026-12-14T09:17:42+00:00",
+  "generated_at": "2026-12-15T15:19:34+00:00",
   "candidates": 40,
   "classified": 40,
-  "errors": 10,
+  "errors": 6,
   "papers": [
     {
       "arxiv_id": "2612.18699",
@@ -40,6 +40,31 @@
         "cs.CL"
       ],
       "reason": "Introduces and analyzes a novel multi‑stream residual architecture for large language models, fitting the profile's focus on frontier model architectures."
+    },
+    {
+      "arxiv_id": "2612.18692",
+      "title": "Benchmarking Language Models on Registered Clinical Trial Analyses",
+      "authors": [
+        "Denis Sidorenko",
+        "Vladimir Naumov",
+        "Maksim Kuznetsov",
+        "Stefan Pushkov",
+        "Diana Zagirova",
+        "Jianjiu Chen",
+        "Chengchen Duan",
+        "Vladimir Aladinskiy",
+        "Alex Aliper",
+        "Frank W. Pun",
+        "Alex Zhavoronkov"
+      ],
+      "url": "https://arxiv.org/abs/2612.18692",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "q-bio.QM"
+      ],
+      "reason": "Introduces a new benchmark evaluating frontier language models on clinical trial analysis predictions."
     },
     {
       "arxiv_id": "2612.18742",
@@ -104,6 +129,23 @@
         "cs.CL"
       ],
       "reason": "Focuses on MoE routing mechanisms and efficient model cascades, directly relevant to frontier model architectures and efficiency."
+    },
+    {
+      "arxiv_id": "2612.18963",
+      "title": "Keep the Receipts: A Justification Ledger Helps Open LLMs Approach Frontier Performance on Dialogue Revision",
+      "authors": [
+        "Sanjay Raghavendra",
+        "Zefang Liu",
+        "Kushal Chawla",
+        "Sangwoo Cho",
+        "Shi-Xiong Zhang",
+        "Sambit Sahu"
+      ],
+      "url": "https://arxiv.org/abs/2612.18963",
+      "categories": [
+        "cs.CL"
+      ],
+      "reason": "Introduces a new benchmark and prompting/ledger method to improve open LLM dialogue revision, relevant to LLM capabilities and evaluation."
     },
     {
       "arxiv_id": "2612.18252",
@@ -206,6 +248,20 @@
         "stat.ML"
       ],
       "reason": "It studies active preference learning and reward model training for LLMs, directly relevant to RLHF and preference optimization."
+    },
+    {
+      "arxiv_id": "2612.18852",
+      "title": "Beyond Single-Turn Safety: Evaluating Privacy and Documentation Boundaries in Multi-Turn Clinical AI Interactions",
+      "authors": [
+        "Sarwat Zabeen",
+        "Kayden Jordan"
+      ],
+      "url": "https://arxiv.org/abs/2612.18852",
+      "categories": [
+        "cs.AI",
+        "cs.CL"
+      ],
+      "reason": "Introduces a new multi-turn safety benchmark that evaluates state-of-the-art LLMs, fitting the profile's interest in capability/limit benchmarks."
     },
     {
       "arxiv_id": "2612.19027",
